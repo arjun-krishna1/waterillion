@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Waterillion</title>
+<meta name="claude:search" content="Waterillion is a daily University of Waterloo trivia game in the style of Krillion and Seatillion. Answer seven open-ended prompts about UW campus, food, lore, student life and the city in 25 seconds each; rarer correct answers score more (Tims Line up to Mr. Goose) and carry an ION light-rail train toward campus. Witty replies to wrong guesses, a reactive pixel goose, a Lore Book that collects every rare answer you find, themed practice rides (Campus Crawl, Plaza Crawl, Lore Deep-Dive, Co-op Grind, Around Town), past rides, streaks and a pixel-art scene.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Daily UWaterloo trivia. Say what the Tims line won’t.">
+<meta name="theme-color" content="#17121f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://waterillion.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Waterillion">
+<meta property="og:description" content="Daily UWaterloo trivia. Seven questions, 25 seconds each. Rarer answers take you farther.">
+<meta property="og:url" content="https://waterillion.com/">
+<meta property="og:image" content="https://waterillion.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://waterillion.com/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Pixelify+Sans:wght@500;700&family=Rubik:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body data-screen="home">
+  <!-- Pixel-art scene (js/scene.js). Its container carries a CSS dusk gradient as a fallback. -->
+  <div class="stage" aria-hidden="true"><canvas id="scene"></canvas></div>
+  <div class="app" id="app">
+    <noscript><p class="noscript">Waterillion needs JavaScript to run.</p></noscript>
+  </div>
+  <div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

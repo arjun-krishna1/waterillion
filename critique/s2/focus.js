@@ -1,0 +1,1 @@
+const a=document.activeElement; console.log('LOG focus: '+(a? a.tagName+'.'+a.className+' "'+(a.textContent||a.value||'').trim().slice(0,30)+'"':'none')+' phase='+(window.__wl.engine?.state().phase));

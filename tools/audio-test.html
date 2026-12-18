@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Waterillion — audio test</title>
+<style>
+  body { background: #17121f; color: #f3ecff; font: 15px/1.4 system-ui, sans-serif; margin: 0; padding: 20px; }
+  h1 { font-size: 18px; margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; max-width: 640px; }
+  button { font: inherit; padding: 10px; background: #2a2236; color: inherit; border: 2px solid #5b4a75; cursor: pointer; }
+  button:active { transform: translateY(1px); }
+  button.primary { background: #ffd54f; color: #17121f; border-color: #ffd54f; }
+  label { display: block; margin: 12px 0; }
+  pre { background: #0e0b14; padding: 10px; max-width: 640px; white-space: pre-wrap; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>Waterillion sound board</h1>
+<label><input type="checkbox" id="en" checked> Sound enabled</label>
+<div class="grid" id="grid"></div>
+<p><button class="primary" id="peaks">Render offline + measure peaks</button></p>
+<pre id="out"></pre>
+<script type="module">
+import { createAudio, renderOffline, SOUND_NAMES } from '../js/audio.js';
+const audio = createAudio();
+const grid = document.getElementById('grid');
+for (const n of SOUND_NAMES) {
+  const b = document.createElement('button');
+  b.textContent = n;
+  b.onclick = () => { audio.unlock(); audio.play(n); };
+  grid.appendChild(b);
+}
+document.getElementById('en').onchange = e => { audio.unlock(); audio.setEnabled(e.target.checked); };
+
+// Offline render: peak amplitude + audible length for every sound.
+window.measurePeaks = async () => {
+  const res = {};
+  for (const n of SOUND_NAMES) {
+    const buf = await renderOffline(n, 2.5);
+    if (!buf) { res[n] = null; continue; }
+    const d = buf.getChannelData(0);
+    let peak = 0, last = 0;
+    for (let i = 0; i < d.length; i++) { const v = Math.abs(d[i]); if (v > peak) peak = v; if (v > 0.001) last = i; }
+    res[n] = { peak: +peak.toFixed(3), len: +(last / buf.sampleRate).toFixed(2) };
+  }
+  return res;
+};
+document.getElementById('peaks').onclick = async () => {
+  const r = await window.measurePeaks();
+  document.getElementById('out').textContent = Object.entries(r)
+    .map(([n, v]) => `${n.padEnd(8)} ${v ? `peak ${v.peak}  len ${v.len}s  ${v.peak > 0.02 && v.peak < 1 ? 'ok' : 'BAD'}` : 'n/a'}`).join('\n');
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "history": {
+    "2026-12-10": { "mode": "archive", "score": 45, "tiers": [0, 0, 2, 0, 0, 0, 0], "at": 1797100000000, "newBest": false, "results": [] },
+    "2026-12-15": { "mode": "daily", "score": 120, "tiers": [1, 1, 1, 1, 1, 1, 0], "at": 1797354000000, "newBest": false, "results": [] },
+    "2026-12-16": {
+      "mode": "daily", "score": 300, "tiers": [5, 0, 1, 4, 3, 0, 1], "at": 1797440400000, "newBest": true,
+      "results": [
+        { "promptId": "fx-buildings", "outcome": "hit", "answer": "Hagey Hall (HH)", "tier": 5, "points": 100 },
+        { "promptId": "fx-courses", "outcome": "timeout", "answer": null, "tier": 0, "points": 0 },
+        { "promptId": "fx-food", "outcome": "hit", "answer": "Tim Hortons", "tier": 1, "points": 20 },
+        { "promptId": "fx-complaints", "outcome": "hit", "answer": "The wind", "tier": 4, "points": 90 },
+        { "promptId": "p-000", "outcome": "hit", "answer": "Answer 0 tier 3", "tier": 3, "points": 70 },
+        { "promptId": "p-001", "outcome": "timeout", "answer": null, "tier": 0, "points": 0 },
+        { "promptId": "p-002", "outcome": "hit", "answer": "Answer 2 tier 1", "tier": 1, "points": 20 }
+      ]
+    }
+  },
+  "stats": { "practiceRides": 3 },
+  "rides": {
+    "daily|2026-12-17": {
+      "mode": "daily", "dateKey": "2026-12-17",
+      "promptIds": ["fx-food", "p-003", "p-004", "p-005", "p-006", "p-007", "p-008"],
+      "index": 1, "phase": "question", "deadline": 1797526815000, "wrongGuesses": 2,
+      "results": [{ "promptId": "fx-food", "outcome": "hit", "answer": "Shawarma", "tier": 2, "points": 45 }],
+      "last": null
+    },
+    "practice": {
+      "mode": "practice", "dateKey": "2026-12-17",
+      "promptIds": ["fx-buildings", "p-009", "p-010", "p-011", "p-012", "p-013", "fx-courses"],
+      "index": 0, "phase": "reveal", "deadline": null, "wrongGuesses": 0,
+      "results": [{ "promptId": "fx-buildings", "outcome": "hit", "answer": "Quantum-Nano Centre (QNC)", "tier": 4, "points": 90 }],
+      "last": { "promptId": "fx-buildings", "outcome": "hit", "answer": "Quantum-Nano Centre (QNC)", "tier": 4, "points": 90, "fact": "Fixture." }
+    }
+  }
+}

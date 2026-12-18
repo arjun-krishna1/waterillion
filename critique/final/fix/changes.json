@@ -1,0 +1,594 @@
+[
+ [
+  "city-blackberry-money",
+  "REWRITTEN in place (13 answers) — edited to WRITERS.md standard; merged x-lore duplicate (Tom Patterson, Arctic Research Foundation; HQ → nope)"
+ ],
+ [
+  "campus-food",
+  "Ev3rgreen Café: −alias williams/williams fresh cafe, fact — \"williams\" alias unverified (UW Food Services page has no Williams history)"
+ ],
+ [
+  "campus-food",
+  "+ \"A campus café\" T2 — bare \"cafe\" used to score Residence dining hall (T1)"
+ ],
+ [
+  "campus-food",
+  "+nope [williams, williams fresh cafe, williams cafe…] \"That one's in the Plaza, across University Ave. Name a café on this side.\""
+ ],
+ [
+  "life-coop-cities",
+  "London, Ontario: −alias london/london on, +alias london ont/ldn ontario"
+ ],
+ [
+  "life-coop-cities",
+  "London, UK: +alias london gb/london great britain/london u k/uk london"
+ ],
+ [
+  "life-coop-cities",
+  "+nope [london, london on…] \"Which London? Ontario or the UK? Say which.\" — bare \"london\" silently scored London, Ontario"
+ ],
+ [
+  "life-flex",
+  "A goose that tolerates you: +alias a goose that tolerates me/goose that tolerates me/goose tolerates me/a goose that likes me/goose that likes me/goose tolerated me/a goose tolerates me/goose that tolerates you/goose friend me"
+ ],
+ [
+  "city-laurier",
+  "\"The high school down the street\": T1→T2, fact"
+ ],
+ [
+  "city-laurier",
+  "Purple and gold: T2→T1"
+ ],
+ [
+  "city-laurier",
+  "Balsillie School: renamed \"Balsillie School (shared)\" → \"Balsillie School\" — parenthetical leaked into the Deeper cut"
+ ],
+ [
+  "city-laurier",
+  "+nope [laurier, wlu, laurier university…] \"That's the whole question. Name something about it.\" — global nope answered the prompt itself"
+ ],
+ [
+  "lore-memes",
+  "Laurier is a high school: T1→T2, fact"
+ ],
+ [
+  "lore-memes",
+  "PD is useless: T2→T1"
+ ],
+ [
+  "city-fun-things",
+  "Waterloo Park animal farm: fact — animals reportedly rehomed; now durable"
+ ],
+ [
+  "lore-mascots",
+  "Fuschia the Tie: fact"
+ ],
+ [
+  "city-getting-to-toronto",
+  "+nope [megabus, mega bus, coach canada…] \"We can't vouch for a megabus stop near campus today. GO and Flix are the sure bets.\""
+ ],
+ [
+  "campus-w-store",
+  "RETIRED — generic campus-store merch (rule 1); the goose/hat-tile deep cuts could not carry a whole prompt"
+ ],
+ [
+  "city-older-than-uw",
+  "RETIRED — shared its reflex answers (Seagram, Schneiders, Dare) with food-local-brands; insurers folded into city-known-for"
+ ],
+ [
+  "city-known-for",
+  "Insurance companies: +alias mutual life/dominion life/economical/economical insurance/equitable life/definity/sun life financial/insurers"
+ ],
+ [
+  "campus-design-teams",
+  "WAT.ai: T2→T3 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "UW Orbital: T2→T3 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "Concrete Canoe: T2→T3 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "Steel Bridge: T3→T4 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "Electrium Mobility: T3→T4 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "Hacker Fab: T3→T4 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "UW Reality Labs: T3→T4 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "iGEM: T3→T4 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "Wat Street: T3→T4 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "UWSiO: T5→T4 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "WATOLINK: T5→T4 — re-tier by recall"
+ ],
+ [
+  "campus-design-teams",
+  "Waterloop: fact — GOOSE pod names unverified"
+ ],
+ [
+  "life-watcard",
+  "prompt \"Name something you can do with your WatCard.\" → \"Name something you've actually used your WatCard for.\""
+ ],
+ [
+  "life-watcard",
+  "Use flex off campus: renamed \"Pay at Plaza Flex Partners\" → \"Use flex off campus\", +alias chef on call/delivery/food delivery/order delivery/score pizza/score/ginos/ginos pizza/gino/king street pizza/off campus/flex off campus, fact"
+ ],
+ [
+  "life-watcard",
+  "− \"Order Chef on Call\" (T4) — folded into \"Use flex off campus\""
+ ],
+ [
+  "life-watcard",
+  "− \"Buy Score or Gino's Pizza\" (T4) — folded into \"Use flex off campus\""
+ ],
+ [
+  "life-watcard",
+  "Prove you're a student: fact"
+ ],
+ [
+  "life-lineups",
+  "+ \"Free pie on Pi Day\" T4"
+ ],
+ [
+  "life-lineups",
+  "+ \"Eng Day burgers\" T5"
+ ],
+ [
+  "life-warm-day",
+  "Sit in the Rock Garden: T3→T4"
+ ],
+ [
+  "life-warm-day",
+  "+ \"Ping pong in the Arts Quad\" T5"
+ ],
+ [
+  "lore-tool-heist",
+  "note The Tool: Engineering's giant mascot wrench."
+ ],
+ [
+  "lore-tool-heist",
+  "Welcome Back Stag: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "Bingemans: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "The Tool Bearer's car trunk: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "A sub sandwich stop: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "Bolt cutters: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "An offer to pay for the car: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "U of T engineers: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "Brute Force Committee: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "Skule Cannon photos: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "\"U of T\" engraved on it: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "'Paul Lampart' letters: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "Montreal postmark: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "Two months: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "Back for Iron Ring: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "A drum of concrete: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "Sledgehammers: fact — story pass"
+ ],
+ [
+  "lore-tool-heist",
+  "Back for Iron Ring: T2→T1"
+ ],
+ [
+  "lore-founders",
+  "Faire: fact — verified: uwaterloo.ca \"Bringing a unicorn to life\", UW Math profile, BetaKit"
+ ],
+ [
+  "food-shawarma",
+  "Lazeez Shawarma: fact — removed unverified \"the Rocks were born here\""
+ ],
+ [
+  "food-local-brands",
+  "nope [lazeez] edited: \"Plaza royalty, but a chain with spits across Ontario. Think made-in-K-W.\""
+ ],
+ [
+  "campus-pac-cif",
+  "CIF Field House: fact"
+ ],
+ [
+  "campus-buildings",
+  "Toby Jenkins Building (TJB): fact — donor/year unverified; rename + use confirmed on uwaterloo.ca"
+ ],
+ [
+  "lore-profs",
+  "Prabhakar Ragde: T2→T3, fact — verified on cs.uwaterloo.ca/~plragde"
+ ],
+ [
+  "lore-profs",
+  "Jeff Zarnett: fact — verified: github.com/jzarnett/ece459"
+ ],
+ [
+  "lore-profs",
+  "Ian Munro: fact — verified: Wikipedia (succinct data structures, ACM Fellow 2008)"
+ ],
+ [
+  "lore-profs",
+  "Donna Strickland: T2→T1"
+ ],
+ [
+  "lore-profs",
+  "Larry Smith: T2→T1"
+ ],
+ [
+  "life-languages",
+  "MATLAB: fact — CS 370 claim unverified"
+ ],
+ [
+  "life-languages",
+  "Kotlin: fact"
+ ],
+ [
+  "life-languages",
+  "VHDL: fact — ECE 327 edge-detector claim unverified"
+ ],
+ [
+  "life-languages",
+  "− \"Go\" (T5) — CS 452 \"Golang\" claim unverified"
+ ],
+ [
+  "life-languages",
+  "+nope [go, golang, go lang…] \"Big at co-op, but we can't pin it to a UW syllabus. Try another.\""
+ ],
+ [
+  "lore-blackberry-phones",
+  "Bold: fact — leather-back claim not supported"
+ ],
+ [
+  "lore-blackberry-phones",
+  "BlackBerry 8800: fact"
+ ],
+ [
+  "lore-blackberry-phones",
+  "BlackBerry 5810: fact — \"first\" contradicted"
+ ],
+ [
+  "lore-blackberry-phones",
+  "BlackBerry 850: fact"
+ ],
+ [
+  "campus-pac-cif",
+  "SLC–PAC link: fact — $41M unverified"
+ ],
+ [
+  "campus-e7",
+  "TALOS the humanoid robot: fact — $1M unverified"
+ ],
+ [
+  "city-old-factories",
+  "Kaufman Lofts: fact — Albert Kahn attribution unverified"
+ ],
+ [
+  "city-old-factories",
+  "Button Factory: fact — 1886–1946 dates unverified"
+ ],
+ [
+  "city-old-factories",
+  "− \"BlackBerry factory (Factory Square)\" (T5) — Factory Square / Phillip St plant unverified"
+ ],
+ [
+  "city-old-factories",
+  "+nope [blackberry factory, blackberry plant, factory square…] \"Too young for this one. Think 1800s: shoes, shirts, buttons, beer.\""
+ ],
+ [
+  "city-old-factories",
+  "nope [ec1] edited: \"UW's East Campus came from BlackBerry, but it was built as offices. Think older.\""
+ ],
+ [
+  "food-coop-snacks",
+  "Hawkins Cheezies: fact — since-1950s unverified"
+ ],
+ [
+  "food-coop-snacks",
+  "Miss Vickie's: fact — New Lowell/1987 unverified"
+ ],
+ [
+  "food-groceries",
+  "T&T: fact"
+ ],
+ [
+  "city-known-for",
+  "ION light rail: fact — no claim about the Crosstown opening date"
+ ],
+ [
+  "lore-media",
+  "Chem 13 News: fact — Grade 13 etymology unverified"
+ ],
+ [
+  "lore-media",
+  "The Free Chevron: fact — traditions.md #159"
+ ],
+ [
+  "lore-visitors",
+  "Dillon Francis: fact — \"first in 13 years\" single-source"
+ ],
+ [
+  "life-exam-season",
+  "Wear something lucky: fact"
+ ],
+ [
+  "campus-buildings",
+  "Village 1 (V1): fact"
+ ],
+ [
+  "lore-eng-traditions",
+  "POETS: fact"
+ ],
+ [
+  "lore-orientation",
+  "Orientation T-shirt: fact"
+ ],
+ [
+  "lore-orientation",
+  "Swag and O-Week kits: renamed \"Swag and frosh kits\" → \"Swag and O-Week kits\", +alias swag and frosh kits/frosh kit/frosh kits/o week kits/o week kit/o week swag/orientation kit/orientation kits"
+ ],
+ [
+  "lore-orientation",
+  "The Bird Dance record: fact"
+ ],
+ [
+  "lore-reddit",
+  "Microwave question: fact"
+ ],
+ [
+  "city-fun-things",
+  "Kitchener Market: T4→T3 — route stop"
+ ],
+ [
+  "food-cheap-hacks",
+  "Kitchener Market: T4→T3 — route stop"
+ ],
+ [
+  "campus-buildings",
+  "Engineering 5 (E5): T1→T2"
+ ],
+ [
+  "city-fun-things",
+  "Sleep: T1→T2"
+ ],
+ [
+  "campus-bridges-tunnels",
+  "MC–DC bridge: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "campus-creatures",
+  "Ducks: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "campus-art",
+  "The MC Egg (Break): T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "city-grt-routes",
+  "201 iXpress Fischer-Hallman: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "city-student-housing",
+  "Sage: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "food-shawarma",
+  "Osmow's: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "food-legendary-order",
+  "Pizza slice · Campus Pizza: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "food-bubble-tea",
+  "The Alley: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "food-late-night",
+  "Campus Pizza: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "food-bars",
+  "Graduate House: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "lore-pranks",
+  "The Tie Liberation Organization: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "lore-pranks",
+  "The DC–MC bridge funeral: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "lore-math-traditions",
+  "mathNEWS: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "lore-firsts",
+  "Hack the North: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "lore-wat",
+  "WATonomous: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "lore-inventions",
+  "Maple: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "lore-bird-courses",
+  "SCI 238: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "lore-visitors",
+  "Justin Trudeau: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "life-nesting-season",
+  "Back away slowly: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "lore-media",
+  "The Iron Warrior: T2→T1 — T1 floor (3): most-typed T2"
+ ],
+ [
+  "campus-residences",
+  "Wellesley Court: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "campus-slc",
+  "Black & Gold Room: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "campus-mc",
+  "The Red Room (RIP): T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "campus-dp",
+  "Floor 5: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "campus-art",
+  "David of Sassoun: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "city-grt-routes",
+  "200 iXpress: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "city-known-for",
+  "Quantum Valley: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "food-bubble-tea",
+  "Lait Night: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "food-uptown",
+  "Café 1842: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "food-student-staples",
+  "Samosas: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "food-cheap-hacks",
+  "Write for mathNEWS: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "life-complaints",
+  "Marmoset release tests: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "life-winter",
+  "WATisRain: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "lore-orientation",
+  "Scavenger hunt: T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "city-old-factories",
+  "Huether Hotel (Lion Brewery): T4→T5 — T5 floor (2): best-lore T4"
+ ],
+ [
+  "nopes.json",
+  "[lazeez] \"Always a good answer in life. Not this time.\" → \"Always the right answer to 'what's for dinner?'. Not to this.\""
+ ],
+ [
+  "nopes.json",
+  "[tims] \"Even the Tims line can't help you here.\" → \"The Tims line moves faster than this guess. Try again.\""
+ ],
+ [
+  "nopes.json",
+  "[nothing] \"Nothing gets you nowhere. Name something.\" → \"Nothing scores nothing. Name something.\""
+ ],
+ [
+  "nopes.json",
+  "[waterlooworks] \"Your application has been received. Status: not selected.\" → \"Application received. Ranking: not this question.\""
+ ],
+ [
+  "nopes.json",
+  "[math] \"Very Waterloo. Too broad. Try something more specific.\" → \"Very Waterloo. Too broad. Narrow it down, like a good proof.\""
+ ],
+ [
+  "nopes.json",
+  "[engineering] \"Very Waterloo. Too broad. Try something more specific.\" → \"Very Waterloo. Too broad. Spec it down a little.\""
+ ],
+ [
+  "nopes.json",
+  "[kitchener] \"Kitchener is lovely. The answer is somewhere else.\" → \"Lovely city, one ION ride south. The answer is somewhere else.\""
+ ],
+ [
+  "nopes.json",
+  "[gender ratio] \"Not a stat we score anywhere in this game. Try something with a goose in it.\" → \"Not a stat we score here. Try something with a goose in it.\""
+ ],
+ [
+  "nopes.json",
+  "[the plaza] \"The Plaza has a lot of things. This answer isn't one of them.\" → \"The Plaza has a lot of things. Sadly, not this answer.\""
+ ],
+ [
+  "nopes.json",
+  "[ezra] \"A street by Laurier. Lovely porches, not this answer.\" → \"A street by Laurier, famous for porches. Not this answer.\""
+ ]
+]

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Waterillion — ride view test</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #17121f; overflow: hidden; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+  body.ui .card { position: fixed; left: 12px; right: 12px; top: 12px; height: calc(22% - 24px); background: #0e0b18e0; border-radius: 6px; }
+  body.ui .dock { position: fixed; left: 0; right: 0; bottom: 0; height: 13%; background: #0e0b18e0; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="card"></div><div class="dock"></div>
+<script type="module">
+  // Hash params: p=<0..1>  season=winter|summer  reduced=1  cele=<tier>  miss=1  dim=<0..1>  ui=1  t=<seconds offset>
+  // Extra hash param: noworker=1 forces the main-thread painting fallback.
+  const q = new URLSearchParams(location.hash.slice(1));
+  if (q.get('noworker') === '1') window.Worker = undefined;
+  const { palette } = await import('../js/scene/core.js');
+  const { createRideView } = await import('../js/scene/ride.js');
+  const season = q.get('season') === 'summer' ? 'summer' : 'winter';
+  if (q.get('ui') === '1') document.body.classList.add('ui');
+  const canvas = document.getElementById('c');
+  const ctx = canvas.getContext('2d', { alpha: false });
+  const pal = palette(season);
+  const view = createRideView({ pal, season });
+  window.view = view;
+  let W = 0, H = 0;
+  function resize() {
+    const nW = Math.ceil(canvas.clientWidth / 2), nH = Math.ceil(canvas.clientHeight / 2);
+    if (nW === W && nH === H) return;
+    W = nW; H = nH; canvas.width = W; canvas.height = H; ctx.imageSmoothingEnabled = false;
+    view.resize(W, H);
+  }
+  resize();
+  addEventListener('resize', resize);
+  view.setProgress(+(q.get('p') || 0), false);
+  const t0 = performance.now() - (+(q.get('t') || 0)) * 1000;
+  const now = () => (performance.now() - t0) / 1000;
+  let cele = null, missT = -1e9;
+  const reduced = q.get('reduced') === '1';
+  const dim = +(q.get('dim') || 0);
+  window.celebrate = (tier) => { cele = { tier, t: now() }; };
+  window.miss = () => { missT = now(); };
+  if (q.has('cele')) setTimeout(() => window.celebrate(+q.get('cele')), +(q.get('celeAt') || 900));
+  if (q.get('miss') === '1') setTimeout(() => window.miss(), 900);
+  window.fx = (t) => ({
+    celebrate: cele && t - cele.t < 4 ? { tier: cele.tier, age: t - cele.t } : null,
+    miss: t - missT < 1 ? { age: t - missT } : null,
+    reduced, dim,
+  });
+  window.frameTimes = [];
+  window.drawOnce = () => { const t = now(); const a = performance.now(); view.draw(ctx, t, window.fx(t)); const d = performance.now() - a; window.frameTimes.push(d); return d; };
+  let last = -1e9, stop = false;
+  window.stopLoop = () => { stop = true; };
+  function loop(ts) {
+    if (stop) return;
+    requestAnimationFrame(loop);
+    if (ts - last < 1000 / 30 - 1) return;
+    last = ts;
+    window.drawOnce();
+    if (dim > 0) { ctx.fillStyle = `rgba(23,18,31,${dim})`; ctx.fillRect(0, 0, W, H); }
+  }
+  requestAnimationFrame(loop);
+</script>
+</body>
+</html>

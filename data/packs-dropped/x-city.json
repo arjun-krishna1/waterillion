@@ -1,0 +1,805 @@
+[
+  {
+    "id": "city-st-jacobs",
+    "cat": "city",
+    "kind": "vibe",
+    "prompt": "Name something you'd see on a trip to St. Jacobs.",
+    "answers": [
+      {
+        "a": "Farmers' market",
+        "t": 1,
+        "alt": [
+          "market",
+          "st jacobs market",
+          "farmers market",
+          "st jacobs farmers market",
+          "farmer's market",
+          "the market"
+        ],
+        "f": "It began in April 1975 as tents on pavement, when eight farmers merged two stockyards."
+      },
+      {
+        "a": "Horse and buggy",
+        "t": 1,
+        "alt": [
+          "buggy",
+          "buggies",
+          "horse and buggies",
+          "horses",
+          "horse",
+          "carriage",
+          "carriages",
+          "horse drawn carriage",
+          "horse and carriage"
+        ],
+        "f": "Canada's largest Old Order Mennonite community lives around St. Jacobs and Elmira."
+      },
+      {
+        "a": "Mennonites",
+        "t": 1,
+        "alt": [
+          "mennonite",
+          "old order mennonites",
+          "amish",
+          "plain dress",
+          "bonnets",
+          "mennonite farmers",
+          "pennsylvania dutch",
+          "old order"
+        ],
+        "f": "Settlers called 'Pennsylvania Dutch' began arriving in the 1850s. 'Dutch' here means Deutsch."
+      },
+      {
+        "a": "Fresh produce",
+        "t": 1,
+        "alt": [
+          "produce",
+          "vegetables",
+          "veggies",
+          "fruit",
+          "fruits",
+          "apples",
+          "corn",
+          "sweet corn",
+          "strawberries",
+          "peaches",
+          "tomatoes",
+          "eggs",
+          "farm fresh eggs",
+          "potatoes"
+        ],
+        "f": "Up to 150 food and produce vendors set up outdoors from spring to autumn."
+      },
+      {
+        "a": "Baked goods",
+        "t": 1,
+        "alt": [
+          "baking",
+          "bread",
+          "pies",
+          "pie",
+          "butter tarts",
+          "butter tart",
+          "cookies",
+          "cinnamon buns",
+          "buns",
+          "pastries",
+          "donuts",
+          "doughnuts",
+          "bakery",
+          "shoofly pie",
+          "tarts",
+          "fudge",
+          "sweets",
+          "treats"
+        ],
+        "f": "After a 2013 fire, the market's main building came back bigger: 34,000 sq ft, finished in 2015."
+      },
+      {
+        "a": "Maple syrup",
+        "t": 1,
+        "alt": [
+          "syrup",
+          "maple",
+          "maple products",
+          "sugar bush",
+          "maple sugar",
+          "maple taffy",
+          "maple syrup tour",
+          "sugar bush tour"
+        ],
+        "f": "March to mid-April, the market runs sugar bush tours. Watch sap turn into pancake fuel."
+      },
+      {
+        "a": "Apple fritters",
+        "t": 2,
+        "alt": [
+          "fritters",
+          "apple fritter",
+          "fritter",
+          "fritter lineup",
+          "fritter co"
+        ],
+        "f": "The Fritter Co.'s lineup has been a St. Jacobs Market fixture for three decades."
+      },
+      {
+        "a": "Outlets",
+        "t": 2,
+        "alt": [
+          "st jacobs outlets",
+          "outlet mall",
+          "outlet stores",
+          "outlet",
+          "shopping",
+          "stores"
+        ],
+        "f": "Sold together with the market in 2017, when the Shantz family's 40-year run ended."
+      },
+      {
+        "a": "Flea market",
+        "t": 2,
+        "alt": [
+          "antiques",
+          "vintage",
+          "junk",
+          "knick knacks",
+          "flea",
+          "second hand stuff",
+          "trinkets"
+        ],
+        "f": "Officially it's both: a farmers' market and a flea market. Bring two tote bags."
+      },
+      {
+        "a": "Cheese",
+        "t": 2,
+        "alt": [
+          "cheese curds",
+          "cheddar",
+          "smoked cheese",
+          "cheeses",
+          "curds"
+        ],
+        "f": "Mennonite country takes cheese seriously. Wellesley's festival nearby is literally Apple Butter and Cheese."
+      },
+      {
+        "a": "Farms and barns",
+        "t": 2,
+        "alt": [
+          "farm",
+          "farms",
+          "barn",
+          "barns",
+          "red barns",
+          "silo",
+          "silos",
+          "farmland",
+          "fields",
+          "farm fields",
+          "countryside",
+          "cornfields",
+          "farmers",
+          "tractor",
+          "tractors"
+        ],
+        "f": "St. Jacobs grew from a settlement along the Conestogo River in 1830."
+      },
+      {
+        "a": "Buggy road signs",
+        "t": 2,
+        "alt": [
+          "buggy signs",
+          "horse signs",
+          "yellow signs",
+          "horse and buggy signs",
+          "road signs",
+          "buggy sign",
+          "horse crossing signs"
+        ],
+        "f": "Yellow warning signs with a buggy on them: the reminder that horses share these roads."
+      },
+      {
+        "a": "Crowds",
+        "t": 2,
+        "alt": [
+          "tourists",
+          "crowd",
+          "people",
+          "tour buses",
+          "lineups",
+          "lines",
+          "busloads of tourists"
+        ],
+        "f": "About a million people visit the market every year. Most of them are in front of you."
+      },
+      {
+        "a": "Steam train",
+        "t": 3,
+        "alt": [
+          "train",
+          "waterloo central railway",
+          "wcr",
+          "heritage train",
+          "choo choo",
+          "old train",
+          "steam engine"
+        ],
+        "f": "Waterloo Central Railway runs a steam train to the market on Saturdays, March to October."
+      },
+      {
+        "a": "Summer sausage",
+        "t": 3,
+        "alt": [
+          "sausage",
+          "sausages",
+          "smoked meat",
+          "summer sausages",
+          "mennonite sausage",
+          "smoked sausage",
+          "jerky"
+        ],
+        "f": "A Waterloo County classic: smoked, dry-cured and built to survive a summer without a fridge."
+      },
+      {
+        "a": "Walmart",
+        "t": 3,
+        "alt": [
+          "power centre",
+          "big box stores",
+          "big box store",
+          "walmart supercentre"
+        ],
+        "f": "Fought over since the '90s and built from 2008. Waterloo gets $340,000 a year to offset Uptown's losses."
+      },
+      {
+        "a": "Quilts",
+        "t": 3,
+        "alt": [
+          "quilt",
+          "quilting",
+          "handmade quilts",
+          "mennonite quilts"
+        ],
+        "f": "Village artisans sell them out of old buildings like the Country Mill and the Village Silos."
+      },
+      {
+        "a": "Petting barn",
+        "t": 3,
+        "alt": [
+          "petting zoo",
+          "livestock",
+          "livestock barn",
+          "animals",
+          "farm animals",
+          "goats",
+          "cows",
+          "cow",
+          "pigs",
+          "chickens",
+          "sheep"
+        ],
+        "f": "The market grew out of two stockyards. There's still a livestock barn, plus a petting barn."
+      },
+      {
+        "a": "Honey and jam",
+        "t": 3,
+        "alt": [
+          "honey",
+          "jam",
+          "jams",
+          "preserves",
+          "apple butter",
+          "jelly",
+          "pickles"
+        ],
+        "f": "Mason jars of honey, jam and apple butter: Mennonite country's carry-on luggage."
+      },
+      {
+        "a": "Parking lot",
+        "t": 3,
+        "alt": [
+          "parking",
+          "traffic",
+          "cars",
+          "full parking lot",
+          "no parking"
+        ],
+        "f": "Saturday morning's real boss fight. The fritters are the reward."
+      },
+      {
+        "a": "Flowers",
+        "t": 3,
+        "alt": [
+          "flower",
+          "plants",
+          "hanging baskets",
+          "seedlings",
+          "bouquets"
+        ],
+        "f": "Spring Saturdays bring the hanging-basket rush. Watch your elbows."
+      },
+      {
+        "a": "Apple cider",
+        "t": 3,
+        "alt": [
+          "cider",
+          "fresh cider",
+          "hot apple cider"
+        ],
+        "f": "The fall drink of choice for washing down an apple fritter."
+      },
+      {
+        "a": "Pumpkins",
+        "t": 3,
+        "alt": [
+          "pumpkin",
+          "gourds",
+          "squash",
+          "squashes"
+        ],
+        "f": "Every October the market turns orange. So does every student's Instagram."
+      },
+      {
+        "a": "Home Hardware HQ",
+        "t": 4,
+        "alt": [
+          "home hardware",
+          "home hardware headquarters",
+          "home hardware head office",
+          "home hardware store"
+        ],
+        "f": "The chain was founded in St. Jacobs in 1963. Its first store is a furniture outlet now."
+      },
+      {
+        "a": "Horse-drawn trolley tour",
+        "t": 4,
+        "alt": [
+          "trolley",
+          "trolley tour",
+          "horse drawn trolley",
+          "wagon ride",
+          "hay ride",
+          "hayride",
+          "wagon"
+        ],
+        "f": "Tours leave from a log cabin on the market grounds."
+      },
+      {
+        "a": "Mennonite farm tour",
+        "t": 4,
+        "alt": [
+          "farm tour",
+          "farm tours",
+          "mennonite farm tours"
+        ],
+        "f": "75 minutes, mid-April to October, including a stop at an Old Order Mennonite farm."
+      },
+      {
+        "a": "Conestogo River",
+        "t": 4,
+        "alt": [
+          "conestogo",
+          "river",
+          "conestoga river"
+        ],
+        "f": "Its current powered the village's first mills by the 1850s."
+      },
+      {
+        "a": "Blacksmith shop",
+        "t": 4,
+        "alt": [
+          "blacksmith",
+          "blacksmiths",
+          "forge",
+          "blacksmith shops",
+          "farrier"
+        ],
+        "f": "The village still has two of them. Horses need shoes."
+      },
+      {
+        "a": "Artisan pottery",
+        "t": 4,
+        "alt": [
+          "pottery",
+          "pottery studio",
+          "ceramics",
+          "stained glass",
+          "artisans",
+          "crafts",
+          "handicrafts",
+          "crafts and artisans"
+        ],
+        "f": "Village artisans make pottery, jewellery, stained glass and even dollhouses."
+      },
+      {
+        "a": "The Mennonite Story",
+        "t": 5,
+        "alt": [
+          "mennonite story",
+          "visitor centre",
+          "visitor center",
+          "mennonite story visitor centre",
+          "mennonite museum"
+        ],
+        "f": "The village visitor centre, for when you want to know who's driving the buggies, and why."
+      },
+      {
+        "a": "Millrace Trail",
+        "t": 5,
+        "alt": [
+          "millrace",
+          "millrace footpath",
+          "mill race",
+          "millrace trail",
+          "mill race trail"
+        ],
+        "f": "A 2 km path along an 1860s millrace. It's part of the Trans Canada Trail."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "conestoga mall"
+        ],
+        "say": "Wrong Conestoga. The river here is the ConestogO, with an O."
+      },
+      {
+        "alt": [
+          "elmira",
+          "maple syrup festival"
+        ],
+        "say": "That's Elmira, the next village north. The steam train runs there too."
+      },
+      {
+        "alt": [
+          "lazeez"
+        ],
+        "say": "No shawarma in Mennonite country. Have a fritter."
+      },
+      {
+        "alt": [
+          "windmill",
+          "windmills",
+          "tulips",
+          "wooden shoes",
+          "clogs"
+        ],
+        "say": "Wrong Dutch: 'Pennsylvania Dutch' means Deutsch, not the Netherlands."
+      }
+    ]
+  },
+  {
+    "id": "city-region-towns",
+    "cat": "city",
+    "kind": "fact",
+    "prompt": "Name a city, town or township in Waterloo Region.",
+    "note": "Villages and old names count.",
+    "answers": [
+      {
+        "a": "Kitchener",
+        "t": 1,
+        "alt": [
+          "kitchener on",
+          "kitchener ontario",
+          "berlin",
+          "ebytown",
+          "city of kitchener"
+        ],
+        "f": "It began as Ebytown, for Bishop Benjamin Eby. 'Berlin' shows up in deeds by 1833."
+      },
+      {
+        "a": "Waterloo",
+        "t": 1,
+        "alt": [
+          "waterloo on",
+          "waterloo ontario",
+          "waterloo township",
+          "city of waterloo"
+        ],
+        "f": "Named in 1816 for the Belgian battle town. Its residents are officially Waterluvians."
+      },
+      {
+        "a": "Cambridge",
+        "t": 1,
+        "alt": [
+          "cambridge on",
+          "cambridge ontario",
+          "city of cambridge"
+        ],
+        "f": "Born in 1973, when Galt, Preston, Hespeler and the village of Blair merged."
+      },
+      {
+        "a": "St. Jacobs",
+        "t": 2,
+        "alt": [
+          "st jacobs",
+          "saint jacobs",
+          "st jacob",
+          "jakobstettel",
+          "st jacobs village"
+        ],
+        "f": "First called Jakobstettel, in honour of settler Jacob C. Snider and his son."
+      },
+      {
+        "a": "Elmira",
+        "t": 2,
+        "alt": [
+          "elmira on",
+          "bristows corners",
+          "bristow's corners"
+        ],
+        "f": "Called Bristow's Corners until 1853."
+      },
+      {
+        "a": "Galt",
+        "t": 2,
+        "alt": [
+          "galt ontario"
+        ],
+        "f": "Named for Scottish novelist John Galt. It was a city until it merged into Cambridge."
+      },
+      {
+        "a": "Preston",
+        "t": 2,
+        "alt": [
+          "preston ontario"
+        ],
+        "f": "UW's founders seriously considered putting the whole campus here."
+      },
+      {
+        "a": "Woolwich",
+        "t": 2,
+        "alt": [
+          "woolwich township"
+        ],
+        "f": "A township since 1816, probably named for Woolwich in Kent, England."
+      },
+      {
+        "a": "Wilmot",
+        "t": 2,
+        "alt": [
+          "wilmot township"
+        ],
+        "f": "Formed in 1825 from Canada Company land plus the 'German Block'."
+      },
+      {
+        "a": "Wellesley",
+        "t": 2,
+        "alt": [
+          "wellesley township",
+          "wellesley village"
+        ],
+        "f": "Renamed for Richard Wellesley, eldest brother of the Duke who won at Waterloo. Fitting."
+      },
+      {
+        "a": "Hespeler",
+        "t": 3,
+        "alt": [
+          "new hope",
+          "hespeler ontario"
+        ],
+        "f": "It was New Hope until 1857, when it took the name of developer Jacob Hespeler."
+      },
+      {
+        "a": "North Dumfries",
+        "t": 3,
+        "alt": [
+          "dumfries",
+          "north dumfries township"
+        ],
+        "f": "Founder William Dickson named it for his Scottish hometown. Even its river is the Nith."
+      },
+      {
+        "a": "Breslau",
+        "t": 3,
+        "alt": [
+          "breslau ontario"
+        ],
+        "f": "Home of the region's airport. Breslau is also the old German name of Wrocław, Poland."
+      },
+      {
+        "a": "New Hamburg",
+        "t": 3,
+        "alt": [
+          "new hamburg ontario"
+        ],
+        "f": "Founded by a Scot, William Scott, in 1838. The name went German anyway."
+      },
+      {
+        "a": "Baden",
+        "t": 3,
+        "alt": [
+          "baden ontario"
+        ],
+        "f": "The CN line runs right through its core. A GO station there was planned, then deferred."
+      },
+      {
+        "a": "Ayr",
+        "t": 3,
+        "alt": [
+          "ayr ontario",
+          "mudges mills",
+          "mudge's mills"
+        ],
+        "f": "It went through Mudge's Mills, Jedburgh and Nithvale before settling on a Scottish town's name."
+      },
+      {
+        "a": "West Montrose",
+        "t": 3,
+        "alt": [
+          "montrose"
+        ],
+        "f": "Its covered bridge lends its nickname to the 45 km Kissing Bridge Trailway."
+      },
+      {
+        "a": "Heidelberg",
+        "t": 3,
+        "alt": [
+          "heidelberg ontario"
+        ],
+        "f": "Named like Germany's oldest university town. This one has fewer universities and more farms."
+      },
+      {
+        "a": "Doon",
+        "t": 3,
+        "alt": [
+          "doon village",
+          "doon heritage village",
+          "upper doon",
+          "lower doon"
+        ],
+        "f": "A Grand River village that Kitchener has since swallowed. Conestoga College grew up here."
+      },
+      {
+        "a": "Blair",
+        "t": 4,
+        "alt": [
+          "blair village"
+        ],
+        "f": "The one village among the four places merged into Cambridge in 1973. A Phillip St tower borrows its name."
+      },
+      {
+        "a": "Conestogo",
+        "t": 4,
+        "alt": [
+          "musselmans mills",
+          "musselman's mills"
+        ],
+        "f": "It was Musselman's Mills until 1852. Not to be confused with Conestoga anything."
+      },
+      {
+        "a": "St. Agatha",
+        "t": 4,
+        "alt": [
+          "st agatha",
+          "saint agatha"
+        ],
+        "f": "St. Jerome's, older than UW, started here in 1865 in a log-cabin schoolhouse."
+      },
+      {
+        "a": "Bridgeport",
+        "t": 4,
+        "alt": [
+          "bridgeport village"
+        ],
+        "f": "An old Grand River village, now part of Kitchener. GRT's 12 still runs out to Bridgeport Plaza."
+      },
+      {
+        "a": "Linwood",
+        "t": 4,
+        "alt": [
+          "linwood ontario"
+        ],
+        "f": "A Wellesley village that held its first Elvis festival in August 2008. Thank you, thank you very much."
+      },
+      {
+        "a": "Bamberg",
+        "t": 4,
+        "alt": [
+          "weimar"
+        ],
+        "f": "German settlers first named it Weimar, then switched to Bamberg in 1852."
+      },
+      {
+        "a": "St. Clements",
+        "t": 4,
+        "alt": [
+          "st clements",
+          "saint clements",
+          "st clement"
+        ],
+        "f": "Its 1858 brick church was said to be the largest and finest west of Toronto."
+      },
+      {
+        "a": "Maryhill",
+        "t": 4,
+        "alt": [
+          "new germany",
+          "maryhill ontario",
+          "rotenburg"
+        ],
+        "f": "New Germany until 1941, when its mail kept landing in New Germany, Nova Scotia. Residents picked Maryhill."
+      },
+      {
+        "a": "Mannheim",
+        "t": 4,
+        "alt": [
+          "mannheim ontario"
+        ],
+        "f": "Heidelberg, Mannheim, New Hamburg, Breslau: the region's map reads like a German rail timetable."
+      },
+      {
+        "a": "Hawkesville",
+        "t": 5,
+        "alt": [
+          "hawkesville ontario"
+        ],
+        "f": "Named for John Hawke, the first reeve of Wellesley Township."
+      },
+      {
+        "a": "Winterbourne",
+        "t": 5,
+        "alt": [
+          "winterbourne ontario"
+        ],
+        "f": "A Scottish settlement on Cox Creek. In 1867 it had all of 160 people."
+      },
+      {
+        "a": "Petersburg",
+        "t": 5,
+        "alt": [
+          "petersburg ontario"
+        ],
+        "f": "A Wilmot village with its own GRT route, the 77, all the way into Kitchener."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "waterloo region",
+          "region of waterloo",
+          "the region",
+          "kw",
+          "kitchener waterloo"
+        ],
+        "say": "That's the whole thing. Name a piece of it."
+      },
+      {
+        "alt": [
+          "guelph",
+          "elora",
+          "fergus"
+        ],
+        "say": "Wellington County. Close, but the Region stops at the border."
+      },
+      {
+        "alt": [
+          "stratford"
+        ],
+        "say": "Perth County. UW has a campus there, though."
+      },
+      {
+        "alt": [
+          "brantford",
+          "paris"
+        ],
+        "say": "Brant County. Laurier has a campus in Brantford, if that helps."
+      },
+      {
+        "alt": [
+          "woodstock"
+        ],
+        "say": "Oxford County. Toyota builds RAV4s there, not Waterloo Region."
+      },
+      {
+        "alt": [
+          "northdale",
+          "uptown",
+          "beechwood",
+          "laurelwood",
+          "lakeshore"
+        ],
+        "say": "That's a neighbourhood. Think bigger: a town or township."
+      }
+    ]
+  }
+]

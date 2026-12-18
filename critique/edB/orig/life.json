@@ -1,0 +1,6066 @@
+[
+  {
+    "id": "life-geese",
+    "cat": "life",
+    "kind": "vibe",
+    "prompt": "Name something the campus geese do.",
+    "answers": [
+      {
+        "a": "Hiss",
+        "t": 1,
+        "alt": [
+          "hissing",
+          "hisses",
+          "hiss at people",
+          "hiss at you",
+          "hiss at students",
+          "hissed at me",
+          "hissing at me",
+          "hissing at people",
+          "growl",
+          "spit"
+        ],
+        "f": "The hiss is the first and only polite warning you will get."
+      },
+      {
+        "a": "Chase people",
+        "t": 1,
+        "alt": [
+          "chase",
+          "chasing",
+          "chase you",
+          "chase students",
+          "chase cyclists",
+          "run at you",
+          "charge",
+          "charge at people",
+          "attack",
+          "attack people",
+          "attacking",
+          "scare people",
+          "scare you",
+          "intimidate",
+          "be aggressive",
+          "aggressive",
+          "terrorize students",
+          "charge at you",
+          "fly at you",
+          "stalk",
+          "follow you",
+          "run"
+        ],
+        "f": "'Hissed at me then flew at me and swiped me with its foot' — a real Goose Watch report."
+      },
+      {
+        "a": "Poop everywhere",
+        "t": 1,
+        "alt": [
+          "poop",
+          "poo",
+          "goose poop",
+          "goose poo",
+          "droppings",
+          "crap",
+          "make a mess",
+          "poop on the path",
+          "pooping",
+          "pooping everywhere",
+          "poop on everything",
+          "shit"
+        ],
+        "f": "A goose grazes all day, and what goes in comes out — mostly onto Two Row Path."
+      },
+      {
+        "a": "Honk",
+        "t": 1,
+        "alt": [
+          "honking",
+          "honks",
+          "honk loudly",
+          "make noise",
+          "squawk",
+          "scream",
+          "yell",
+          "loud",
+          "wake you up",
+          "wake me up",
+          "yell at you",
+          "scream at you"
+        ],
+        "f": "The honking starts before your 8:30 alarm and does not take reading week off."
+      },
+      {
+        "a": "Nest",
+        "t": 2,
+        "alt": [
+          "nesting",
+          "build nests",
+          "make nests",
+          "lay eggs",
+          "sit on eggs",
+          "eggs",
+          "incubate",
+          "sit on nests",
+          "guard nest",
+          "guard the nest",
+          "protect nest",
+          "protect eggs",
+          "defend nest",
+          "nesting season",
+          "sit"
+        ],
+        "f": "Nests hold 5–10 eggs and are federally protected, so UW can't move them. You move instead."
+      },
+      {
+        "a": "Guard their goslings",
+        "t": 2,
+        "alt": [
+          "goslings",
+          "baby geese",
+          "babies",
+          "have babies",
+          "raise goslings",
+          "guard babies",
+          "protect babies",
+          "protect goslings",
+          "baby goslings",
+          "have goslings",
+          "raise babies"
+        ],
+        "f": "Goslings are the cutest thing on campus each May. Their parents enforce an admire-from-afar policy."
+      },
+      {
+        "a": "Block the path",
+        "t": 2,
+        "alt": [
+          "block paths",
+          "block the sidewalk",
+          "block the way",
+          "stand in the way",
+          "block doors",
+          "refuse to move",
+          "wont move",
+          "block the door",
+          "blocking the path",
+          "blocking the sidewalk",
+          "blocking paths",
+          "stand in the middle of the path"
+        ],
+        "f": "A goose in the middle of the path is a toll booth. The toll is a detour around the building."
+      },
+      {
+        "a": "Eat grass",
+        "t": 2,
+        "alt": [
+          "graze",
+          "grazing",
+          "eat",
+          "eating",
+          "eat the lawn",
+          "forage",
+          "eat grass",
+          "drink",
+          "drink water"
+        ],
+        "f": "Canada geese are grazers, and every campus lawn is an all-you-can-eat buffet."
+      },
+      {
+        "a": "Stare you down",
+        "t": 2,
+        "alt": [
+          "stare",
+          "staring",
+          "glare",
+          "stare at you",
+          "judge you",
+          "judge",
+          "watch you",
+          "death stare"
+        ],
+        "f": "'Stare into its eyes and back away slowly' — a 2019 r/uwaterloo tip for a goose pair near MC."
+      },
+      {
+        "a": "Cross Ring Road",
+        "t": 2,
+        "alt": [
+          "cross the road",
+          "cross road",
+          "cross the street",
+          "stop traffic",
+          "jaywalk",
+          "walk on the road",
+          "hold up traffic",
+          "hold up the bus",
+          "block traffic",
+          "crossing the road",
+          "crossing ring road"
+        ],
+        "f": "Ring Road traffic stops for exactly one thing without complaint: a goose family crossing."
+      },
+      {
+        "a": "Swim",
+        "t": 2,
+        "alt": [
+          "swimming",
+          "float",
+          "paddle",
+          "swim in laurel creek",
+          "swim in columbia lake",
+          "swim in the pond",
+          "go in the water",
+          "float on the lake",
+          "swim in the lake"
+        ],
+        "f": "Laurel Creek and Columbia Lake give campus geese waterfront property students can't afford."
+      },
+      {
+        "a": "Spread their wings",
+        "t": 3,
+        "alt": [
+          "flap wings",
+          "flap",
+          "flapping",
+          "spread wings",
+          "wing flap",
+          "puff up",
+          "look big",
+          "wings out",
+          "spreading wings"
+        ],
+        "f": "Raised wings and an open beak are exactly what Waddleloo's AI scores as goose aggression."
+      },
+      {
+        "a": "Fly in a V",
+        "t": 3,
+        "alt": [
+          "v formation",
+          "fly in formation",
+          "fly",
+          "flying",
+          "fly overhead",
+          "fly away",
+          "take off"
+        ],
+        "f": "Flying in a V lets each goose ride the updraft of the one ahead. Teamwork, unlike group projects."
+      },
+      {
+        "a": "Migrate",
+        "t": 3,
+        "alt": [
+          "migration",
+          "fly south",
+          "go south",
+          "leave for winter",
+          "leave in winter",
+          "migrating",
+          "flying south"
+        ],
+        "f": "Plenty of urban geese skip migration entirely. Waterloo’s are year-round tenants."
+      },
+      {
+        "a": "Bite",
+        "t": 3,
+        "alt": [
+          "biting",
+          "bite people",
+          "nip",
+          "peck",
+          "pecking",
+          "bite you"
+        ],
+        "f": "Geese have no teeth, but serrated bill edges make a nip memorable anyway."
+      },
+      {
+        "a": "Stand on one leg",
+        "t": 3,
+        "alt": [
+          "one leg",
+          "sleep",
+          "sleeping",
+          "nap",
+          "rest",
+          "tuck their head",
+          "sleep on one leg"
+        ],
+        "f": "Standing on one leg saves body heat. Plotting is a separate activity."
+      },
+      {
+        "a": "Nest by building doors",
+        "t": 3,
+        "alt": [
+          "nest by doors",
+          "nest at entrances",
+          "nest by the entrance",
+          "guard the door",
+          "guard doors",
+          "nest on planters",
+          "nest by buildings"
+        ],
+        "f": "A nest beside a busy doorway turns the side entrance into the main entrance until June."
+      },
+      {
+        "a": "Beg for food",
+        "t": 3,
+        "alt": [
+          "get fed",
+          "eat bread",
+          "beg",
+          "steal food",
+          "take food",
+          "eat your food",
+          "eat your lunch",
+          "get fed by people",
+          "begging",
+          "stealing food",
+          "steal lunch"
+        ],
+        "f": "Bread is junk food for geese, and a goose that has been fed once gets bolder forever."
+      },
+      {
+        "a": "March in a line",
+        "t": 3,
+        "alt": [
+          "walk in a line",
+          "single file",
+          "parade",
+          "march",
+          "walk in line",
+          "waddle",
+          "walk around",
+          "marching",
+          "waddling",
+          "walk slowly",
+          "wander",
+          "walk"
+        ],
+        "f": "A goose family in single file is the slowest, most unbothered parade on campus."
+      },
+      {
+        "a": "Fight each other",
+        "t": 3,
+        "alt": [
+          "fight",
+          "fighting",
+          "fight other geese",
+          "goose fight",
+          "territorial",
+          "defend territory",
+          "civil war"
+        ],
+        "f": "'Goose Civil War' was a real r/uwaterloo post title. Spring is territorial."
+      },
+      {
+        "a": "Loiter on the lawns",
+        "t": 3,
+        "alt": [
+          "loiter",
+          "stand around",
+          "chill",
+          "hang out",
+          "sit around",
+          "sit on the grass",
+          "sunbathe",
+          "exist",
+          "rule campus",
+          "own campus",
+          "hang around",
+          "own the place"
+        ],
+        "f": "Most of a goose’s day is loitering on lawns with the confidence of someone who owns the place."
+      },
+      {
+        "a": "Preen",
+        "t": 3,
+        "alt": [
+          "preening",
+          "clean feathers",
+          "groom",
+          "grooming",
+          "clean themselves",
+          "bathe"
+        ],
+        "f": "Oiling every feather keeps a goose waterproof. It also looks like a very long skincare routine."
+      },
+      {
+        "a": "Pose for photos",
+        "t": 3,
+        "alt": [
+          "get photographed",
+          "photos",
+          "look majestic",
+          "be photogenic",
+          "selfies",
+          "pose"
+        ],
+        "f": "Gosling photos are a spring tradition, ideally taken from a respectful distance."
+      },
+      {
+        "a": "Moult",
+        "t": 4,
+        "alt": [
+          "molt",
+          "molting",
+          "moulting",
+          "lose feathers",
+          "shed feathers",
+          "cant fly"
+        ],
+        "f": "Each summer adults moult their flight feathers and stay grounded for weeks."
+      },
+      {
+        "a": "Mate for life",
+        "t": 4,
+        "alt": [
+          "mate",
+          "pair up",
+          "partner for life",
+          "stay together",
+          "pair for life"
+        ],
+        "f": "Canada geese usually pair for life and raise their goslings as a team."
+      },
+      {
+        "a": "Nest on the V1 roof",
+        "t": 4,
+        "alt": [
+          "nest on the roof",
+          "roof",
+          "rooftop",
+          "v1 roof",
+          "nest on v1",
+          "nest on roofs"
+        ],
+        "f": "Waddleloo has logged a nest in the bushes on the V1 roof. Geese appreciate a view."
+      },
+      {
+        "a": "Smack you in the head",
+        "t": 4,
+        "alt": [
+          "fly into you",
+          "hit you",
+          "smack you",
+          "slap you",
+          "wing slap",
+          "hit people",
+          "fly at your head",
+          "dive bomb"
+        ],
+        "f": "A 2017 post: a goose 'collided with the back of my head.' The rest is not for this game."
+      },
+      {
+        "a": "Become memes",
+        "t": 4,
+        "alt": [
+          "meme",
+          "memes",
+          "be a meme",
+          "go viral",
+          "become a mascot",
+          "mascot",
+          "merch",
+          "be famous"
+        ],
+        "f": "Maclean's crowned them UW's 'Most Bizarre New Mascot' in 2012. They've only grown in office."
+      },
+      {
+        "a": "Get mapped",
+        "t": 4,
+        "alt": [
+          "goose watch",
+          "goosewatch",
+          "goose map",
+          "waddleloo",
+          "get tracked",
+          "show up on goose watch"
+        ],
+        "f": "UW’s Goose Watch map began in 2016. A first-year CS student’s AI map, Waddleloo, joined in 2026."
+      },
+      {
+        "a": "Inspire a tattoo",
+        "t": 5,
+        "alt": [
+          "tattoo",
+          "goose tattoo",
+          "get tattooed",
+          "inspire tattoos"
+        ],
+        "f": "A 2016 r/uwaterloo post promised a goose tattoo at 2,000 upvotes. It got over 46,000."
+      },
+      {
+        "a": "Get a statue",
+        "t": 5,
+        "alt": [
+          "statue",
+          "goose statue",
+          "get a statue",
+          "pose for a statue"
+        ],
+        "f": "WUSA put a wings-spread goose statue outside the PAC in 2024. Cost: about $33,000."
+      },
+      {
+        "a": "Visit Laurier",
+        "t": 5,
+        "alt": [
+          "laurier",
+          "go to laurier",
+          "fly to laurier",
+          "visit wlu",
+          "cross university ave"
+        ],
+        "f": "Waddleloo expanded its goose map to Laurier in 2026. Geese do not respect University Ave."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "duck",
+          "ducks",
+          "quack"
+        ],
+        "say": "Wrong bird. Ducks are the campus’s chill neighbours."
+      },
+      {
+        "alt": [
+          "be nice",
+          "be friendly",
+          "cuddle",
+          "be cute",
+          "let you pet them"
+        ],
+        "say": "Bold claim. Waddleloo’s aggression scores would like a word."
+      },
+      {
+        "alt": [
+          "go to class",
+          "attend class",
+          "study",
+          "attend lectures"
+        ],
+        "say": "They’re auditing. No credit."
+      },
+      {
+        "alt": [
+          "pay tuition",
+          "pay rent"
+        ],
+        "say": "Geese are exempt from tuition. Also from rent, rules and consequences."
+      },
+      {
+        "alt": [
+          "apologize",
+          "say sorry"
+        ],
+        "say": "In recorded history, no goose has ever apologized."
+      }
+    ]
+  },
+  {
+    "id": "life-complaints",
+    "cat": "life",
+    "kind": "vibe",
+    "prompt": "Name something UW students complain about.",
+    "answers": [
+      {
+        "a": "The geese",
+        "t": 1,
+        "alt": [
+          "geese",
+          "goose",
+          "canada geese",
+          "goose attacks",
+          "angry geese",
+          "getting chased",
+          "goose poop",
+          "goose poo",
+          "poop",
+          "geese poop"
+        ],
+        "f": "Students complain about the geese all spring, then buy the goose plushie at the W Store."
+      },
+      {
+        "a": "The co-op search",
+        "t": 1,
+        "alt": [
+          "co-op",
+          "coop",
+          "co op",
+          "job hunt",
+          "job search",
+          "no co-op",
+          "unemployed",
+          "finding a job",
+          "internships",
+          "waterlooworks",
+          "no interviews",
+          "jobs",
+          "finding co-op",
+          "finding a co-op"
+        ],
+        "f": "Every term brings a fresh 'applied to dozens, zero interviews' post. Then cycle 2 arrives."
+      },
+      {
+        "a": "The weather",
+        "t": 1,
+        "alt": [
+          "weather",
+          "cold",
+          "winter",
+          "snow",
+          "freezing",
+          "wind",
+          "windchill",
+          "grey skies",
+          "slush"
+        ],
+        "f": "Somehow the wind always blows straight down Ring Road, in whichever direction you’re walking."
+      },
+      {
+        "a": "The workload",
+        "t": 1,
+        "alt": [
+          "too much work",
+          "homework",
+          "assignments",
+          "workload",
+          "school",
+          "courses",
+          "hard courses",
+          "difficulty",
+          "the grind",
+          "stress",
+          "course load",
+          "hard",
+          "too hard",
+          "difficult"
+        ],
+        "f": "'Waterloo's Paradox' — overworked yet somehow accomplishing nothing — was coined on r/uwaterloo in 2021."
+      },
+      {
+        "a": "Exams and midterms",
+        "t": 1,
+        "alt": [
+          "exams",
+          "midterms",
+          "finals",
+          "exam season",
+          "tests",
+          "final exams",
+          "evening midterms"
+        ],
+        "f": "Big first-year midterms often run in the evening — after a full day of class."
+      },
+      {
+        "a": "Grades and averages",
+        "t": 2,
+        "alt": [
+          "grades",
+          "marks",
+          "low marks",
+          "class averages",
+          "curve",
+          "grade deflation",
+          "gpa",
+          "averages",
+          "no curve",
+          "bell curve",
+          "deflation"
+        ],
+        "f": "A 70 that beats the class average is a uniquely Waterloo flavour of victory."
+      },
+      {
+        "a": "Tuition and fees",
+        "t": 2,
+        "alt": [
+          "tuition",
+          "fees",
+          "cost",
+          "money",
+          "expensive",
+          "being broke",
+          "international fees",
+          "co-op fee",
+          "coop fee"
+        ],
+        "f": "The fee statement on Quest: the only document nobody rereads for fun."
+      },
+      {
+        "a": "Housing and rent",
+        "t": 2,
+        "alt": [
+          "rent",
+          "housing",
+          "landlords",
+          "finding housing",
+          "sublets",
+          "subletting",
+          "leases",
+          "apartments",
+          "cost of living",
+          "rent prices",
+          "housing crisis"
+        ],
+        "f": "Co-op means a new sublet every four months. In 2016 ICON’s tenants started the year in hotels."
+      },
+      {
+        "a": "Campus food",
+        "t": 2,
+        "alt": [
+          "food",
+          "food prices",
+          "meal plan",
+          "cafeteria",
+          "caf food",
+          "res food",
+          "dining hall",
+          "food services",
+          "expensive food",
+          "the plaza",
+          "plaza"
+        ],
+        "f": "Food complaints are universal. At UW they usually end with a walk across to the Plaza."
+      },
+      {
+        "a": "Construction",
+        "t": 2,
+        "alt": [
+          "m4",
+          "math 4",
+          "fences",
+          "detours",
+          "cranes",
+          "closed paths",
+          "the bridge",
+          "mc dc bridge",
+          "construction noise",
+          "noise",
+          "construction"
+        ],
+        "f": "The subreddit's oldest running joke: a new engineering building is always 'coming.' Always."
+      },
+      {
+        "a": "8:30 a.m. classes",
+        "t": 2,
+        "alt": [
+          "830",
+          "8:30",
+          "8:30s",
+          "8:30 classes",
+          "early classes",
+          "morning classes",
+          "8am classes",
+          "early lectures",
+          "early mornings"
+        ],
+        "f": "A residence ambassador's top advice to new students: avoid 8:30s if you can."
+      },
+      {
+        "a": "Profs and TAs",
+        "t": 2,
+        "alt": [
+          "profs",
+          "professors",
+          "prof",
+          "tas",
+          "ta",
+          "bad profs",
+          "teaching",
+          "instructors",
+          "lecturers",
+          "bad prof",
+          "bad professors",
+          "teaching assistants"
+        ],
+        "f": "This is why UW Flow exists: students rate courses and profs so the next cohort is warned."
+      },
+      {
+        "a": "Group projects",
+        "t": 2,
+        "alt": [
+          "group project",
+          "group work",
+          "groupmates",
+          "teammates",
+          "group members",
+          "group assignments",
+          "partners"
+        ],
+        "f": "CS 246's final project is a group build — Chess, CC3k, or the UW-themed Watopoly."
+      },
+      {
+        "a": "Quest",
+        "t": 2,
+        "alt": [
+          "course selection",
+          "enrolment",
+          "enrollment",
+          "quest crashing",
+          "quest down",
+          "class full",
+          "waitlist"
+        ],
+        "f": "Enrolment day turns Quest into the most popular — and slowest — website in Canada."
+      },
+      {
+        "a": "Wi-Fi and eduroam",
+        "t": 2,
+        "alt": [
+          "wifi",
+          "wi fi",
+          "eduroam",
+          "internet",
+          "bad wifi",
+          "slow wifi",
+          "no wifi"
+        ],
+        "f": "mathNEWS calls eduroam 'the scapegoat for everything.' Eduroam has never disagreed."
+      },
+      {
+        "a": "Parking",
+        "t": 3,
+        "alt": [
+          "parking tickets",
+          "parking pass",
+          "parking lots",
+          "no parking",
+          "paying for parking"
+        ],
+        "f": "Parking passes, pay lots and tickets: the eternal triangle of driving to campus."
+      },
+      {
+        "a": "The Tims line",
+        "t": 3,
+        "alt": [
+          "tims line",
+          "timmies line",
+          "tim hortons",
+          "tims",
+          "timmies",
+          "coffee line",
+          "lineups",
+          "lines",
+          "long lines"
+        ],
+        "f": "The SLC Tims line peaks five minutes before every lecture, by a law of physics nobody has proven."
+      },
+      {
+        "a": "PD courses",
+        "t": 3,
+        "alt": [
+          "pd",
+          "pd1",
+          "watpd",
+          "professional development",
+          "pd assignments"
+        ],
+        "f": "The 2010s subreddit wiki summed up PD in one word: 'useless.' Every cohort since agrees."
+      },
+      {
+        "a": "Buses and the ION",
+        "t": 3,
+        "alt": [
+          "grt",
+          "bus",
+          "buses",
+          "ion",
+          "lrt",
+          "transit",
+          "late bus",
+          "the train",
+          "light rail",
+          "the 19"
+        ],
+        "f": "'Complain about the 19' is a genre of r/uwaterloo post all by itself."
+      },
+      {
+        "a": "Concrete buildings",
+        "t": 3,
+        "alt": [
+          "ugly buildings",
+          "concrete",
+          "brutalism",
+          "brutalist",
+          "architecture",
+          "buildings",
+          "no windows",
+          "v1 looks like a prison",
+          "ugly campus"
+        ],
+        "f": "The Beaverton joked that V1 shares an architect with a prison. Imprint later stood up for it."
+      },
+      {
+        "a": "Laurier",
+        "t": 3,
+        "alt": [
+          "wlu",
+          "golden hawks",
+          "laurier students",
+          "wilfrid laurier"
+        ],
+        "f": "'The high school down the street' — the oldest r/uwaterloo jab. Said lovingly. Mostly."
+      },
+      {
+        "a": "No study space",
+        "t": 3,
+        "alt": [
+          "study space",
+          "nowhere to study",
+          "no study spots",
+          "full library",
+          "library seats",
+          "no seats",
+          "study rooms",
+          "outlets",
+          "no outlets"
+        ],
+        "f": "During finals, a DC carrel next to a working outlet is the most valuable real estate in the region."
+      },
+      {
+        "a": "Not enough sleep",
+        "t": 3,
+        "alt": [
+          "sleep",
+          "no sleep",
+          "tired",
+          "being tired",
+          "sleep deprivation",
+          "all nighters"
+        ],
+        "f": "Sleep is the first thing a Waterloo term cuts, usually right after the reading-week plans."
+      },
+      {
+        "a": "The competition",
+        "t": 3,
+        "alt": [
+          "competition",
+          "competitive",
+          "cutthroat",
+          "toxic",
+          "grind culture",
+          "comparing yourself"
+        ],
+        "f": "Side projects and 'disruptive innovation' were running subreddit jokes long before LinkedIn."
+      },
+      {
+        "a": "Icy sidewalks",
+        "t": 4,
+        "alt": [
+          "ice",
+          "icy",
+          "icy paths",
+          "black ice",
+          "slipping",
+          "salt",
+          "slippery"
+        ],
+        "f": "Thaw, refreeze, repeat: every path to MC is a skating rink at least once a winter."
+      },
+      {
+        "a": "Freezing PAC exams",
+        "t": 4,
+        "alt": [
+          "pac",
+          "exams in the pac",
+          "pac exams",
+          "cold pac",
+          "cold exam room",
+          "gym closed",
+          "pac closed"
+        ],
+        "f": "PAC doors unlock just 15 minutes before an exam, so the Registrar literally says dress warmly."
+      },
+      {
+        "a": "Marmoset release tests",
+        "t": 4,
+        "alt": [
+          "marmoset",
+          "release tests",
+          "public tests",
+          "failing tests",
+          "test cases",
+          "secret tests"
+        ],
+        "f": "Pass every public test, fail the release tests: a CS heartbreak with its own server."
+      },
+      {
+        "a": "Elevators",
+        "t": 4,
+        "alt": [
+          "elevator",
+          "slow elevators",
+          "mc elevators",
+          "broken elevator",
+          "dp elevators"
+        ],
+        "f": "Dana Porter's elevator 'ghost' was an April Fool's story that spooked real night custodians."
+      },
+      {
+        "a": "LEARN",
+        "t": 4,
+        "alt": [
+          "learn",
+          "d2l",
+          "learn is down",
+          "brightspace",
+          "crowdmark",
+          "piazza"
+        ],
+        "f": "When LEARN goes down the night before a deadline, so does the mood of the entire subreddit."
+      },
+      {
+        "a": "Printing",
+        "t": 4,
+        "alt": [
+          "printers",
+          "printer",
+          "print",
+          "printer jam",
+          "printing costs"
+        ],
+        "f": "Every campus printer jams at precisely T-minus five minutes to the deadline."
+      },
+      {
+        "a": "Microwave lineups",
+        "t": 4,
+        "alt": [
+          "microwave",
+          "microwaves",
+          "microwave line",
+          "no microwaves"
+        ],
+        "f": "Noon at the SLC microwaves: a queue of identical containers of leftover rice."
+      },
+      {
+        "a": "Fire alarms",
+        "t": 4,
+        "alt": [
+          "fire alarm",
+          "fire drills",
+          "mkv fire alarms",
+          "res fire alarm"
+        ],
+        "f": "MKV's reputation in student guides: the quietest residence. Right up until the fire alarm."
+      },
+      {
+        "a": "WUSA",
+        "t": 4,
+        "alt": [
+          "feds",
+          "student union",
+          "wusa fees",
+          "federation of students"
+        ],
+        "f": "The student union was 'Feds' for decades. It's WUSA now, but Fed Bus kept the old name."
+      },
+      {
+        "a": "59.5%",
+        "t": 5,
+        "alt": [
+          "59.5",
+          "59.5%",
+          "595",
+          "failing average",
+          "minimum average"
+        ],
+        "f": "The meme wiki's '59.5%': the term average engineers needed to keep going. Every decimal counts."
+      },
+      {
+        "a": "The university slogan",
+        "t": 5,
+        "alt": [
+          "slogan",
+          "ideas start here",
+          "dreams end here",
+          "innovative",
+          "innovation"
+        ],
+        "f": "The old slogan 'Ideas Start Here' became 'Dreams End Here' on the subreddit. #Innovative."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "lazeez",
+          "on the rocks"
+        ],
+        "say": "Nobody complains about Lazeez. Lazeez is the cure."
+      },
+      {
+        "alt": [
+          "jobmine"
+        ],
+        "say": "Retired in 2016. Some complaints outlive their target."
+      },
+      {
+        "alt": [
+          "mr goose",
+          "thank mr goose"
+        ],
+        "say": "Complaining about Mr. Goose? Bold. He hears everything."
+      },
+      {
+        "alt": [
+          "co-op money",
+          "coop money",
+          "co-op pay"
+        ],
+        "say": "Nobody has ever complained about co-op money. Try the co-op fee."
+      },
+      {
+        "alt": [
+          "gender ratio",
+          "dating",
+          "no girlfriend",
+          "no boyfriend"
+        ],
+        "say": "We’re keeping this one about geese, Quest and the weather."
+      },
+      {
+        "alt": [
+          "nothing",
+          "no complaints"
+        ],
+        "say": "A UW student with no complaints? Check them for a goose bite."
+      }
+    ]
+  },
+  {
+    "id": "life-late-to-class",
+    "cat": "life",
+    "kind": "vibe",
+    "prompt": "Name a reason UW students are late to class.",
+    "answers": [
+      {
+        "a": "Overslept",
+        "t": 1,
+        "alt": [
+          "slept in",
+          "sleeping",
+          "sleep",
+          "alarm",
+          "missed alarm",
+          "woke up late",
+          "snooze",
+          "oversleeping",
+          "didnt wake up",
+          "late night",
+          "tired"
+        ],
+        "f": "The snooze button has cost more UW students an 8:30 lecture than any snowstorm."
+      },
+      {
+        "a": "Late bus or ION",
+        "t": 1,
+        "alt": [
+          "bus",
+          "late bus",
+          "missed bus",
+          "grt",
+          "ion",
+          "lrt",
+          "transit",
+          "train",
+          "missed the ion",
+          "bus was full",
+          "ion delay",
+          "grt late",
+          "missed the train"
+        ],
+        "f": "The ION stops right at campus, by DC. The timing just doesn’t always cooperate."
+      },
+      {
+        "a": "Geese in the way",
+        "t": 1,
+        "alt": [
+          "geese",
+          "goose",
+          "goose in the way",
+          "goose attack",
+          "chased by a goose",
+          "goose blocking the path",
+          "nesting goose",
+          "geese attack",
+          "goose chased me"
+        ],
+        "f": "A nesting goose by the door means taking the long way around. Every time. All spring."
+      },
+      {
+        "a": "The coffee line",
+        "t": 1,
+        "alt": [
+          "coffee",
+          "tim hortons",
+          "tims",
+          "timmies",
+          "tims line",
+          "starbucks",
+          "getting coffee",
+          "coffee run",
+          "lineup",
+          "line",
+          "tim hortons line",
+          "starbucks line",
+          "got coffee"
+        ],
+        "f": "Every UW student has gambled on the Tims line before a lecture. Few have won."
+      },
+      {
+        "a": "Snow and weather",
+        "t": 2,
+        "alt": [
+          "snow",
+          "weather",
+          "snowstorm",
+          "blizzard",
+          "rain",
+          "storm",
+          "cold",
+          "slush",
+          "raining"
+        ],
+        "f": "A fresh dump of snow adds ten minutes to every walk across campus."
+      },
+      {
+        "a": "Got lost",
+        "t": 2,
+        "alt": [
+          "lost",
+          "getting lost",
+          "wrong building",
+          "cant find the room",
+          "wrong room",
+          "couldnt find class",
+          "maze",
+          "pas",
+          "couldnt find room"
+        ],
+        "f": "The meme wiki's verdict: 'PAS building is a maze.' First-years confirm it every September."
+      },
+      {
+        "a": "Class across campus",
+        "t": 2,
+        "alt": [
+          "back to back classes",
+          "far class",
+          "long walk",
+          "walking",
+          "across campus",
+          "ten minute walk",
+          "previous class ran late",
+          "other side of campus",
+          "previous class",
+          "last class ran over",
+          "prof kept us late",
+          "lab ran late",
+          "lab"
+        ],
+        "f": "Ten minutes between classes is plenty — unless one is in EV3 and the other is in E7."
+      },
+      {
+        "a": "Phone and scrolling",
+        "t": 2,
+        "alt": [
+          "phone",
+          "tiktok",
+          "scrolling",
+          "instagram",
+          "reels",
+          "youtube",
+          "video games",
+          "gaming",
+          "netflix"
+        ],
+        "f": "'Just one more video' is the most expensive sentence in student time management."
+      },
+      {
+        "a": "Finishing an assignment",
+        "t": 2,
+        "alt": [
+          "assignment",
+          "homework",
+          "assignment due",
+          "submitting an assignment",
+          "finishing homework",
+          "up late studying",
+          "studying"
+        ],
+        "f": "Nothing like a 9 a.m. deadline to make you miss the 9 a.m. lecture."
+      },
+      {
+        "a": "Construction detour",
+        "t": 2,
+        "alt": [
+          "construction",
+          "detour",
+          "path closed",
+          "fences",
+          "closed path",
+          "road closed",
+          "bridge closed",
+          "no bridge"
+        ],
+        "f": "Since the MC–DC bridge came down in 2024, MC to DC means going outside. In January."
+      },
+      {
+        "a": "Getting ready",
+        "t": 2,
+        "alt": [
+          "shower",
+          "showering",
+          "hair",
+          "doing my hair",
+          "getting dressed",
+          "outfit",
+          "makeup",
+          "layering up"
+        ],
+        "f": "Layering up for −20 takes time. Add five minutes to every winter morning."
+      },
+      {
+        "a": "Breakfast",
+        "t": 2,
+        "alt": [
+          "eating",
+          "food",
+          "getting food",
+          "making breakfast",
+          "hungry",
+          "cooking",
+          "lunch"
+        ],
+        "f": "The most important meal of the day — apparently more important than the first 15 minutes of lecture."
+      },
+      {
+        "a": "It’s an 8:30",
+        "t": 3,
+        "alt": [
+          "830",
+          "8:30",
+          "8:30 class",
+          "8:30s",
+          "early class",
+          "morning class",
+          "too early"
+        ],
+        "f": "Attendance at 8:30 a.m. lectures falls steadily from week 1 to week 12."
+      },
+      {
+        "a": "A co-op interview",
+        "t": 3,
+        "alt": [
+          "interview",
+          "co-op interview",
+          "coop interview",
+          "job interview",
+          "interview at tatham",
+          "tatham"
+        ],
+        "f": "Interview period is the one time skipping class has a respectable excuse."
+      },
+      {
+        "a": "Slipped on ice",
+        "t": 3,
+        "alt": [
+          "ice",
+          "icy",
+          "slippery",
+          "slipped",
+          "icy sidewalks",
+          "fell",
+          "black ice"
+        ],
+        "f": "Walking carefully on black ice takes twice as long as walking quickly. Choose wisely."
+      },
+      {
+        "a": "Parking",
+        "t": 3,
+        "alt": [
+          "couldnt find parking",
+          "no parking",
+          "parking lot",
+          "parking spot",
+          "driving",
+          "traffic",
+          "car",
+          "uber"
+        ],
+        "f": "Finding a spot in a campus lot at 8:25 is a skill no course teaches."
+      },
+      {
+        "a": "Waiting for an elevator",
+        "t": 3,
+        "alt": [
+          "elevator",
+          "elevators",
+          "slow elevator",
+          "mc elevator",
+          "stairs"
+        ],
+        "f": "Between classes, the stairs beat the elevator queue. Every single time."
+      },
+      {
+        "a": "Chatting with friends",
+        "t": 3,
+        "alt": [
+          "friends",
+          "talking",
+          "chatting",
+          "ran into a friend",
+          "socializing",
+          "talking to friends",
+          "gossip"
+        ],
+        "f": "'Quick hello' in the SLC is the longest unit of time known to science."
+      },
+      {
+        "a": "Applying to jobs",
+        "t": 3,
+        "alt": [
+          "job applications",
+          "applications",
+          "applying",
+          "waterlooworks",
+          "co-op applications",
+          "application deadline",
+          "applying to jobs"
+        ],
+        "f": "WaterlooWorks postings close on their own schedule, not your lecture’s."
+      },
+      {
+        "a": "The gym",
+        "t": 3,
+        "alt": [
+          "gym",
+          "working out",
+          "workout",
+          "cif",
+          "lifting",
+          "pac gym"
+        ],
+        "f": "The CIF and PAC weight rooms peak in January, powered by resolutions."
+      },
+      {
+        "a": "Bike trouble",
+        "t": 3,
+        "alt": [
+          "bike",
+          "biking",
+          "flat tire",
+          "bike lock",
+          "locking my bike",
+          "cycling",
+          "scooter"
+        ],
+        "f": "In the LRT-construction years, one UW cyclist shovelled 300 m of the Laurel Trail himself."
+      },
+      {
+        "a": "Printing",
+        "t": 3,
+        "alt": [
+          "printer",
+          "print",
+          "printer jam",
+          "print notes",
+          "printing an assignment"
+        ],
+        "f": "The printer always jams when you need it most. Physics, probably."
+      },
+      {
+        "a": "Washroom stop",
+        "t": 3,
+        "alt": [
+          "bathroom",
+          "washroom",
+          "toilet",
+          "restroom",
+          "bathroom break"
+        ],
+        "f": "The nearest washroom in MC is always on the floor you aren’t on."
+      },
+      {
+        "a": "Just didn’t rush",
+        "t": 3,
+        "alt": [
+          "lazy",
+          "walked slowly",
+          "walking slow",
+          "didnt care",
+          "no motivation",
+          "unmotivated",
+          "didnt feel like it"
+        ],
+        "f": "Some mornings the walk to MC takes the scenic route. Through the SLC. Via Tims."
+      },
+      {
+        "a": "Fire alarm",
+        "t": 4,
+        "alt": [
+          "fire drill",
+          "fire alarm in res",
+          "evacuation",
+          "alarm went off"
+        ],
+        "f": "Nothing empties a residence faster than a fire alarm at 7 a.m."
+      },
+      {
+        "a": "Microwave line",
+        "t": 4,
+        "alt": [
+          "microwave",
+          "microwave line",
+          "heating lunch",
+          "microwaves"
+        ],
+        "f": "Noon at the campus microwaves: identical containers of rice, one minute thirty each."
+      },
+      {
+        "a": "Laundry",
+        "t": 4,
+        "alt": [
+          "doing laundry",
+          "laundry room",
+          "washing machine",
+          "dryer"
+        ],
+        "f": "The only free machine in res laundry is always mid-cycle with someone else’s socks."
+      },
+      {
+        "a": "Office hours ran over",
+        "t": 4,
+        "alt": [
+          "office hours",
+          "talking to the prof",
+          "asking the ta",
+          "question after class",
+          "talking to prof"
+        ],
+        "f": "The question after the last lecture ran into the start of the next one. Worth it."
+      },
+      {
+        "a": "The Plaza lineup",
+        "t": 4,
+        "alt": [
+          "plaza",
+          "lazeez",
+          "lazeez line",
+          "getting lazeez",
+          "plaza line"
+        ],
+        "f": "Lunch from across University Ave: the line is short until you’re in it."
+      },
+      {
+        "a": "Still on co-op time",
+        "t": 5,
+        "alt": [
+          "jet lag",
+          "time zone",
+          "timezone",
+          "california time",
+          "pacific time",
+          "west coast time",
+          "co-op time"
+        ],
+        "f": "Back from a Cali co-op, some students spend week one three hours behind. Cali or bust; also Cali or late."
+      },
+      {
+        "a": "Room change",
+        "t": 5,
+        "alt": [
+          "room changed",
+          "classroom changed",
+          "class moved",
+          "moved rooms",
+          "location change",
+          "new room"
+        ],
+        "f": "The room changed on Quest last night. The email went to the inbox you never check."
+      },
+      {
+        "a": "Took the tunnels",
+        "t": 5,
+        "alt": [
+          "tunnels",
+          "tunnel",
+          "walking indoors",
+          "indoor route",
+          "watisrain",
+          "bridges"
+        ],
+        "f": "WATisRain routes you through tunnels and bridges for the least time outdoors — not the least time overall."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "class cancelled",
+          "class was cancelled",
+          "no class"
+        ],
+        "say": "Then you’re not late. You’re early to nothing."
+      },
+      {
+        "alt": [
+          "skipping",
+          "skipped",
+          "didnt go"
+        ],
+        "say": "Skipping isn’t being late. It’s being very, very late."
+      },
+      {
+        "alt": [
+          "never late",
+          "im never late",
+          "not late"
+        ],
+        "say": "Never late? Rank yourself 1. Then name a reason anyway."
+      }
+    ]
+  },
+  {
+    "id": "life-exam-season",
+    "cat": "life",
+    "kind": "vibe",
+    "prompt": "Name something students do during exam season.",
+    "answers": [
+      {
+        "a": "Study",
+        "t": 1,
+        "alt": [
+          "studying",
+          "cram",
+          "cramming",
+          "review",
+          "reviewing",
+          "study all day",
+          "study all night",
+          "read notes",
+          "read the textbook",
+          "textbook",
+          "make notes",
+          "flashcards",
+          "anki",
+          "review notes"
+        ],
+        "f": "Exam season at UW: a full-time job with no co-op pay."
+      },
+      {
+        "a": "Pull all-nighters",
+        "t": 1,
+        "alt": [
+          "all nighter",
+          "all nighters",
+          "stay up late",
+          "stay up all night",
+          "no sleep",
+          "not sleeping",
+          "late nights",
+          "not sleep"
+        ],
+        "f": "The all-nighter: undefeated at making a 9 a.m. exam feel personal."
+      },
+      {
+        "a": "Drink coffee",
+        "t": 1,
+        "alt": [
+          "coffee",
+          "caffeine",
+          "energy drinks",
+          "red bull",
+          "monster",
+          "celsius",
+          "double double",
+          "tims",
+          "timmies"
+        ],
+        "f": "Exam season is peak Tims season, measured in double-doubles."
+      },
+      {
+        "a": "Write exams",
+        "t": 1,
+        "alt": [
+          "write exams",
+          "take exams",
+          "exams",
+          "finals",
+          "write finals",
+          "take finals"
+        ],
+        "f": "Finals land wherever rows of desks fit: the PAC, CIF, or a lecture hall you never had class in."
+      },
+      {
+        "a": "Do past exams",
+        "t": 2,
+        "alt": [
+          "past exams",
+          "practice exams",
+          "old exams",
+          "past papers",
+          "exam bank",
+          "practice problems",
+          "past midterms"
+        ],
+        "f": "Past exams: the closest thing to a cheat code that’s actually allowed."
+      },
+      {
+        "a": "Camp in the library",
+        "t": 2,
+        "alt": [
+          "library",
+          "go to the library",
+          "dc",
+          "dc library",
+          "dp",
+          "dana porter",
+          "davis centre",
+          "study in the library",
+          "study in dc",
+          "study in dp",
+          "mc",
+          "e7"
+        ],
+        "f": "DP’s 7th and 8th floors are silent. Its 10th is for groups. All are full by 9 a.m."
+      },
+      {
+        "a": "Form study groups",
+        "t": 2,
+        "alt": [
+          "study group",
+          "study groups",
+          "group study",
+          "study with friends",
+          "study session",
+          "study buddy"
+        ],
+        "f": "Study groups: 40% studying, 60% complaining about the course, 100% necessary."
+      },
+      {
+        "a": "Procrastinate",
+        "t": 2,
+        "alt": [
+          "procrastination",
+          "procrastinating",
+          "watch netflix",
+          "scroll tiktok",
+          "avoid studying",
+          "youtube",
+          "doomscroll",
+          "netflix",
+          "tiktok",
+          "gaming"
+        ],
+        "f": "Productivity apps get downloaded in exam season so they can be ignored in exam season."
+      },
+      {
+        "a": "Live on junk food",
+        "t": 2,
+        "alt": [
+          "instant noodles",
+          "ramen",
+          "cup noodles",
+          "junk food",
+          "snacks",
+          "skip meals",
+          "mr noodles",
+          "order takeout",
+          "uber eats",
+          "eat",
+          "eat junk food"
+        ],
+        "f": "Nothing fuels an 11 p.m. review session like a cup of instant noodles."
+      },
+      {
+        "a": "Stress out",
+        "t": 2,
+        "alt": [
+          "stress",
+          "stressing",
+          "stressed",
+          "panic",
+          "freak out",
+          "freaking out",
+          "worry",
+          "cry",
+          "crying",
+          "crying thread"
+        ],
+        "f": "Everyone is a little frazzled in April and December. Everyone also pretends they aren’t."
+      },
+      {
+        "a": "Nap",
+        "t": 2,
+        "alt": [
+          "sleep",
+          "napping",
+          "power nap",
+          "sleep in",
+          "catch up on sleep",
+          "nap in mc"
+        ],
+        "f": "mathNEWS insists MC's Comfy Lounge is 'not for sleeping.' Maclean's named it best nap spot three times."
+      },
+      {
+        "a": "Buy a calculator",
+        "t": 2,
+        "alt": [
+          "calculator",
+          "calc",
+          "buy a calculator",
+          "borrow a calculator",
+          "casio",
+          "ti 30",
+          "scientific calculator"
+        ],
+        "f": "Calculators that worked fine all term suddenly need checking against the exam rules."
+      },
+      {
+        "a": "Book study rooms",
+        "t": 3,
+        "alt": [
+          "study room",
+          "study rooms",
+          "book a room",
+          "book rooms",
+          "group study room"
+        ],
+        "f": "Library group study rooms book out the minute exam season starts."
+      },
+      {
+        "a": "Make an aid sheet",
+        "t": 3,
+        "alt": [
+          "aid sheet",
+          "cheat sheet",
+          "formula sheet",
+          "crib sheet",
+          "cue card",
+          "cue cards",
+          "reference sheet"
+        ],
+        "f": "An allowed aid sheet unleashes some truly microscopic handwriting."
+      },
+      {
+        "a": "Go to office hours",
+        "t": 3,
+        "alt": [
+          "office hours",
+          "visit the prof",
+          "ta office hours",
+          "ask the ta",
+          "ask the prof",
+          "review session",
+          "tutorial"
+        ],
+        "f": "Office hours: empty all term, standing room only the week before the final."
+      },
+      {
+        "a": "Post on Piazza or Ed",
+        "t": 3,
+        "alt": [
+          "piazza",
+          "ed",
+          "ed discussion",
+          "course forum",
+          "ask questions online"
+        ],
+        "f": "Forum traffic spikes the night before, with questions the prof answered in week 2."
+      },
+      {
+        "a": "Rewatch lectures at 2x",
+        "t": 3,
+        "alt": [
+          "rewatch lectures",
+          "watch lectures",
+          "2x speed",
+          "lecture recordings",
+          "recordings"
+        ],
+        "f": "A whole term of recorded lectures, absorbed in one weekend at double speed. Allegedly."
+      },
+      {
+        "a": "Watch YouTube tutorials",
+        "t": 3,
+        "alt": [
+          "khan academy",
+          "organic chemistry tutor",
+          "youtube tutorials",
+          "tutor",
+          "tutoring",
+          "3blue1brown",
+          "online tutorials"
+        ],
+        "f": "A stranger on YouTube explaining your course better than the textbook: an exam-season classic."
+      },
+      {
+        "a": "Touch grass",
+        "t": 3,
+        "alt": [
+          "go outside",
+          "go for a walk",
+          "walk",
+          "fresh air",
+          "take a walk",
+          "walk around columbia lake"
+        ],
+        "f": "A lap of Columbia Lake: the cheapest study break on campus, geese permitting."
+      },
+      {
+        "a": "Skip lectures to study",
+        "t": 3,
+        "alt": [
+          "skip class",
+          "skip lectures",
+          "skipping class",
+          "skip tutorials",
+          "stop going to class"
+        ],
+        "f": "The last week of lectures empties out as everyone goes to \"study at home\" instead."
+      },
+      {
+        "a": "Refresh Quest for marks",
+        "t": 3,
+        "alt": [
+          "check quest",
+          "refresh quest",
+          "wait for marks",
+          "check marks",
+          "check grades",
+          "marks on quest",
+          "final grades"
+        ],
+        "f": "After the last exam comes the real final boss: refreshing Quest until marks appear."
+      },
+      {
+        "a": "Hit the gym",
+        "t": 3,
+        "alt": [
+          "run",
+          "running",
+          "gym",
+          "work out",
+          "workout",
+          "exercise",
+          "go for a run",
+          "cif"
+        ],
+        "f": "Exam season turns the PAC gyms into exam halls, so the gym crowd migrates to CIF."
+      },
+      {
+        "a": "Ask ChatGPT",
+        "t": 3,
+        "alt": [
+          "chatgpt",
+          "chat gpt",
+          "gpt",
+          "ai",
+          "claude",
+          "gemini",
+          "copilot",
+          "ask ai"
+        ],
+        "f": "AI tutors now join the 3 a.m. study session. They still can’t find you a seat in DC."
+      },
+      {
+        "a": "Deep-clean their room",
+        "t": 3,
+        "alt": [
+          "clean",
+          "clean my room",
+          "cleaning",
+          "do laundry",
+          "organize",
+          "tidy up",
+          "laundry"
+        ],
+        "f": "Rooms are never cleaner than the night before a final. Productive procrastination is still procrastination."
+      },
+      {
+        "a": "Go home",
+        "t": 3,
+        "alt": [
+          "going home",
+          "go home after exams",
+          "leave campus",
+          "fly home",
+          "visit family",
+          "packing",
+          "book flights",
+          "pack",
+          "move out"
+        ],
+        "f": "Fed Bus stops running when classes end, so exam-season trips home mean GO, Flix or a parent."
+      },
+      {
+        "a": "Write exams in the PAC",
+        "t": 4,
+        "alt": [
+          "pac",
+          "pac gym",
+          "exam in the pac",
+          "write in the pac",
+          "gym exams",
+          "exam hall"
+        ],
+        "f": "PAC exams use the South and West doors only, opened 15 minutes early. The Registrar says dress warmly."
+      },
+      {
+        "a": "Calculate the grade they need",
+        "t": 4,
+        "alt": [
+          "calculate grades",
+          "grade calculator",
+          "what do i need",
+          "calculate marks",
+          "calculate average",
+          "do the math"
+        ],
+        "f": "'What do I need on the final to pass?' is the most-solved equation of any UW term."
+      },
+      {
+        "a": "Look up their seat on Odyssey",
+        "t": 4,
+        "alt": [
+          "odyssey",
+          "find seat",
+          "check seat",
+          "exam seating",
+          "seat number",
+          "exam schedule"
+        ],
+        "f": "Odyssey tells you exactly which row of the PAC you’ll be sweating in."
+      },
+      {
+        "a": "Hunt for an outlet",
+        "t": 4,
+        "alt": [
+          "find an outlet",
+          "outlet",
+          "outlets",
+          "charging",
+          "find a plug",
+          "charge laptop",
+          "power outlet"
+        ],
+        "f": "The DC seat next to a working outlet is the most contested real estate on campus."
+      },
+      {
+        "a": "Eat Lazeez",
+        "t": 4,
+        "alt": [
+          "lazeez",
+          "on the rocks",
+          "plaza",
+          "shawarma",
+          "lazeez on the rocks"
+        ],
+        "f": "mathNEWS's official pro tip: eat Lazeez right before a midterm. Results not guaranteed."
+      },
+      {
+        "a": "Pull an SLC all-nighter",
+        "t": 4,
+        "alt": [
+          "slc",
+          "study in the slc",
+          "24 hour slc",
+          "sleep in the slc",
+          "flock stop"
+        ],
+        "f": "The SLC is open 24/7 — though Maclean's once named it the worst study spot on campus."
+      },
+      {
+        "a": "Wear something lucky",
+        "t": 4,
+        "alt": [
+          "lucky socks",
+          "lucky shirt",
+          "lucky charm",
+          "lucky pen",
+          "lucky hoodie",
+          "mr goose socks",
+          "goose socks"
+        ],
+        "f": "The W Store sells 'Mr Goose lucky socks.' Whether they work is between you and the goose."
+      },
+      {
+        "a": "Rub Porcellino’s snout",
+        "t": 5,
+        "alt": [
+          "porcellino",
+          "rub porcellino",
+          "rub the pig",
+          "the boar",
+          "rub the boar",
+          "pig",
+          "boar",
+          "rub the snout"
+        ],
+        "f": "The 700-lb bronze boar outside ML, donated in 1978. A snout rub is said to bring exam luck."
+      },
+      {
+        "a": "Thank Mr. Goose",
+        "t": 5,
+        "alt": [
+          "thank mr goose",
+          "mr goose",
+          "pray to mr goose",
+          "praise mr goose",
+          "pray",
+          "pray to the curve gods",
+          "curve gods"
+        ],
+        "f": "'Pray to the curve gods' and 'thank Mr. Goose' — r/uwaterloo's exam-season liturgy."
+      },
+      {
+        "a": "Check for the Pink Tie logo",
+        "t": 5,
+        "alt": [
+          "pink tie",
+          "pink tie calculator",
+          "approved calculator",
+          "pink tie sticker",
+          "pink tie logo"
+        ],
+        "f": "Math exams allow only calculators bearing the pink tie logo. Bring another and it’s mental arithmetic."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "cheat",
+          "cheating"
+        ],
+        "say": "Not an answer we can accept. MOSS agrees."
+      },
+      {
+        "alt": [
+          "skip the exam",
+          "skip exams",
+          "dont write"
+        ],
+        "say": "Bold strategy. Quest will remember."
+      },
+      {
+        "alt": [
+          "relax",
+          "chill",
+          "take a break"
+        ],
+        "say": "Relax? In exam season? Name something real."
+      },
+      {
+        "alt": [
+          "party",
+          "partying"
+        ],
+        "say": "The Bomber’s back, but exam season is not its peak. Try again."
+      }
+    ]
+  },
+  {
+    "id": "life-coop-process",
+    "cat": "life",
+    "kind": "fact",
+    "prompt": "Name a step or term from the UW co-op process.",
+    "note": "Official terms or what students call them.",
+    "answers": [
+      {
+        "a": "WaterlooWorks",
+        "t": 1,
+        "alt": [
+          "waterloo works",
+          "ww",
+          "waterlooworks portal"
+        ],
+        "f": "Replaced JobMine around 2016. Before launch, r/uwaterloo called it vaporware."
+      },
+      {
+        "a": "Interviews",
+        "t": 1,
+        "alt": [
+          "interview",
+          "interviewing",
+          "co-op interview",
+          "coop interview",
+          "interview period",
+          "job interview"
+        ],
+        "f": "Interview period: Zoom links, dress shirts over pyjama pants, and a lot of nerves."
+      },
+      {
+        "a": "Résumé",
+        "t": 1,
+        "alt": [
+          "resume",
+          "cv",
+          "resumes",
+          "resume critique",
+          "resume review"
+        ],
+        "f": "One page, tailored for 50 postings, uploaded to WaterlooWorks at 11:58 p.m."
+      },
+      {
+        "a": "Rankings",
+        "t": 1,
+        "alt": [
+          "rank match",
+          "rank/match",
+          "ranking",
+          "rank",
+          "ranking jobs",
+          "rank and match",
+          "rank day"
+        ],
+        "f": "After interviews, employers and students rank each other. The lowest combined score is a match."
+      },
+      {
+        "a": "Applications",
+        "t": 2,
+        "alt": [
+          "apply",
+          "applying",
+          "application",
+          "job applications",
+          "application package",
+          "deadline",
+          "application deadline"
+        ],
+        "f": "The package: résumé, cover letter, grade report and work history, bundled for every posting."
+      },
+      {
+        "a": "Matched",
+        "t": 2,
+        "alt": [
+          "match",
+          "the match",
+          "match day",
+          "getting matched",
+          "matching",
+          "match results"
+        ],
+        "f": "Rank two employers both as 1 and WaterlooWorks picks between them at random."
+      },
+      {
+        "a": "Offer (ranked 1)",
+        "t": 2,
+        "alt": [
+          "offer",
+          "got an offer",
+          "job offer",
+          "1 offer",
+          "ranked 1",
+          "ranked first",
+          "number 1 ranking",
+          "offer letter"
+        ],
+        "f": "'1 (Offer)' beside a job means that employer ranked you first. Screenshot it."
+      },
+      {
+        "a": "Cover letter",
+        "t": 2,
+        "alt": [
+          "cover letters",
+          "coverletter"
+        ],
+        "f": "A 2021 joke cover letter — 'Dear hiring manager,' then 'give job' on repeat — is r/uwaterloo canon."
+      },
+      {
+        "a": "Job postings",
+        "t": 2,
+        "alt": [
+          "postings",
+          "posting",
+          "job board",
+          "browsing postings",
+          "jobs",
+          "shortlist"
+        ],
+        "f": "Postings drop in batches, and the good ones collect hundreds of applicants."
+      },
+      {
+        "a": "Co-op fee",
+        "t": 2,
+        "alt": [
+          "coop fee",
+          "co op fee",
+          "co-op fees"
+        ],
+        "f": "Paid in instalments across terms — including the ones you spend still looking for a job."
+      },
+      {
+        "a": "Work term",
+        "t": 2,
+        "alt": [
+          "work terms",
+          "co-op term",
+          "coop term",
+          "placement",
+          "work placement",
+          "internship",
+          "onboarding",
+          "first day"
+        ],
+        "f": "Over 20,000 students are in Waterloo co-op, billed as the largest program of its kind anywhere."
+      },
+      {
+        "a": "Unmatched",
+        "t": 2,
+        "alt": [
+          "not matched",
+          "didnt get matched",
+          "no match",
+          "no co-op",
+          "no job"
+        ],
+        "f": "Unmatched after the main round? Cycle 2 and the continuous postings are still ahead."
+      },
+      {
+        "a": "Selected for interview",
+        "t": 3,
+        "alt": [
+          "selected",
+          "interview request",
+          "got an interview",
+          "interview selection"
+        ],
+        "f": "The best word on WaterlooWorks: “Selected.” It arrives exactly as midterms start."
+      },
+      {
+        "a": "Cycles",
+        "t": 3,
+        "alt": [
+          "cycle",
+          "cycle 1",
+          "cycle 2",
+          "main round",
+          "continuous round",
+          "first round",
+          "second round",
+          "continuous"
+        ],
+        "f": "Older grads say 'first round' and 'continuous round.' Today's students talk about cycle 2."
+      },
+      {
+        "a": "PD courses",
+        "t": 3,
+        "alt": [
+          "pd",
+          "pd1",
+          "pd 1",
+          "pd20",
+          "professional development",
+          "watpd",
+          "pd course"
+        ],
+        "f": "A 2019 r/uwaterloo post listing 'my CECA achievements' opened with: got a WatPD pen at TC."
+      },
+      {
+        "a": "Work-term report",
+        "t": 3,
+        "alt": [
+          "wkrpt",
+          "work report",
+          "work term report",
+          "co-op report",
+          "work reports",
+          "report",
+          "reflection",
+          "reflective report"
+        ],
+        "f": "'50 upgeese, and I'll include the top comment in my work report!' — a 2018 r/uwaterloo promise."
+      },
+      {
+        "a": "Direct offer",
+        "t": 3,
+        "alt": [
+          "direct offers",
+          "direct offer period"
+        ],
+        "f": "Some employers skip ranking entirely and make a direct offer during a set window."
+      },
+      {
+        "a": "Co-op advisor",
+        "t": 3,
+        "alt": [
+          "advisor",
+          "adviser",
+          "coop advisor",
+          "co op advisor",
+          "advisors",
+          "co-op adviser"
+        ],
+        "f": "'How much should you tip your co-op advisor?' — a real 2024 r/uwaterloo question. Please don't."
+      },
+      {
+        "a": "Grade report",
+        "t": 3,
+        "alt": [
+          "unofficial grade report",
+          "transcript",
+          "unofficial transcript",
+          "grades"
+        ],
+        "f": "Your unofficial grade report rides along with every single application."
+      },
+      {
+        "a": "Performance evaluation",
+        "t": 3,
+        "alt": [
+          "evaluation",
+          "employer evaluation",
+          "eval",
+          "work term evaluation",
+          "performance eval"
+        ],
+        "f": "Your employer rates the term, and the rating lands on your co-op record."
+      },
+      {
+        "a": "Arrange Own Job (AOJ)",
+        "t": 3,
+        "alt": [
+          "arranged own job",
+          "arrange your own job",
+          "own job",
+          "found my own job"
+        ],
+        "f": "Find a job outside WaterlooWorks and it can still count once co-op approves it."
+      },
+      {
+        "a": "Stream 4 or 8",
+        "t": 3,
+        "alt": [
+          "stream",
+          "stream 4",
+          "stream 8",
+          "4 stream",
+          "8 stream",
+          "co-op stream",
+          "co-op sequence",
+          "sequence"
+        ],
+        "f": "Stream 4 starts co-op in January of first year; stream 8 waits until May."
+      },
+      {
+        "a": "Not Ranked",
+        "t": 4,
+        "alt": [
+          "unranked",
+          "not ranked by employer"
+        ],
+        "f": "If an employer leaves you 'Not Ranked,' that job is off your list. Two words, whole story."
+      },
+      {
+        "a": "Not Interested",
+        "t": 4,
+        "alt": [
+          "not interested ranking"
+        ],
+        "f": "Students get up to ten 'Not Interested' rankings a term, and each needs a reason."
+      },
+      {
+        "a": "Outstanding rating",
+        "t": 4,
+        "alt": [
+          "outstanding",
+          "excellent",
+          "very good",
+          "outstanding performance",
+          "excellent performance"
+        ],
+        "f": "'Outstanding' tops the evaluation scale. Every term, someone asks how to get bumped up from Excellent."
+      },
+      {
+        "a": "Reneging",
+        "t": 4,
+        "alt": [
+          "renege",
+          "reneged",
+          "backing out",
+          "renege on an offer"
+        ],
+        "f": "Backing out of a match has real consequences. Co-op takes it very seriously."
+      },
+      {
+        "a": "Tatham Centre",
+        "t": 4,
+        "alt": [
+          "tatham",
+          "tatham center",
+          "tc"
+        ],
+        "f": "In-person interviews run out of the Tatham Centre. Find your room before you find your nerve."
+      },
+      {
+        "a": "CECA",
+        "t": 4,
+        "alt": [
+          "cee",
+          "ccd",
+          "co-op office",
+          "co-op department",
+          "cecs"
+        ],
+        "f": "'Formerly CEE, formerly formerly CECA' — mathNEWS keeping track of the co-op office's many names."
+      },
+      {
+        "a": "Credit (CR)",
+        "t": 5,
+        "alt": [
+          "co-op credit",
+          "no credit",
+          "ncr",
+          "work term credit"
+        ],
+        "f": "Any rating from Outstanding down to Marginal earns credit. Unsatisfactory gets NCR."
+      },
+      {
+        "a": "Full-Cycle Service (FCS)",
+        "t": 5,
+        "alt": [
+          "full cycle service",
+          "full cycle",
+          "fcs job board"
+        ],
+        "f": "The main WaterlooWorks board, where co-op runs postings, interviews and matching."
+      },
+      {
+        "a": "Employer-Student Direct (ESD)",
+        "t": 5,
+        "alt": [
+          "employer student direct",
+          "esd job board"
+        ],
+        "f": "The second WaterlooWorks board, where employers deal with students directly."
+      },
+      {
+        "a": "JobMine",
+        "t": 5,
+        "alt": [
+          "job mine"
+        ],
+        "f": "Retired around 2016. In 2014 even the co-op office admitted its power to fix JobMine was limited."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "cali or bust",
+          "cali",
+          "california"
+        ],
+        "say": "Cali or bust is a lifestyle, not a step. Though some treat it as one."
+      },
+      {
+        "alt": [
+          "linkedin"
+        ],
+        "say": "Optional, whatever LinkedIn tells you."
+      },
+      {
+        "alt": [
+          "leetcode",
+          "grind leetcode"
+        ],
+        "say": "Unofficial step zero for some. Not on WaterlooWorks."
+      },
+      {
+        "alt": [
+          "quest"
+        ],
+        "say": "Quest does courses. WaterlooWorks does jobs. Mixing them up is step one."
+      },
+      {
+        "alt": [
+          "give job"
+        ],
+        "say": "Legendary cover letter. Not an official step. Yet."
+      }
+    ]
+  },
+  {
+    "id": "life-coop-cities",
+    "cat": "life",
+    "kind": "fact",
+    "prompt": "Name a city where UW students do co-op terms.",
+    "note": "Name the city, not the company.",
+    "answers": [
+      {
+        "a": "Toronto",
+        "t": 1,
+        "alt": [
+          "t dot",
+          "the 6ix",
+          "the six",
+          "yyz",
+          "downtown toronto"
+        ],
+        "f": "The co-op city you don’t need a visa or a flight for — just the GO train."
+      },
+      {
+        "a": "San Francisco",
+        "t": 1,
+        "alt": [
+          "sf",
+          "san fran",
+          "frisco",
+          "bay area",
+          "the bay"
+        ],
+        "f": "'Cali or bust' is the subreddit's most legendary co-op dream. Imprint says most land in Canada."
+      },
+      {
+        "a": "Waterloo",
+        "t": 1,
+        "alt": [
+          "uptown waterloo",
+          "kw",
+          "kitchener waterloo",
+          "kitchener-waterloo",
+          "waterloo ontario"
+        ],
+        "f": "The co-op where you never sublet. OpenText’s headquarters sits in UW’s own R+T Park."
+      },
+      {
+        "a": "Seattle",
+        "t": 2,
+        "alt": [
+          "sea",
+          "seattle wa"
+        ],
+        "f": "Amazon’s hometown, where many a UW student has spent four rainy, well-paid months."
+      },
+      {
+        "a": "New York",
+        "t": 2,
+        "alt": [
+          "new york city",
+          "nyc",
+          "manhattan",
+          "ny",
+          "brooklyn"
+        ],
+        "f": "Trading firms like Jane Street and Bloomberg pull Waterloo co-ops to Manhattan."
+      },
+      {
+        "a": "Ottawa",
+        "t": 2,
+        "alt": [
+          "ottawa ontario",
+          "the capital",
+          "nations capital"
+        ],
+        "f": "Shopify was founded in Ottawa, and the federal public service is a big co-op employer."
+      },
+      {
+        "a": "Mississauga",
+        "t": 2,
+        "alt": [
+          "sauga",
+          "mississauga ontario",
+          "square one"
+        ],
+        "f": "GO bus 25 has run Waterloo to Square One since October 2009 — the co-op commuter’s lifeline."
+      },
+      {
+        "a": "Mountain View",
+        "t": 2,
+        "alt": [
+          "mtv",
+          "googleplex"
+        ],
+        "f": "Home of the Googleplex, Google’s headquarters."
+      },
+      {
+        "a": "Vancouver",
+        "t": 2,
+        "alt": [
+          "van",
+          "yvr",
+          "vancouver bc"
+        ],
+        "f": "Amazon and Microsoft both run big engineering offices there."
+      },
+      {
+        "a": "Kitchener",
+        "t": 3,
+        "alt": [
+          "kitchener ontario",
+          "downtown kitchener"
+        ],
+        "f": "Google’s KW office is in the old Breithaupt Block factory in downtown Kitchener."
+      },
+      {
+        "a": "Redmond",
+        "t": 3,
+        "alt": [
+          "redmond wa",
+          "redmond washington"
+        ],
+        "f": "Microsoft’s headquarters, just across the lake from Seattle."
+      },
+      {
+        "a": "Menlo Park",
+        "t": 3,
+        "alt": [
+          "menlo"
+        ],
+        "f": "Home of Meta’s headquarters."
+      },
+      {
+        "a": "Cupertino",
+        "t": 3,
+        "alt": [
+          "apple park"
+        ],
+        "f": "Home of Apple Park, Apple’s ring-shaped headquarters."
+      },
+      {
+        "a": "Montréal",
+        "t": 3,
+        "alt": [
+          "montreal",
+          "mtl",
+          "montreal quebec"
+        ],
+        "f": "Home to Ubisoft Montréal, one of the world’s largest game studios."
+      },
+      {
+        "a": "Markham",
+        "t": 3,
+        "alt": [
+          "markham ontario"
+        ],
+        "f": "AMD runs a big Markham campus, a legacy of graphics-chip maker ATI."
+      },
+      {
+        "a": "Palo Alto",
+        "t": 3,
+        "alt": [
+          "paloalto",
+          "stanford"
+        ],
+        "f": "HP’s hometown and Stanford’s next-door neighbour."
+      },
+      {
+        "a": "Los Angeles",
+        "t": 3,
+        "alt": [
+          "la",
+          "l a",
+          "los angeles ca"
+        ],
+        "f": "Riot Games, maker of League of Legends, is headquartered in West LA."
+      },
+      {
+        "a": "Boston",
+        "t": 3,
+        "alt": [
+          "boston ma",
+          "bos"
+        ],
+        "f": "Wayfair is headquartered in Boston."
+      },
+      {
+        "a": "Chicago",
+        "t": 3,
+        "alt": [
+          "chi",
+          "chicago il",
+          "chi town",
+          "windy city"
+        ],
+        "f": "A trading-firm hub: Jump Trading is headquartered there, and Optiver has a big office."
+      },
+      {
+        "a": "Sunnyvale",
+        "t": 4,
+        "alt": [
+          "sunnyvale ca"
+        ],
+        "f": "LinkedIn’s headquarters city, in the heart of Silicon Valley."
+      },
+      {
+        "a": "Santa Clara",
+        "t": 4,
+        "alt": [
+          "santa clara ca"
+        ],
+        "f": "Home of both NVIDIA’s and Intel’s headquarters."
+      },
+      {
+        "a": "San Jose",
+        "t": 4,
+        "alt": [
+          "san jose ca",
+          "sj"
+        ],
+        "f": "Adobe and Zoom are both headquartered in San Jose."
+      },
+      {
+        "a": "Bellevue",
+        "t": 4,
+        "alt": [
+          "bellevue wa"
+        ],
+        "f": "Valve and T-Mobile US both call Bellevue home."
+      },
+      {
+        "a": "Kirkland",
+        "t": 4,
+        "alt": [
+          "kirkland wa"
+        ],
+        "f": "Google runs a big engineering office in Kirkland, across Lake Washington from Seattle."
+      },
+      {
+        "a": "Kanata",
+        "t": 4,
+        "alt": [
+          "kanata north",
+          "kanata ottawa"
+        ],
+        "f": "Ottawa’s tech-park suburb, home to big Ciena and Nokia offices."
+      },
+      {
+        "a": "Austin",
+        "t": 4,
+        "alt": [
+          "austin tx",
+          "austin texas",
+          "atx"
+        ],
+        "f": "Tesla moved its headquarters to Austin in 2021."
+      },
+      {
+        "a": "Calgary",
+        "t": 4,
+        "alt": [
+          "yyc",
+          "calgary alberta",
+          "cowtown"
+        ],
+        "f": "WestJet is headquartered in Calgary, alongside many energy companies."
+      },
+      {
+        "a": "Cambridge, Ontario",
+        "t": 4,
+        "alt": [
+          "cambridge",
+          "cambridge on",
+          "cambridge ontario"
+        ],
+        "f": "Right next door, home to a big Toyota plant — and to UW’s School of Architecture."
+      },
+      {
+        "a": "Guelph",
+        "t": 4,
+        "alt": [
+          "guelph ontario"
+        ],
+        "f": "Auto-parts giant Linamar is headquartered in Guelph, half an hour up Highway 7."
+      },
+      {
+        "a": "Oakville",
+        "t": 4,
+        "alt": [
+          "oakville ontario"
+        ],
+        "f": "Ford of Canada’s headquarters and assembly plant are in Oakville."
+      },
+      {
+        "a": "London, Ontario",
+        "t": 4,
+        "alt": [
+          "london",
+          "london on",
+          "london ontario",
+          "the forest city"
+        ],
+        "f": "Fed Bus runs to London on Fridays, so this co-op still gets a ride back to campus."
+      },
+      {
+        "a": "Dublin",
+        "t": 4,
+        "alt": [
+          "dublin ireland"
+        ],
+        "f": "Google, Meta and Stripe all run their European headquarters out of Dublin."
+      },
+      {
+        "a": "London, UK",
+        "t": 5,
+        "alt": [
+          "london uk",
+          "london england",
+          "london united kingdom"
+        ],
+        "f": "Google DeepMind is headquartered in London."
+      },
+      {
+        "a": "Santa Monica",
+        "t": 5,
+        "alt": [
+          "santa monica ca"
+        ],
+        "f": "Snap, maker of Snapchat, is headquartered in Santa Monica."
+      },
+      {
+        "a": "San Diego",
+        "t": 5,
+        "alt": [
+          "san diego ca",
+          "sd"
+        ],
+        "f": "Qualcomm is headquartered in San Diego."
+      },
+      {
+        "a": "Zürich",
+        "t": 5,
+        "alt": [
+          "zurich",
+          "zurich switzerland"
+        ],
+        "f": "Google’s Zürich office is its largest engineering site in Europe."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "cali",
+          "california"
+        ],
+        "say": "Cali or bust — but name the city. Which one?"
+      },
+      {
+        "alt": [
+          "silicon valley"
+        ],
+        "say": "Name the city: Mountain View? Sunnyvale? Somewhere with a Caltrain stop."
+      },
+      {
+        "alt": [
+          "remote",
+          "wfh",
+          "work from home",
+          "my bedroom",
+          "home"
+        ],
+        "say": "Remote co-op is real, but your bedroom isn’t a city."
+      },
+      {
+        "alt": [
+          "laurier",
+          "wlu"
+        ],
+        "say": "A co-op at Laurier is technically a short commute. Not a city, though."
+      }
+    ]
+  },
+  {
+    "id": "life-websites",
+    "cat": "life",
+    "kind": "fact",
+    "prompt": "Name a website or app every UW student uses.",
+    "note": "UW systems and student favourites both count.",
+    "answers": [
+      {
+        "a": "Quest",
+        "t": 1,
+        "alt": [
+          "quest uwaterloo",
+          "quest portal"
+        ],
+        "f": "Enrolment, grades, fees and the dreaded course-selection day, all on one creaky portal."
+      },
+      {
+        "a": "LEARN",
+        "t": 1,
+        "alt": [
+          "d2l",
+          "brightspace",
+          "learn uwaterloo",
+          "d2l brightspace"
+        ],
+        "f": "'It's something we do here' — a UW student's 2016 reply when a Laurier student asked what LEARN was."
+      },
+      {
+        "a": "WaterlooWorks",
+        "t": 1,
+        "alt": [
+          "waterloo works",
+          "ww"
+        ],
+        "f": "Every co-op term starts here: postings, applications, interviews, rankings, match."
+      },
+      {
+        "a": "UW Flow",
+        "t": 2,
+        "alt": [
+          "uwflow",
+          "flow"
+        ],
+        "f": "Students quote it like scripture ('CLAS 104: 93% Easy'). It began as a prototype called Rate My Courses."
+      },
+      {
+        "a": "Piazza",
+        "t": 2,
+        "alt": [
+          "piazza com"
+        ],
+        "f": "The course Q&A board where 'Is this allowed?' gets asked forty different ways."
+      },
+      {
+        "a": "Crowdmark",
+        "t": 2,
+        "alt": [
+          "crowd mark"
+        ],
+        "f": "Scanned exams get marked here — which is why writing outside the answer box is a gamble."
+      },
+      {
+        "a": "r/uwaterloo",
+        "t": 2,
+        "alt": [
+          "reddit",
+          "uwaterloo reddit",
+          "r uwaterloo",
+          "subreddit"
+        ],
+        "f": "Goose sightings, chance-me posts and crying threads since 2009. A CS lecturer once dubbed UW a reddit school."
+      },
+      {
+        "a": "Outlook email",
+        "t": 2,
+        "alt": [
+          "outlook",
+          "email",
+          "uw email",
+          "microsoft 365",
+          "office 365",
+          "o365"
+        ],
+        "f": "Room changes, deadlines and co-op notices all arrive by email. Check it."
+      },
+      {
+        "a": "ChatGPT",
+        "t": 2,
+        "alt": [
+          "chat gpt",
+          "gpt",
+          "openai",
+          "ai",
+          "claude",
+          "gemini",
+          "copilot"
+        ],
+        "f": "The 3 a.m. study buddy that never needs a Tims run."
+      },
+      {
+        "a": "RateMyProfessors",
+        "t": 2,
+        "alt": [
+          "rmp",
+          "rate my prof",
+          "ratemyprof",
+          "rate my professor",
+          "rate my professors"
+        ],
+        "f": "Still checked, but at UW it usually plays second fiddle to UW Flow."
+      },
+      {
+        "a": "Discord",
+        "t": 2,
+        "alt": [
+          "discord server",
+          "course discord",
+          "discord servers"
+        ],
+        "f": "Unofficial course and program servers are where the real study groups happen."
+      },
+      {
+        "a": "Marmoset",
+        "t": 3,
+        "alt": [
+          "marmoset submission server",
+          "marmoset server"
+        ],
+        "f": "CS’s autograder: public tests before the deadline, release tests to break your heart."
+      },
+      {
+        "a": "Odyssey",
+        "t": 3,
+        "alt": [
+          "odyssey uwaterloo",
+          "exam seating"
+        ],
+        "f": "Where you find out which row of the PAC you’ll be writing your final in."
+      },
+      {
+        "a": "Portal",
+        "t": 3,
+        "alt": [
+          "uwaterloo portal",
+          "uw portal",
+          "portal app",
+          "waterloo app",
+          "waterloo portal"
+        ],
+        "f": "UWaterloo Portal is the university’s official student app."
+      },
+      {
+        "a": "Duo (2FA)",
+        "t": 3,
+        "alt": [
+          "duo",
+          "duo mobile",
+          "2fa",
+          "two factor",
+          "two factor authentication",
+          "watiam"
+        ],
+        "f": "Your phone is the second key to everything — and it’s always across the room."
+      },
+      {
+        "a": "Ed Discussion",
+        "t": 3,
+        "alt": [
+          "ed",
+          "edstem",
+          "ed stem"
+        ],
+        "f": "Many courses moved their Q&A from Piazza to Ed. The questions stayed exactly the same."
+      },
+      {
+        "a": "Möbius",
+        "t": 3,
+        "alt": [
+          "mobius",
+          "moebius"
+        ],
+        "f": "Maplesoft’s online math courseware, built in partnership with UW."
+      },
+      {
+        "a": "Schedule of Classes",
+        "t": 3,
+        "alt": [
+          "classes uwaterloo",
+          "class schedule",
+          "course schedule"
+        ],
+        "f": "The plain-text list of every section and enrolment count, refreshed obsessively at course selection."
+      },
+      {
+        "a": "LeetCode",
+        "t": 3,
+        "alt": [
+          "leet code",
+          "leetcode grind"
+        ],
+        "f": "'I want In-N-Out but I don't wanna grind leetcode' — a 2019 r/uwaterloo summary of Cali dreams."
+      },
+      {
+        "a": "WatCard",
+        "t": 3,
+        "alt": [
+          "watcard online",
+          "watcard funds",
+          "watcard balance"
+        ],
+        "f": "Top up the card that is also your ID, your meal plan and your laundry money."
+      },
+      {
+        "a": "GitHub",
+        "t": 3,
+        "alt": [
+          "git hub"
+        ],
+        "f": "Where the résumé side projects live. Finishing them is optional."
+      },
+      {
+        "a": "LinkedIn",
+        "t": 3,
+        "alt": [
+          "linked in"
+        ],
+        "f": "A 2024 r/uwaterloo humour post roasted everyone posting 'Incoming Intern' before day one."
+      },
+      {
+        "a": "Google Drive",
+        "t": 3,
+        "alt": [
+          "google docs",
+          "gdrive",
+          "docs",
+          "drive",
+          "google sheets",
+          "google slides"
+        ],
+        "f": "Every group project’s real home, whatever the course outline says."
+      },
+      {
+        "a": "Zoom",
+        "t": 3,
+        "alt": [
+          "zoom meetings"
+        ],
+        "f": "Office hours, online interviews and the occasional lecture all route through a Zoom link."
+      },
+      {
+        "a": "Microsoft Teams",
+        "t": 4,
+        "alt": [
+          "teams",
+          "ms teams"
+        ],
+        "f": "UW’s supported chat and meeting app for courses and group work."
+      },
+      {
+        "a": "MarkUs",
+        "t": 4,
+        "alt": [
+          "markus"
+        ],
+        "f": "'Submit early, submit often' — CS 135's motto for the assignments it collects on MarkUs."
+      },
+      {
+        "a": "iClicker",
+        "t": 4,
+        "alt": [
+          "i clicker",
+          "iclicker cloud",
+          "clicker"
+        ],
+        "f": "Answer in-class questions from your phone. Attendance, by any other name."
+      },
+      {
+        "a": "Transit app",
+        "t": 4,
+        "alt": [
+          "transit",
+          "grt app",
+          "grt",
+          "google maps",
+          "bus app"
+        ],
+        "f": "For watching the 201’s little bus icon not move."
+      },
+      {
+        "a": "Course outlines",
+        "t": 4,
+        "alt": [
+          "outline uwaterloo",
+          "outlines",
+          "course outline",
+          "syllabus"
+        ],
+        "f": "UW publishes outlines online, so you can check the grading scheme before you enrol."
+      },
+      {
+        "a": "Overleaf",
+        "t": 4,
+        "alt": [
+          "latex",
+          "overleaf latex"
+        ],
+        "f": "The go-to LaTeX editor — there’s even a UW work-term report template on it."
+      },
+      {
+        "a": "UW GitLab",
+        "t": 4,
+        "alt": [
+          "gitlab",
+          "git uwaterloo",
+          "uw git"
+        ],
+        "f": "UW hosts its own GitLab at git.uwaterloo.ca for course repos and group projects."
+      },
+      {
+        "a": "Wolfram Alpha",
+        "t": 4,
+        "alt": [
+          "wolfram",
+          "wolframalpha"
+        ],
+        "f": "The calculus student’s second opinion — and occasionally first."
+      },
+      {
+        "a": "Desmos",
+        "t": 4,
+        "alt": [
+          "desmos graphing"
+        ],
+        "f": "The graphing calculator that’s banned from your exam and open in every assignment tab."
+      },
+      {
+        "a": "Notion",
+        "t": 4,
+        "alt": [
+          "notion app"
+        ],
+        "f": "Home of the colour-coded term plan. Updated faithfully until about week 4."
+      },
+      {
+        "a": "WATisRain",
+        "t": 5,
+        "alt": [
+          "wat is rain",
+          "watisgrass"
+        ],
+        "f": "A student-built map that routes you through tunnels and bridges for the least time outdoors."
+      },
+      {
+        "a": "Waddleloo",
+        "t": 5,
+        "alt": [
+          "waddle loo"
+        ],
+        "f": "A first-year CS student’s 2026 AI goose map. It scores aggression from raised wings and open beaks."
+      },
+      {
+        "a": "Course perceptions",
+        "t": 5,
+        "alt": [
+          "perceptions",
+          "course evaluations",
+          "course evals",
+          "student course perceptions"
+        ],
+        "f": "The end-of-term surveys. Fill them out and future students thank you."
+      },
+      {
+        "a": "MOSS",
+        "t": 5,
+        "alt": [
+          "moss plagiarism",
+          "measure of software similarity"
+        ],
+        "f": "CS courses run assignments through MOSS to flag similar code. You don’t use it; it uses you."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "instagram",
+          "tiktok",
+          "youtube",
+          "google",
+          "facebook",
+          "snapchat",
+          "spotify",
+          "uber eats",
+          "doordash",
+          "netflix"
+        ],
+        "say": "Everyone on Earth uses that. Try one with a WatIAM login."
+      },
+      {
+        "alt": [
+          "jobmine",
+          "job mine"
+        ],
+        "say": "Retired around 2016. Pour one out."
+      },
+      {
+        "alt": [
+          "moodle",
+          "canvas",
+          "blackboard"
+        ],
+        "say": "That’s another school’s course site. Here we LEARN."
+      },
+      {
+        "alt": [
+          "gmail"
+        ],
+        "say": "Your UW mail lives in Outlook. Gmail is for the newsletters."
+      },
+      {
+        "alt": [
+          "mylearningspace",
+          "my learning space"
+        ],
+        "say": "That’s Laurier’s. Lovely neighbours, different login."
+      }
+    ]
+  },
+  {
+    "id": "life-languages",
+    "cat": "life",
+    "kind": "fact",
+    "prompt": "Name a programming language taught in UW courses.",
+    "note": "Past or present course work counts.",
+    "answers": [
+      {
+        "a": "Python",
+        "t": 1,
+        "alt": [
+          "python3",
+          "py"
+        ],
+        "f": "CS 116 walks students from Racket into Python."
+      },
+      {
+        "a": "Racket",
+        "t": 1,
+        "alt": [
+          "scheme",
+          "drracket",
+          "dr racket",
+          "beginning student",
+          "intermediate student"
+        ],
+        "f": "CS 135 runs on Racket in DrRacket: 'the design recipe' and a forest of parentheses."
+      },
+      {
+        "a": "C",
+        "t": 1,
+        "alt": [
+          "c lang",
+          "c language",
+          "c programming",
+          "ansi c"
+        ],
+        "f": "CS 136 swaps Racket for C — 'a source of midterm flashbacks,' says mathNEWS."
+      },
+      {
+        "a": "C++",
+        "t": 1,
+        "alt": [
+          "cpp",
+          "cplusplus",
+          "c plus plus"
+        ],
+        "f": "CS 246’s C++ final projects include Chess, Biquadris and the UW-themed Watopoly."
+      },
+      {
+        "a": "ARM64 assembly",
+        "t": 2,
+        "alt": [
+          "arm",
+          "arm64",
+          "aarch64",
+          "arm assembly",
+          "assembly",
+          "asm",
+          "assembly language"
+        ],
+        "f": "CS 241 now has students assemble and compile all the way down to ARM64 machine code."
+      },
+      {
+        "a": "Java",
+        "t": 2,
+        "alt": [
+          "java swing",
+          "javafx"
+        ],
+        "f": "Joos, the language CS 444 students write a compiler for, is a pared-down Java."
+      },
+      {
+        "a": "SQL",
+        "t": 2,
+        "alt": [
+          "mysql",
+          "postgres",
+          "postgresql",
+          "sqlite",
+          "sequel"
+        ],
+        "f": "CS 348 teaches databases through SQL — the one language every co-op posting seems to want."
+      },
+      {
+        "a": "Bash",
+        "t": 2,
+        "alt": [
+          "shell",
+          "shell scripting",
+          "bash scripting",
+          "linux shell",
+          "unix shell",
+          "terminal",
+          "zsh"
+        ],
+        "f": "CS 246 opens with the Unix shell and bash scripts before a single line of C++."
+      },
+      {
+        "a": "MATLAB",
+        "t": 2,
+        "alt": [
+          "mat lab"
+        ],
+        "f": "CS 370, numerical computation, lists MATLAB as its course software."
+      },
+      {
+        "a": "MIPS assembly",
+        "t": 3,
+        "alt": [
+          "mips"
+        ],
+        "f": "CS 241 ran on MIPS for years before moving to ARM64. Alumni still dream in jr $31."
+      },
+      {
+        "a": "TypeScript",
+        "t": 3,
+        "alt": [
+          "typescript",
+          "ts",
+          "javascript",
+          "js",
+          "java script"
+        ],
+        "f": "CS 349 builds user interfaces in the browser with TypeScript."
+      },
+      {
+        "a": "Kotlin",
+        "t": 3,
+        "alt": [
+          "kt"
+        ],
+        "f": "CS 346, the application development course, is built around Kotlin."
+      },
+      {
+        "a": "R",
+        "t": 3,
+        "alt": [
+          "r language",
+          "r programming",
+          "rstudio",
+          "r studio"
+        ],
+        "f": "Statistics courses like STAT 231 do their data analysis in R."
+      },
+      {
+        "a": "Haskell",
+        "t": 3,
+        "alt": [
+          "ghc"
+        ],
+        "f": "CS 442 covers typed functional languages like Haskell."
+      },
+      {
+        "a": "Rust",
+        "t": 3,
+        "alt": [
+          "rust lang",
+          "rustlang"
+        ],
+        "f": "ECE 459, Programming for Performance, chases its speed-ups in Rust."
+      },
+      {
+        "a": "WLP4",
+        "t": 4,
+        "alt": [
+          "wlp 4"
+        ],
+        "f": "The tiny C-like language CS 241 students write an entire compiler for."
+      },
+      {
+        "a": "Micro-C++",
+        "t": 4,
+        "alt": [
+          "uc++",
+          "micro c++",
+          "microc++",
+          "uc plus plus",
+          "u c++",
+          "mu c++",
+          "ucpp"
+        ],
+        "f": "μC++ is Peter Buhr’s concurrent dialect of C++, and the language of CS 343."
+      },
+      {
+        "a": "Joos",
+        "t": 4,
+        "alt": [
+          "joos 1w",
+          "joos1w"
+        ],
+        "f": "CS 444 students spend a term building a compiler for Joos, a pared-down Java."
+      },
+      {
+        "a": "Prolog",
+        "t": 4,
+        "alt": [
+          "pro log"
+        ],
+        "f": "CS 442’s logic-programming module is taught in Prolog."
+      },
+      {
+        "a": "VHDL",
+        "t": 4,
+        "alt": [
+          "hdl",
+          "hardware description language"
+        ],
+        "f": "ECE 327 students design an edge-detector circuit in VHDL."
+      },
+      {
+        "a": "OCaml",
+        "t": 4,
+        "alt": [
+          "o caml",
+          "caml"
+        ],
+        "f": "Listed in CS 442 among languages built on typed lambda calculus."
+      },
+      {
+        "a": "Lisp",
+        "t": 4,
+        "alt": [
+          "common lisp"
+        ],
+        "f": "CS 442 starts with untyped lambda calculus — Lisp territory."
+      },
+      {
+        "a": "Maple",
+        "t": 4,
+        "alt": [
+          "maplesoft"
+        ],
+        "f": "Born at UW’s Symbolic Computation Group in 1980, then spun out as Maplesoft."
+      },
+      {
+        "a": "Standard ML",
+        "t": 5,
+        "alt": [
+          "sml",
+          "ml"
+        ],
+        "f": "CS 442 covers SML and ML-style parametric polymorphism."
+      },
+      {
+        "a": "Go",
+        "t": 5,
+        "alt": [
+          "golang",
+          "go lang"
+        ],
+        "f": "CS 452 (the model-trains course) introduces Golang as an extra topic."
+      },
+      {
+        "a": "Fortran",
+        "t": 5,
+        "alt": [
+          "fortran 77",
+          "watfor",
+          "watfiv"
+        ],
+        "f": "UW’s 1965 WATFOR compiler ran student Fortran so fast that campuses worldwide adopted it."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "turing"
+        ],
+        "say": "Turing came from U of T. Waterloo’s gift to high schoolers was the CCC."
+      },
+      {
+        "alt": [
+          "html",
+          "css"
+        ],
+        "say": "Markup, not a programming language. A CS 135 TA would like a word."
+      },
+      {
+        "alt": [
+          "english",
+          "french"
+        ],
+        "say": "Fluent, hopefully. Not what we meant."
+      },
+      {
+        "alt": [
+          "latex"
+        ],
+        "say": "Typesetting, not programming — though your work-term report might disagree."
+      },
+      {
+        "alt": [
+          "scratch"
+        ],
+        "say": "A fine first language. Not on a UW syllabus, as far as we know."
+      }
+    ]
+  },
+  {
+    "id": "life-first-year-mistakes",
+    "cat": "life",
+    "kind": "vibe",
+    "prompt": "Name a classic first-year mistake at UW.",
+    "answers": [
+      {
+        "a": "Taking 8:30 classes",
+        "t": 1,
+        "alt": [
+          "830",
+          "8:30",
+          "8:30s",
+          "8:30 classes",
+          "early classes",
+          "morning classes",
+          "signing up for 8:30s"
+        ],
+        "f": "Choosing 8:30s 'to build discipline' is a plan that lasts about two weeks."
+      },
+      {
+        "a": "Skipping lectures",
+        "t": 1,
+        "alt": [
+          "skipping class",
+          "skipping",
+          "skip lectures",
+          "not going to class",
+          "missing class",
+          "skip class"
+        ],
+        "f": "Skipping is easy in week 3. Catching up in week 10 is not."
+      },
+      {
+        "a": "Procrastinating",
+        "t": 1,
+        "alt": [
+          "procrastination",
+          "procrastinate",
+          "leaving things to the last minute",
+          "last minute",
+          "doing work last minute",
+          "not studying",
+          "studying too little"
+        ],
+        "f": "The assignment due Friday is not, in fact, a Thursday-night job."
+      },
+      {
+        "a": "Buying every textbook",
+        "t": 2,
+        "alt": [
+          "buying textbooks",
+          "textbooks",
+          "buying books",
+          "new textbooks",
+          "buying all the textbooks",
+          "textbook"
+        ],
+        "f": "Wait for the first lecture before you buy. Some books never get opened."
+      },
+      {
+        "a": "Messing with the geese",
+        "t": 2,
+        "alt": [
+          "geese",
+          "goose",
+          "petting geese",
+          "approaching geese",
+          "underestimating geese",
+          "feeding geese",
+          "getting close to geese"
+        ],
+        "f": "First-years think the geese are cute. The geese disagree, loudly."
+      },
+      {
+        "a": "Getting lost",
+        "t": 2,
+        "alt": [
+          "lost",
+          "wrong building",
+          "wrong room",
+          "cant find class",
+          "going to the wrong class"
+        ],
+        "f": "E5, E7, EV1, EV2, EV3, and the PAS maze: the building codes take a term to learn."
+      },
+      {
+        "a": "No winter boots",
+        "t": 2,
+        "alt": [
+          "no boots",
+          "wrong shoes",
+          "sneakers in winter",
+          "no winter coat",
+          "underdressing",
+          "not dressing warm",
+          "not wearing boots",
+          "no winter jacket"
+        ],
+        "f": "Canvas sneakers in January: a mistake made exactly once."
+      },
+      {
+        "a": "Late co-op applications",
+        "t": 2,
+        "alt": [
+          "waterlooworks",
+          "late applications",
+          "not applying",
+          "applying late",
+          "co-op last minute",
+          "missing deadlines",
+          "ignoring co-op"
+        ],
+        "f": "The good postings close fast. WaterlooWorks waits for no one."
+      },
+      {
+        "a": "Living on instant noodles",
+        "t": 2,
+        "alt": [
+          "instant noodles",
+          "ramen",
+          "noodles",
+          "junk food",
+          "bad diet",
+          "skipping meals",
+          "kraft dinner",
+          "eating badly"
+        ],
+        "f": "A cup of noodles is a snack, not a food group. Mostly."
+      },
+      {
+        "a": "Joining too many clubs",
+        "t": 2,
+        "alt": [
+          "too many clubs",
+          "joining clubs",
+          "clubs",
+          "signing up for every club",
+          "clubs fair",
+          "clubs day"
+        ],
+        "f": "WUSA lists 200+ clubs. Signing up for twelve and attending two is tradition."
+      },
+      {
+        "a": "Not reading the outline",
+        "t": 2,
+        "alt": [
+          "course outline",
+          "outline",
+          "syllabus",
+          "not reading the syllabus",
+          "not reading the outline"
+        ],
+        "f": "The outline lists the calculator rules, the grading scheme and the midterm date. All three surprise someone."
+      },
+      {
+        "a": "Blowing the meal plan",
+        "t": 3,
+        "alt": [
+          "meal plan",
+          "running out of meal plan",
+          "spending the meal plan",
+          "meal plan gone",
+          "spending too much"
+        ],
+        "f": "The meal plan looks huge in September and suspiciously small by March."
+      },
+      {
+        "a": "Avoiding office hours",
+        "t": 3,
+        "alt": [
+          "office hours",
+          "not asking for help",
+          "not going to office hours",
+          "never asking questions"
+        ],
+        "f": "Office hours sit empty all term, and the TAs genuinely want visitors."
+      },
+      {
+        "a": "Submitting at 11:59",
+        "t": 3,
+        "alt": [
+          "11:59",
+          "1159",
+          "late submission",
+          "submitting late",
+          "last minute submission",
+          "missing a deadline"
+        ],
+        "f": "Marmoset doesn’t care that your Wi-Fi dropped at 11:58 p.m."
+      },
+      {
+        "a": "Ignoring UW email",
+        "t": 3,
+        "alt": [
+          "email",
+          "not checking email",
+          "outlook",
+          "missed emails",
+          "ignoring email"
+        ],
+        "f": "Room changes, deadlines and co-op notices all arrive by email. Check it."
+      },
+      {
+        "a": "Ordering takeout every night",
+        "t": 3,
+        "alt": [
+          "uber eats",
+          "food delivery",
+          "ordering out",
+          "doordash",
+          "skip the dishes",
+          "takeout"
+        ],
+        "f": "Delivery fees add up faster than the first co-op cheque arrives."
+      },
+      {
+        "a": "Underestimating CS 135",
+        "t": 3,
+        "alt": [
+          "cs 135",
+          "cs135",
+          "racket",
+          "first year cs"
+        ],
+        "f": "Racket looks friendly in week 1. By week 6, it has opinions about your parentheses."
+      },
+      {
+        "a": "Underestimating MATH 135",
+        "t": 3,
+        "alt": [
+          "math 135",
+          "math135",
+          "proofs",
+          "math 136",
+          "one dirty six",
+          "linear algebra",
+          "math 137",
+          "calculus",
+          "math 138",
+          "first year math"
+        ],
+        "f": "MATH 135: the first proofs course, and the meme wiki’s official first-year gatekeeper."
+      },
+      {
+        "a": "Pulling all-nighters",
+        "t": 3,
+        "alt": [
+          "all nighters",
+          "all nighter",
+          "not sleeping",
+          "no sleep",
+          "staying up late"
+        ],
+        "f": "The all-nighter works once. Then it sends the bill."
+      },
+      {
+        "a": "Not checking UW Flow",
+        "t": 3,
+        "alt": [
+          "uw flow",
+          "uwflow",
+          "not checking uw flow",
+          "picking bad courses",
+          "bad electives",
+          "not using uw flow",
+          "rmp",
+          "rate my prof"
+        ],
+        "f": "UW Flow’s Liked / Easy / Useful ratings exist so nobody walks into a course blind."
+      },
+      {
+        "a": "Signing a lease too early",
+        "t": 3,
+        "alt": [
+          "lease",
+          "signing a lease",
+          "sublet",
+          "housing",
+          "bad lease",
+          "lease before co-op",
+          "leasing too early"
+        ],
+        "f": "UW Co-op’s own advice: only sign a lease after you’ve accepted a job offer."
+      },
+      {
+        "a": "Bringing the wrong calculator",
+        "t": 3,
+        "alt": [
+          "wrong calculator",
+          "calculator",
+          "unapproved calculator",
+          "no pink tie",
+          "graphing calculator",
+          "pink tie"
+        ],
+        "f": "Math exams allow only calculators with the pink tie logo. Learned the hard way, once."
+      },
+      {
+        "a": "Not using the tunnels",
+        "t": 3,
+        "alt": [
+          "tunnels",
+          "walking outside",
+          "not using tunnels",
+          "going outside",
+          "bridges"
+        ],
+        "f": "Campus hides 642 m of tunnels and bridges. First-years find them in March."
+      },
+      {
+        "a": "Losing their WatCard",
+        "t": 3,
+        "alt": [
+          "forgetting watcard",
+          "losing watcard",
+          "lost watcard",
+          "watcard",
+          "no watcard"
+        ],
+        "f": "Your WatCard is ID, meal plan, laundry and library card. Lose it and you lose all four."
+      },
+      {
+        "a": "Staying in their room",
+        "t": 3,
+        "alt": [
+          "not making friends",
+          "no friends",
+          "isolating",
+          "staying in your room",
+          "not going out",
+          "not joining clubs",
+          "not socializing"
+        ],
+        "f": "Floor events, clubs and intramurals make the first few weeks the easiest time to meet people."
+      },
+      {
+        "a": "Trusting ChatGPT",
+        "t": 3,
+        "alt": [
+          "chatgpt",
+          "ai",
+          "using chatgpt",
+          "trusting ai",
+          "copying chatgpt",
+          "gpt"
+        ],
+        "f": "Release tests don’t care how confident the chatbot sounded."
+      },
+      {
+        "a": "Taking too many courses",
+        "t": 4,
+        "alt": [
+          "overloading",
+          "too many courses",
+          "six courses",
+          "course overload",
+          "overload"
+        ],
+        "f": "Five Waterloo courses is already a full plate. Six is a buffet with consequences."
+      },
+      {
+        "a": "Missing the drop deadline",
+        "t": 4,
+        "alt": [
+          "drop deadline",
+          "add drop",
+          "not dropping a course",
+          "dropping too late",
+          "wd"
+        ],
+        "f": "Drop deadlines come early, and a WD stays on the transcript."
+      },
+      {
+        "a": "Wearing the lanyard everywhere",
+        "t": 4,
+        "alt": [
+          "lanyard",
+          "wearing a lanyard",
+          "lanyard around neck",
+          "wearing watcard"
+        ],
+        "f": "Nothing says “first week of first year” like a WatCard on a lanyard."
+      },
+      {
+        "a": "Not backing up work",
+        "t": 4,
+        "alt": [
+          "no backup",
+          "losing files",
+          "no git",
+          "not using git",
+          "lost assignment"
+        ],
+        "f": "Laptops die the week the project is due. Version control is cheap."
+      },
+      {
+        "a": "Skipping tutorials",
+        "t": 4,
+        "alt": [
+          "tutorials",
+          "skipping tutorials",
+          "skip tutorial",
+          "tutorial"
+        ],
+        "f": "Tutorials are where the TA quietly walks through the next assignment’s hardest idea."
+      },
+      {
+        "a": "Writing on the back of the page",
+        "t": 5,
+        "alt": [
+          "back of page",
+          "writing on the back",
+          "back of the page",
+          "writing outside the box",
+          "crowdmark"
+        ],
+        "f": "Scanned exams only see the answer space. 'See back' may lead nowhere."
+      },
+      {
+        "a": "Using the wrong PAC door",
+        "t": 5,
+        "alt": [
+          "wrong entrance",
+          "wrong door",
+          "pac entrance",
+          "wrong pac door"
+        ],
+        "f": "PAC exams use only the South and West doors off Ring Road. The others stay locked."
+      },
+      {
+        "a": "Leasing in an unfinished tower",
+        "t": 5,
+        "alt": [
+          "unfinished building",
+          "lease an unfinished unit",
+          "sage",
+          "sage 2",
+          "icon",
+          "building not finished"
+        ],
+        "f": "The subreddit’s 2015 lesson, learned again in 2016: never lease a unit that isn’t built yet."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "coming to waterloo",
+          "choosing waterloo",
+          "going to uw"
+        ],
+        "say": "Bold. Ask again after your first co-op cheque."
+      },
+      {
+        "alt": [
+          "partying",
+          "drinking",
+          "party too much"
+        ],
+        "say": "The Bomber appreciates the thought. We’re keeping this list PG."
+      },
+      {
+        "alt": [
+          "choosing rev",
+          "living in v1",
+          "choosing v1",
+          "living in rev",
+          "choosing uwp"
+        ],
+        "say": "No wrong residence. Except the one your friends aren’t in."
+      },
+      {
+        "alt": [
+          "nothing",
+          "no mistakes"
+        ],
+        "say": "A flawless first year? Ask your 8:30 attendance record."
+      }
+    ]
+  },
+  {
+    "id": "life-thank-mr-goose",
+    "cat": "life",
+    "kind": "vibe",
+    "prompt": "Name something r/uwaterloo thanks Mr. Goose for.",
+    "answers": [
+      {
+        "a": "Good marks",
+        "t": 1,
+        "alt": [
+          "good grades",
+          "grades",
+          "marks",
+          "good marks",
+          "a good grade",
+          "high marks",
+          "good mark",
+          "an a"
+        ],
+        "f": "'Thank Mr Goose for good grades tonight' pulled 286 upvotes in 2019."
+      },
+      {
+        "a": "A snow day",
+        "t": 1,
+        "alt": [
+          "snow day",
+          "campus closed",
+          "campus closure",
+          "closure",
+          "school cancelled",
+          "storm day",
+          "snow"
+        ],
+        "f": "UW almost never closes for snow, which is exactly why each closure is treated as a miracle."
+      },
+      {
+        "a": "Getting a co-op",
+        "t": 1,
+        "alt": [
+          "co-op",
+          "coop",
+          "job",
+          "getting a job",
+          "a job",
+          "co-op job",
+          "job offer",
+          "offer",
+          "internship",
+          "employed"
+        ],
+        "f": "'Employed' is the subreddit’s favourite one-word status update."
+      },
+      {
+        "a": "The curve",
+        "t": 1,
+        "alt": [
+          "curve",
+          "bell curve",
+          "curved exam",
+          "curving",
+          "scaling",
+          "mark adjustment"
+        ],
+        "f": "'Pray to the curve gods' and 'thank Mr. Goose' usually show up in the same thread."
+      },
+      {
+        "a": "Match results",
+        "t": 2,
+        "alt": [
+          "match",
+          "matched",
+          "getting matched",
+          "match day",
+          "rankings",
+          "ranked 1",
+          "good match"
+        ],
+        "f": "'Thank Mr Goose for good match results' was a real thread title. Several times."
+      },
+      {
+        "a": "Marks coming out",
+        "t": 2,
+        "alt": [
+          "marks release",
+          "marks out",
+          "grades released",
+          "quest updated",
+          "marks on quest",
+          "final grades out",
+          "grades posted"
+        ],
+        "f": "'Marks come out in 6 hours… Thank Mr Goose!' — the prayer before Quest updates."
+      },
+      {
+        "a": "Passing a course",
+        "t": 2,
+        "alt": [
+          "passing",
+          "passed",
+          "passing a course",
+          "passing the course",
+          "passing the exam",
+          "passed the final",
+          "passing a midterm"
+        ],
+        "f": "Nothing earns a Mr. Goose thank-you faster than a 50 in a course you’d written off."
+      },
+      {
+        "a": "Surviving exams",
+        "t": 2,
+        "alt": [
+          "surviving finals",
+          "finishing exams",
+          "exams over",
+          "last exam",
+          "end of exams",
+          "surviving exams",
+          "done exams",
+          "surviving"
+        ],
+        "f": "The last exam ends, the thread fills up, and Porcellino’s snout finally gets a rest."
+      },
+      {
+        "a": "A good interview",
+        "t": 2,
+        "alt": [
+          "interview",
+          "good interview",
+          "interviews",
+          "getting an interview",
+          "interview went well",
+          "selected for interview"
+        ],
+        "f": "Interview went well? The traditional response is gratitude toward a bird."
+      },
+      {
+        "a": "Free food",
+        "t": 2,
+        "alt": [
+          "free pizza",
+          "pizza",
+          "food",
+          "snacks",
+          "free lunch"
+        ],
+        "f": "Free pizza at a club event: proof that Mr. Goose provides."
+      },
+      {
+        "a": "Nice weather",
+        "t": 2,
+        "alt": [
+          "weather",
+          "good weather",
+          "sunny day",
+          "sunshine",
+          "warm day",
+          "spring",
+          "first warm day"
+        ],
+        "f": "First warm day of spring: shorts at 8°C and the Arts Quad suddenly full."
+      },
+      {
+        "a": "A cancelled class",
+        "t": 2,
+        "alt": [
+          "cancelled class",
+          "class cancelled",
+          "cancelled exam",
+          "exam cancelled",
+          "cancelled midterm",
+          "no class",
+          "lecture cancelled"
+        ],
+        "f": "A cancelled 8:30 is worth one Mr. Goose thank-you. A cancelled midterm, three."
+      },
+      {
+        "a": "Reading week",
+        "t": 2,
+        "alt": [
+          "long weekend",
+          "break",
+          "holiday",
+          "holidays",
+          "a day off",
+          "family day",
+          "thanksgiving",
+          "weekend"
+        ],
+        "f": "Reading week: officially for catching up on work, unofficially for catching up on sleep."
+      },
+      {
+        "a": "An extension",
+        "t": 2,
+        "alt": [
+          "extension",
+          "deadline extension",
+          "extended deadline",
+          "extra time",
+          "deadline moved"
+        ],
+        "f": "Deadline extended at 11:40 p.m.? Somewhere, a goose nods."
+      },
+      {
+        "a": "Getting into UW",
+        "t": 3,
+        "alt": [
+          "admission",
+          "getting in",
+          "acceptance",
+          "offer of admission",
+          "admitted",
+          "got in",
+          "getting accepted",
+          "getting into waterloo",
+          "getting into cs"
+        ],
+        "f": "Every spring: chance-me posts, then admissions threads, then brand-new Mr. Goose believers."
+      },
+      {
+        "a": "A seat opening up",
+        "t": 3,
+        "alt": [
+          "waitlist",
+          "off the waitlist",
+          "getting into a course",
+          "course selection",
+          "enrolment",
+          "override",
+          "got the section",
+          "course",
+          "getting a course"
+        ],
+        "f": "A seat opens in a full course on the last day of drop/add: a textbook Mr. Goose miracle."
+      },
+      {
+        "a": "Passing release tests",
+        "t": 3,
+        "alt": [
+          "release tests",
+          "marmoset",
+          "passing marmoset",
+          "all tests passed",
+          "public tests"
+        ],
+        "f": "All release tests green on Marmoset at 11:57 p.m. That’s not skill. That’s divine."
+      },
+      {
+        "a": "A short Tims line",
+        "t": 3,
+        "alt": [
+          "tims",
+          "tim hortons",
+          "short line",
+          "short tims line",
+          "timmies",
+          "coffee"
+        ],
+        "f": "A five-person line at the SLC Tims at 10:20 a.m. has never been explained by science."
+      },
+      {
+        "a": "An on-time bus",
+        "t": 3,
+        "alt": [
+          "ion",
+          "bus",
+          "grt",
+          "bus on time",
+          "ion on time",
+          "train",
+          "on time bus"
+        ],
+        "f": "The ION arriving the second you reach the platform is the closest thing UW has to grace."
+      },
+      {
+        "a": "Finding a sublet",
+        "t": 3,
+        "alt": [
+          "sublet",
+          "housing",
+          "found a sublet",
+          "subletter",
+          "finding housing",
+          "lease"
+        ],
+        "f": "Finding someone to take your summer sublet is a minor miracle, so it counts."
+      },
+      {
+        "a": "Hack the North",
+        "t": 3,
+        "alt": [
+          "htn",
+          "hackathon",
+          "getting into hack the north",
+          "hack the north acceptance"
+        ],
+        "f": "Canada’s biggest hackathon, run by UW students since 2014. Acceptance emails trigger gratitude."
+      },
+      {
+        "a": "An Outstanding eval",
+        "t": 3,
+        "alt": [
+          "outstanding",
+          "outstanding evaluation",
+          "good eval",
+          "evaluation",
+          "excellent rating",
+          "work term evaluation"
+        ],
+        "f": "Bumped from 'Excellent' to 'Outstanding'? That’s a two-goose thank-you."
+      },
+      {
+        "a": "OSAP landing",
+        "t": 3,
+        "alt": [
+          "osap",
+          "tuition",
+          "scholarship",
+          "money",
+          "bursary",
+          "refund"
+        ],
+        "f": "An OSAP deposit landing before rent is due: the most practical miracle on this list."
+      },
+      {
+        "a": "Eduroam working",
+        "t": 3,
+        "alt": [
+          "eduroam",
+          "wifi",
+          "wi fi",
+          "internet",
+          "eduroam connecting",
+          "working wifi"
+        ],
+        "f": "Eduroam connecting on the first try is, statistically, a blessing."
+      },
+      {
+        "a": "A seat in DC",
+        "t": 3,
+        "alt": [
+          "dc seat",
+          "seat in dc",
+          "study spot",
+          "library seat",
+          "a seat",
+          "outlet",
+          "found an outlet"
+        ],
+        "f": "A free DC carrel with a working outlet during finals. Mr. Goose sees, and provides."
+      },
+      {
+        "a": "Good groupmates",
+        "t": 3,
+        "alt": [
+          "friends",
+          "good friends",
+          "my friends",
+          "groupmates",
+          "good group",
+          "roommates",
+          "teammates"
+        ],
+        "f": "Group-project partners who actually do their part: proof of a higher power."
+      },
+      {
+        "a": "Luck in general",
+        "t": 3,
+        "alt": [
+          "luck",
+          "good luck",
+          "everything going right",
+          "life",
+          "blessings",
+          "a good day"
+        ],
+        "f": "Thanking Mr. Goose for luck in general: the all-purpose prayer since about 2016."
+      },
+      {
+        "a": "A full night’s sleep",
+        "t": 4,
+        "alt": [
+          "sleep",
+          "a full night of sleep",
+          "eight hours",
+          "8 hours",
+          "sleeping in",
+          "a nap"
+        ],
+        "f": "Eight hours of sleep during midterm season is rare enough to need a deity."
+      },
+      {
+        "a": "Not getting attacked",
+        "t": 4,
+        "alt": [
+          "no geese",
+          "avoiding geese",
+          "not getting attacked",
+          "surviving nesting season",
+          "survived a goose",
+          "goose free path"
+        ],
+        "f": "Thanking a goose for not being attacked by a goose: peak r/uwaterloo theology."
+      },
+      {
+        "a": "JobMine retiring",
+        "t": 4,
+        "alt": [
+          "jobmine",
+          "jobmine dying",
+          "jobmine gone",
+          "goodbye jobmine"
+        ],
+        "f": "When JobMine retired around 2016, the gratitude was mostly directed at birds."
+      },
+      {
+        "a": "The Bomber coming back",
+        "t": 4,
+        "alt": [
+          "bomber",
+          "bombshelter",
+          "the bomber reopening",
+          "bomber is back",
+          "bomber reopening"
+        ],
+        "f": "The Bomber closed in 2019 and returned as “The Bomber” in 2025. The prayers worked."
+      },
+      {
+        "a": "A good schedule",
+        "t": 4,
+        "alt": [
+          "schedule",
+          "nice schedule",
+          "good timetable",
+          "no 8:30s",
+          "no 830",
+          "no morning classes",
+          "no friday classes"
+        ],
+        "f": "A timetable with no 8:30s and Fridays off: one per degree, if you’re lucky."
+      },
+      {
+        "a": "A goose plushie interview",
+        "t": 5,
+        "alt": [
+          "goose plushie",
+          "plushie",
+          "plush",
+          "goose plush",
+          "stuffed goose",
+          "the plushie"
+        ],
+        "f": "'Whipping out the goose plushie in my interview was my selling point' — a 2021 r/uwaterloo post."
+      },
+      {
+        "a": "Upgeese",
+        "t": 5,
+        "alt": [
+          "upvotes",
+          "karma",
+          "reddit karma",
+          "upvoted",
+          "upgoose"
+        ],
+        "f": "On r/uwaterloo, upvotes were once 'upgeese.' Mr. Goose collects his tithe in karma."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "feridun",
+          "praise feridun",
+          "feridun hamdullahpur"
+        ],
+        "say": "Praise Feridun AND thank Mr. Goose — the full 2017 blessing. Separate deities."
+      },
+      {
+        "alt": [
+          "lazeez",
+          "on the rocks"
+        ],
+        "say": "Lazeez gets thanked directly. Mr. Goose doesn’t take credit for perfection."
+      },
+      {
+        "alt": [
+          "goose attack",
+          "getting attacked",
+          "getting chased"
+        ],
+        "say": "Mr. Goose does not accept thanks for that. That was a different goose."
+      },
+      {
+        "alt": [
+          "everything",
+          "all of it"
+        ],
+        "say": "Correct theology. Still, pick one."
+      }
+    ]
+  },
+  {
+    "id": "life-interview-fails",
+    "cat": "life",
+    "kind": "vibe",
+    "prompt": "Name a way a WaterlooWorks interview goes wrong.",
+    "answers": [
+      {
+        "a": "The Wi-Fi drops",
+        "t": 1,
+        "alt": [
+          "wifi",
+          "wi fi",
+          "internet",
+          "eduroam",
+          "bad wifi",
+          "connection",
+          "lag",
+          "internet died",
+          "disconnected",
+          "wifi died"
+        ],
+        "f": "The connection holds all day, then drops the moment the interviewer says 'great question' to you."
+      },
+      {
+        "a": "Blanking on a question",
+        "t": 1,
+        "alt": [
+          "blank",
+          "blanked",
+          "mind went blank",
+          "forgot the answer",
+          "froze",
+          "freeze",
+          "couldnt answer",
+          "didnt know the answer",
+          "forgot"
+        ],
+        "f": "The answer arrives perfectly formed, eleven minutes after the call ends."
+      },
+      {
+        "a": "Nerves",
+        "t": 1,
+        "alt": [
+          "nervous",
+          "sweating",
+          "stuttering",
+          "shaky",
+          "jitters",
+          "stress",
+          "stressed",
+          "anxiety",
+          "anxious"
+        ],
+        "f": "Every interviewer was once a nervous co-op student too. Many of them at UW."
+      },
+      {
+        "a": "Running late",
+        "t": 1,
+        "alt": [
+          "late",
+          "being late",
+          "showed up late",
+          "joined late",
+          "overslept",
+          "missed it",
+          "missed the interview"
+        ],
+        "f": "Joining at 2:03 for a 2:00 call: the longest three minutes of the term."
+      },
+      {
+        "a": "Bombing the LeetCode",
+        "t": 2,
+        "alt": [
+          "leetcode",
+          "coding question",
+          "technical",
+          "technical question",
+          "failed leetcode",
+          "whiteboard",
+          "algorithm",
+          "dynamic programming",
+          "coding"
+        ],
+        "f": "'I want In-N-Out but I don't wanna grind leetcode' — a 2019 r/uwaterloo summary of the Cali dream."
+      },
+      {
+        "a": "Zoom or Teams breaks",
+        "t": 2,
+        "alt": [
+          "zoom",
+          "teams",
+          "microsoft teams",
+          "zoom crashed",
+          "link didnt work",
+          "wrong link",
+          "video call",
+          "google meet"
+        ],
+        "f": "The link works for everyone except the one person who needs it."
+      },
+      {
+        "a": "Stuck on mute",
+        "t": 2,
+        "alt": [
+          "mic",
+          "muted",
+          "on mute",
+          "microphone",
+          "camera",
+          "webcam",
+          "camera off",
+          "audio",
+          "cant hear"
+        ],
+        "f": "'You're on mute' — the most-said sentence of every interview period."
+      },
+      {
+        "a": "Time-zone mix-up",
+        "t": 2,
+        "alt": [
+          "time zone",
+          "timezone",
+          "wrong time",
+          "wrong time zone",
+          "pst",
+          "est",
+          "pacific time"
+        ],
+        "f": "A Bay Area 9 a.m. is noon in Waterloo. Calendar math is a Cali-or-bust survival skill."
+      },
+      {
+        "a": "Laptop dies or updates",
+        "t": 2,
+        "alt": [
+          "laptop died",
+          "laptop",
+          "battery",
+          "windows update",
+          "update",
+          "computer crashed",
+          "dead battery"
+        ],
+        "f": "Windows chooses the 30 seconds before your interview to install 1 of 47 updates."
+      },
+      {
+        "a": "Rambling",
+        "t": 2,
+        "alt": [
+          "tell me about yourself",
+          "rambled",
+          "talking too much",
+          "long answer",
+          "overtalking",
+          "too long"
+        ],
+        "f": "'Tell me about yourself' has no time limit. That's the trap."
+      },
+      {
+        "a": "Mixing up the job",
+        "t": 2,
+        "alt": [
+          "forgot the job",
+          "didnt read the posting",
+          "didnt read the job description",
+          "wrong company",
+          "forgot the company",
+          "didnt research",
+          "no research"
+        ],
+        "f": "Dozens of applications per cycle means mixing up two postings is a rite of passage."
+      },
+      {
+        "a": "Background noise",
+        "t": 2,
+        "alt": [
+          "roommate",
+          "roommates",
+          "noise",
+          "loud",
+          "construction noise",
+          "vacuum",
+          "family",
+          "noisy"
+        ],
+        "f": "A roommate’s blender, perfectly timed to your best answer."
+      },
+      {
+        "a": "The weakness question",
+        "t": 2,
+        "alt": [
+          "weakness",
+          "biggest weakness",
+          "whats your weakness",
+          "strengths and weaknesses"
+        ],
+        "f": "'I work too hard' — the interviewer has heard it four times today, all before lunch."
+      },
+      {
+        "a": "The phone call drops",
+        "t": 3,
+        "alt": [
+          "phone",
+          "phone call",
+          "call dropped",
+          "phone died",
+          "bad reception",
+          "no signal"
+        ],
+        "f": "Phone interviews: perfect reception everywhere except the room you booked."
+      },
+      {
+        "a": "It clashes with a midterm",
+        "t": 3,
+        "alt": [
+          "class",
+          "midterm",
+          "conflict",
+          "scheduling conflict",
+          "double booked",
+          "schedule conflict",
+          "exam",
+          "lecture"
+        ],
+        "f": "Interview period lands right on midterms, so “can we move it?” emails fly both ways."
+      },
+      {
+        "a": "The interviewer no-shows",
+        "t": 3,
+        "alt": [
+          "interviewer late",
+          "interviewer didnt show",
+          "no show",
+          "ghosted",
+          "interviewer forgot",
+          "waiting"
+        ],
+        "f": "Fifteen minutes alone in a Zoom waiting room is a meditation retreat you didn’t sign up for."
+      },
+      {
+        "a": "Lost in Tatham",
+        "t": 3,
+        "alt": [
+          "tatham",
+          "tatham centre",
+          "wrong room",
+          "cant find the room",
+          "got lost",
+          "lost",
+          "in person"
+        ],
+        "f": "In-person interviews run out of the Tatham Centre. Find your room before you find your nerve."
+      },
+      {
+        "a": "Dressed wrong",
+        "t": 3,
+        "alt": [
+          "outfit",
+          "dress code",
+          "suit",
+          "overdressed",
+          "underdressed",
+          "pyjamas",
+          "pajama pants",
+          "hoodie"
+        ],
+        "f": "Business on top, pyjama pants below: the online interview’s best-kept uniform."
+      },
+      {
+        "a": "Can’t explain your own résumé",
+        "t": 3,
+        "alt": [
+          "resume",
+          "couldnt explain my resume",
+          "side project",
+          "forgot my project",
+          "project question",
+          "walk me through",
+          "project",
+          "lied on resume",
+          "lying",
+          "lied"
+        ],
+        "f": "'Walk me through this project' hits different when you built it at 3 a.m. two terms ago."
+      },
+      {
+        "a": "A pet on camera",
+        "t": 3,
+        "alt": [
+          "cat",
+          "dog",
+          "pet",
+          "cat on keyboard",
+          "dog barking",
+          "pets"
+        ],
+        "f": "The cat walks across the keyboard exactly once per interview. Usually during the coding part."
+      },
+      {
+        "a": "Geese honking outside",
+        "t": 3,
+        "alt": [
+          "geese",
+          "goose",
+          "honking",
+          "goose honking",
+          "goose noise"
+        ],
+        "f": "A goose honking outside the window: the one interruption every Waterloo employer forgives."
+      },
+      {
+        "a": "Fire alarm",
+        "t": 3,
+        "alt": [
+          "fire drill",
+          "alarm",
+          "evacuation",
+          "res fire alarm"
+        ],
+        "f": "Res fire alarms have impeccable timing: interviews, exams, 3 a.m."
+      },
+      {
+        "a": "The pay question",
+        "t": 3,
+        "alt": [
+          "salary",
+          "pay",
+          "money",
+          "compensation",
+          "asked about pay",
+          "salary question"
+        ],
+        "f": "Ask about pay too early and it’s awkward. Never ask and you learn it from the offer."
+      },
+      {
+        "a": "Not Ranked",
+        "t": 3,
+        "alt": [
+          "not ranked",
+          "didnt get ranked",
+          "rejected",
+          "rejection",
+          "not selected",
+          "no offer"
+        ],
+        "f": "'Not Ranked': the WaterlooWorks status that tells the whole story in two words."
+      },
+      {
+        "a": "Awkward small talk",
+        "t": 4,
+        "alt": [
+          "handshake",
+          "small talk",
+          "awkward",
+          "awkward silence",
+          "silence",
+          "weather talk"
+        ],
+        "f": "“So… how about this weather?” In Waterloo, that can genuinely fill ten minutes."
+      },
+      {
+        "a": "No questions for them",
+        "t": 4,
+        "alt": [
+          "no questions",
+          "any questions",
+          "didnt ask questions",
+          "questions for us",
+          "do you have any questions",
+          "questions"
+        ],
+        "f": "'Do you have any questions for us?' — the final boss of every interview."
+      },
+      {
+        "a": "Coding in a shared doc",
+        "t": 4,
+        "alt": [
+          "typo",
+          "coderpad",
+          "shared doc",
+          "google doc",
+          "hackerrank",
+          "no autocomplete"
+        ],
+        "f": "Coding in a shared doc with no autocomplete reminds you how much your IDE was doing."
+      },
+      {
+        "a": "Wrong interviewer name",
+        "t": 4,
+        "alt": [
+          "wrong name",
+          "forgot their name",
+          "interviewer name",
+          "called them the wrong name"
+        ],
+        "f": "Four interviews in one day, four names, one very confident mix-up."
+      },
+      {
+        "a": "Bad interview spot",
+        "t": 4,
+        "alt": [
+          "slc",
+          "library",
+          "dc",
+          "public place",
+          "interview in the slc",
+          "study room",
+          "booked room"
+        ],
+        "f": "The CEE Hub lends Tatham interview rooms day-of. Better than an SLC couch at noon."
+      },
+      {
+        "a": "Too honest about Cali",
+        "t": 4,
+        "alt": [
+          "cali",
+          "california",
+          "cali or bust",
+          "said cali",
+          "waiting for cali"
+        ],
+        "f": "Telling a Waterloo employer you’re really waiting on a Cali offer: honest, not strategic."
+      },
+      {
+        "a": "Overconfidence",
+        "t": 4,
+        "alt": [
+          "too confident",
+          "overconfident",
+          "cocky",
+          "arrogant"
+        ],
+        "f": "Telling the interviewer their own codebase is wrong: technically allowed, rarely ranked 1."
+      },
+      {
+        "a": "Using AI live",
+        "t": 4,
+        "alt": [
+          "chatgpt",
+          "ai",
+          "using chatgpt",
+          "cheating with ai",
+          "ai assistant",
+          "cheating"
+        ],
+        "f": "Reading a chatbot’s answer off a second screen is easier to spot than people think."
+      },
+      {
+        "a": "The GIVE JOB approach",
+        "t": 5,
+        "alt": [
+          "give job",
+          "give me job",
+          "begging",
+          "begged for the job"
+        ],
+        "f": "A 2021 joke letter said just 'give job' on repeat. As an interview strategy: untested."
+      },
+      {
+        "a": "Duo locks you out",
+        "t": 5,
+        "alt": [
+          "duo",
+          "2fa",
+          "two factor",
+          "locked out",
+          "watiam",
+          "couldnt log in",
+          "login"
+        ],
+        "f": "Duo wants a tap, your phone is across the room, and the interview link is behind WatIAM."
+      },
+      {
+        "a": "Thanking Mr. Goose too early",
+        "t": 5,
+        "alt": [
+          "jinxed it",
+          "jinx",
+          "jinxed",
+          "thanked mr goose too early",
+          "mr goose",
+          "thank mr goose"
+        ],
+        "f": "Posting the Mr. Goose thank-you before the results: the oldest jinx on r/uwaterloo."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "goose plushie",
+          "plushie",
+          "plush"
+        ],
+        "say": "Wrong list! Per a 2021 post, the goose plushie was the interview's selling point."
+      },
+      {
+        "alt": [
+          "nothing",
+          "it went great",
+          "went well"
+        ],
+        "say": "Confident. Rank this one 1."
+      },
+      {
+        "alt": [
+          "ate lazeez",
+          "lazeez",
+          "garlic breath",
+          "garlic sauce"
+        ],
+        "say": "Garlic sauce before an interview: bold, but not on our list."
+      }
+    ]
+  },
+  {
+    "id": "life-course-selection",
+    "cat": "life",
+    "kind": "vibe",
+    "prompt": "Name something that goes wrong during course selection.",
+    "answers": [
+      {
+        "a": "The class is full",
+        "t": 1,
+        "alt": [
+          "full",
+          "class full",
+          "course full",
+          "section full",
+          "no seats",
+          "no space",
+          "enrolment limit",
+          "capacity",
+          "full class",
+          "lecture full"
+        ],
+        "f": "Your appointment opened at 10:00. The class filled at 9:59."
+      },
+      {
+        "a": "Quest crashes",
+        "t": 1,
+        "alt": [
+          "quest",
+          "quest down",
+          "quest crashed",
+          "crash",
+          "quest slow",
+          "slow",
+          "quest lagging",
+          "site down",
+          "server down",
+          "loading",
+          "error",
+          "error message",
+          "glitch"
+        ],
+        "f": "Enrolment day turns Quest into the most popular — and slowest — website in Canada."
+      },
+      {
+        "a": "Time conflict",
+        "t": 1,
+        "alt": [
+          "conflict",
+          "time conflict",
+          "schedule conflict",
+          "clash",
+          "overlap",
+          "overlapping classes",
+          "two classes at the same time",
+          "time slot"
+        ],
+        "f": "Two must-take courses, one time slot. Quest is not sympathetic."
+      },
+      {
+        "a": "Waiting for a seat to open",
+        "t": 1,
+        "alt": [
+          "waitlist",
+          "waitlisted",
+          "wait list",
+          "on the waitlist",
+          "stuck on waitlist",
+          "refreshing quest",
+          "waiting for a spot"
+        ],
+        "f": "No seat? Refresh Quest every hour until someone drops. Repeat until drop/add ends."
+      },
+      {
+        "a": "Only the 8:30 is left",
+        "t": 2,
+        "alt": [
+          "830",
+          "8:30",
+          "only 8:30 left",
+          "8:30 section",
+          "early section",
+          "morning section",
+          "8:30s"
+        ],
+        "f": "The only section with space is the 8:30. It’s always the 8:30."
+      },
+      {
+        "a": "Missing a prerequisite",
+        "t": 2,
+        "alt": [
+          "prereq",
+          "prerequisite",
+          "prereqs",
+          "missing prereq",
+          "requirements not met",
+          "requisites"
+        ],
+        "f": "Quest checks prerequisites with a rigour your study habits can only dream of."
+      },
+      {
+        "a": "Reserved seats",
+        "t": 2,
+        "alt": [
+          "reserve",
+          "reserve capacity",
+          "reserved",
+          "reserved seats",
+          "reserved for another program",
+          "not in the program"
+        ],
+        "f": "'Reserve capacity': rows of empty seats, none of them for your program."
+      },
+      {
+        "a": "A late enrolment appointment",
+        "t": 2,
+        "alt": [
+          "appointment",
+          "enrolment appointment",
+          "enrollment appointment",
+          "appointment time",
+          "late appointment",
+          "missed my appointment"
+        ],
+        "f": "Appointments are staggered: by the time yours opens, the popular sections have been full for hours."
+      },
+      {
+        "a": "Forgot the tutorial or lab",
+        "t": 2,
+        "alt": [
+          "tutorial",
+          "lab",
+          "forgot tutorial",
+          "forgot the lab",
+          "no tutorial",
+          "tutorial full",
+          "lab section",
+          "tut"
+        ],
+        "f": "Pick the lecture, forget the related TUT or LAB, and the enrolment won’t go through."
+      },
+      {
+        "a": "Back-to-back across campus",
+        "t": 2,
+        "alt": [
+          "across campus",
+          "back to back",
+          "far apart",
+          "ten minute walk",
+          "long walk",
+          "no break"
+        ],
+        "f": "Ten minutes from EV3 to E7 is technically possible. Technically."
+      },
+      {
+        "a": "Friends got different sections",
+        "t": 2,
+        "alt": [
+          "friends",
+          "different section",
+          "friends section",
+          "not with friends",
+          "friend got in"
+        ],
+        "f": "You planned the term together. Quest planned it separately."
+      },
+      {
+        "a": "Needs an override",
+        "t": 2,
+        "alt": [
+          "override",
+          "permission",
+          "instructor consent",
+          "department consent",
+          "override form",
+          "consent"
+        ],
+        "f": "Some courses need instructor or department consent: an override form and very polite emails."
+      },
+      {
+        "a": "Duo won’t let you in",
+        "t": 2,
+        "alt": [
+          "duo",
+          "2fa",
+          "cant log in",
+          "login",
+          "watiam",
+          "password",
+          "locked out",
+          "two factor"
+        ],
+        "f": "Your appointment opens; your phone, with Duo on it, is charging across the room."
+      },
+      {
+        "a": "The prof you wanted isn’t teaching",
+        "t": 2,
+        "alt": [
+          "prof",
+          "professor",
+          "bad prof",
+          "wrong prof",
+          "favourite prof",
+          "prof changed",
+          "instructor tba",
+          "tba",
+          "prof sucks",
+          "rmp"
+        ],
+        "f": "'Instructor: TBA' is Quest’s way of saying surprise."
+      },
+      {
+        "a": "A hold on your account",
+        "t": 3,
+        "alt": [
+          "hold",
+          "fee hold",
+          "account hold",
+          "unpaid fees",
+          "fees",
+          "fee arrangement"
+        ],
+        "f": "Skip the fee arrangement and a hold can block enrolment. Fees first, courses second."
+      },
+      {
+        "a": "Antirequisites",
+        "t": 3,
+        "alt": [
+          "antireq",
+          "antirequisite",
+          "anti requisite",
+          "antireqs",
+          "already took an equivalent"
+        ],
+        "f": "Two courses so alike you can only get credit for one. Quest always notices."
+      },
+      {
+        "a": "Dropped instead of swapped",
+        "t": 3,
+        "alt": [
+          "dropped",
+          "drop",
+          "drop and add",
+          "swap",
+          "lost my spot",
+          "lost spot",
+          "dropped by accident"
+        ],
+        "f": "UW's own enrolment advice: use 'swap,' not drop-then-add — or watch your seat vanish."
+      },
+      {
+        "a": "Course not offered this term",
+        "t": 3,
+        "alt": [
+          "not offered",
+          "not offered this term",
+          "only in fall",
+          "only in winter",
+          "course cancelled",
+          "cancelled course"
+        ],
+        "f": "Offered only in winter, while you’re on co-op in winter: the classic sequence puzzle."
+      },
+      {
+        "a": "A Friday evening section",
+        "t": 3,
+        "alt": [
+          "friday",
+          "friday class",
+          "night class",
+          "evening class",
+          "late class",
+          "friday afternoon"
+        ],
+        "f": "The only open section is Friday at 4:30, across campus. Of course it is."
+      },
+      {
+        "a": "Bad UW Flow reviews",
+        "t": 3,
+        "alt": [
+          "uw flow",
+          "uwflow",
+          "low rating",
+          "bad reviews",
+          "bad ratings",
+          "low liked"
+        ],
+        "f": "UW Flow’s Liked / Easy / Useful numbers can talk you out of a course in seconds."
+      },
+      {
+        "a": "The Wi-Fi drops",
+        "t": 3,
+        "alt": [
+          "wifi",
+          "wi fi",
+          "internet",
+          "eduroam",
+          "connection",
+          "disconnected"
+        ],
+        "f": "Eduroam picks the exact second your appointment opens to need a reconnect."
+      },
+      {
+        "a": "Selected but never enrolled",
+        "t": 3,
+        "alt": [
+          "shopping cart",
+          "cart",
+          "wish list",
+          "wishlist",
+          "forgot to enrol",
+          "didnt click enrol",
+          "didnt finish enrolling"
+        ],
+        "f": "Course selection is a wish list. Skip the enrolment step and the wish stays a wish."
+      },
+      {
+        "a": "Every bird course is full",
+        "t": 3,
+        "alt": [
+          "elective",
+          "electives",
+          "bird course",
+          "bird courses",
+          "easy elective",
+          "no electives",
+          "clas 104"
+        ],
+        "f": "Bird courses fill in minutes. CLAS 104, rated '93% Easy' on UW Flow, goes first."
+      },
+      {
+        "a": "Only an online section",
+        "t": 4,
+        "alt": [
+          "online",
+          "online section",
+          "online only",
+          "remote",
+          "asynchronous"
+        ],
+        "f": "The only open section is online — so the lecture hall becomes your bedroom."
+      },
+      {
+        "a": "Overload needs approval",
+        "t": 4,
+        "alt": [
+          "overload",
+          "too many courses",
+          "six courses",
+          "course overload",
+          "credit limit"
+        ],
+        "f": "Want a sixth course? You’ll need an overload approval first."
+      },
+      {
+        "a": "It doesn’t count for your degree",
+        "t": 4,
+        "alt": [
+          "degree requirements",
+          "missing requirement",
+          "doesnt count",
+          "wrong course",
+          "degree audit",
+          "cant graduate",
+          "requirements"
+        ],
+        "f": "A course that doesn’t count for your plan: you find out at the degree audit, not before."
+      },
+      {
+        "a": "Enrolled in the wrong term",
+        "t": 4,
+        "alt": [
+          "wrong term",
+          "wrong semester",
+          "enrolled in the wrong term",
+          "fall instead of winter"
+        ],
+        "f": "Fall, Winter, Spring — UW has three terms, and Quest will happily enrol you in the wrong one."
+      },
+      {
+        "a": "You’re in Engineering",
+        "t": 4,
+        "alt": [
+          "engineering",
+          "eng",
+          "pre enrolled",
+          "no choice",
+          "fixed schedule",
+          "core courses"
+        ],
+        "f": "Engineering core terms are largely set for you, so course selection is mostly watching friends panic."
+      },
+      {
+        "a": "Going off-sequence",
+        "t": 5,
+        "alt": [
+          "sequence",
+          "off sequence",
+          "co-op sequence",
+          "off stream",
+          "sequence change"
+        ],
+        "f": "Go off-sequence and half your core courses run in the term you’re away on co-op."
+      },
+      {
+        "a": "Cross-listed confusion",
+        "t": 5,
+        "alt": [
+          "cross listed",
+          "crosslisted",
+          "same course different code",
+          "cross list"
+        ],
+        "f": "Cross-listed courses wear two subject codes. Same room, same exam, double the confusion."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "drop out",
+          "dropping out"
+        ],
+        "say": "Dramatic. Try “swap” instead."
+      },
+      {
+        "alt": [
+          "learn",
+          "d2l"
+        ],
+        "say": "LEARN is where courses live after you get in. Getting in is Quest’s problem."
+      },
+      {
+        "alt": [
+          "nothing",
+          "got everything"
+        ],
+        "say": "Every course, every section, no 8:30s? Thank Mr. Goose."
+      }
+    ]
+  },
+  {
+    "id": "life-coop-miss-campus",
+    "cat": "life",
+    "kind": "vibe",
+    "prompt": "Name something you miss about campus on a co-op term.",
+    "answers": [
+      {
+        "a": "Friends",
+        "t": 1,
+        "alt": [
+          "my friends",
+          "roommates",
+          "people",
+          "classmates",
+          "seeing friends",
+          "the boys",
+          "the girls",
+          "squad",
+          "housemates"
+        ],
+        "f": "Co-op scatters a friend group across four time zones. The group chat survives. Barely."
+      },
+      {
+        "a": "The Plaza",
+        "t": 1,
+        "alt": [
+          "plaza",
+          "lazeez",
+          "plaza food",
+          "university plaza",
+          "on the rocks",
+          "shawarma",
+          "late night food"
+        ],
+        "f": "Lazeez on the rocks: the meal co-op students fly back to describe to their coworkers."
+      },
+      {
+        "a": "Free time",
+        "t": 1,
+        "alt": [
+          "sleeping in",
+          "sleep in",
+          "flexible schedule",
+          "no 9 to 5",
+          "skipping class",
+          "freedom",
+          "afternoons off",
+          "no work"
+        ],
+        "f": "A 9-to-5 makes you miss a timetable with a two-hour gap after lunch."
+      },
+      {
+        "a": "Bubble tea",
+        "t": 2,
+        "alt": [
+          "boba",
+          "milk tea",
+          "bbt",
+          "sweet dreams",
+          "chatime",
+          "coco",
+          "pearl milk tea"
+        ],
+        "f": "Sweet Dreams has served pearls beside campus since 1999, when an econ student founded it."
+      },
+      {
+        "a": "The geese",
+        "t": 2,
+        "alt": [
+          "geese",
+          "goose",
+          "mr goose",
+          "honking",
+          "goslings"
+        ],
+        "f": "Absence makes the heart grow fonder, even of something that hissed at you in April."
+      },
+      {
+        "a": "Clubs and design teams",
+        "t": 2,
+        "alt": [
+          "clubs",
+          "design team",
+          "design teams",
+          "club events",
+          "extracurriculars",
+          "my club"
+        ],
+        "f": "WUSA lists 200+ clubs, from salsa to cheese. Your office has a ping-pong table."
+      },
+      {
+        "a": "The free gym",
+        "t": 2,
+        "alt": [
+          "gym",
+          "pac",
+          "cif",
+          "working out",
+          "the gym",
+          "fitness"
+        ],
+        "f": "On study terms the gym is in your fees. On co-op it’s a monthly membership."
+      },
+      {
+        "a": "The U-Pass",
+        "t": 2,
+        "alt": [
+          "upass",
+          "u pass",
+          "free transit",
+          "bus pass",
+          "grt",
+          "ion",
+          "transit",
+          "free bus"
+        ],
+        "f": "The U-Pass rides free on GRT and the ION. Co-op cities send you a transit bill instead."
+      },
+      {
+        "a": "Lectures",
+        "t": 2,
+        "alt": [
+          "classes",
+          "learning",
+          "school",
+          "studying",
+          "profs",
+          "courses",
+          "lecture"
+        ],
+        "f": "Every term, someone on co-op admits they miss lectures. Nobody believes them."
+      },
+      {
+        "a": "Free food at events",
+        "t": 2,
+        "alt": [
+          "free food",
+          "free pizza",
+          "events",
+          "campus events",
+          "club pizza",
+          "free stuff",
+          "swag"
+        ],
+        "f": "Info-session pizza and club snacks: the campus food economy no office can match."
+      },
+      {
+        "a": "Walking around campus",
+        "t": 2,
+        "alt": [
+          "campus",
+          "the campus",
+          "the vibe",
+          "atmosphere",
+          "ring road",
+          "campus life",
+          "vibes"
+        ],
+        "f": "Ring Road in September, all leaves and bike bells — a walk you only miss when it’s gone."
+      },
+      {
+        "a": "C&D",
+        "t": 3,
+        "alt": [
+          "c&d",
+          "cnd",
+          "c and d",
+          "math cnd",
+          "math c&d",
+          "eng c&d",
+          "coffee and donuts",
+          "samosas"
+        ],
+        "f": "Math C&D’s Monday special is mac ’n cheese. Friday is chili with garlic bread stix."
+      },
+      {
+        "a": "The library",
+        "t": 3,
+        "alt": [
+          "library",
+          "dc",
+          "dp",
+          "dana porter",
+          "davis centre",
+          "dc library",
+          "study spots"
+        ],
+        "f": "DP’s 10th floor has the view; 7 and 8 are silent. Your open-plan office has neither."
+      },
+      {
+        "a": "The SLC",
+        "t": 3,
+        "alt": [
+          "slc",
+          "student life centre",
+          "flock stop",
+          "great hall",
+          "slc couches"
+        ],
+        "f": "The SLC never closes, and Flock Stop inside it sells ICEEs and patties around the clock."
+      },
+      {
+        "a": "The Comfy Lounge",
+        "t": 3,
+        "alt": [
+          "comfy",
+          "mc comfy",
+          "comfy lounge",
+          "naps",
+          "napping",
+          "couches"
+        ],
+        "f": "Maclean's best nap spot three times running. mathNEWS: 'not for sleeping.' Both are true."
+      },
+      {
+        "a": "Hack the North",
+        "t": 3,
+        "alt": [
+          "htn",
+          "hackathons",
+          "hackathon"
+        ],
+        "f": "Canada’s biggest hackathon fills campus each September. Fall co-op students follow along from a cubicle."
+      },
+      {
+        "a": "Reading week",
+        "t": 3,
+        "alt": [
+          "breaks",
+          "long breaks",
+          "time off",
+          "vacation",
+          "holidays",
+          "summer"
+        ],
+        "f": "Co-op has statutory holidays. Reading week, it turns out, was a luxury."
+      },
+      {
+        "a": "A five-minute commute",
+        "t": 3,
+        "alt": [
+          "short commute",
+          "no commute",
+          "walking to class",
+          "living close",
+          "commute",
+          "rolling out of bed"
+        ],
+        "f": "Rolling out of bed ten minutes before lecture beats a 45-minute commute. Ask any Mississauga co-op."
+      },
+      {
+        "a": "The Bomber and Grad House",
+        "t": 3,
+        "alt": [
+          "bomber",
+          "the bomber",
+          "grad house",
+          "bombshelter",
+          "trivia night",
+          "pub"
+        ],
+        "f": "Grad House lives in an 1898 farmhouse; the Bomber is back in the SLC. Neither ships to Seattle."
+      },
+      {
+        "a": "Columbia Lake and the trails",
+        "t": 3,
+        "alt": [
+          "columbia lake",
+          "laurel creek",
+          "nature",
+          "trails",
+          "waterloo park",
+          "laurel trail",
+          "outdoors"
+        ],
+        "f": "BioBlitz 2026 logged 818 species on campus, beavers included. Your office has a ficus."
+      },
+      {
+        "a": "Campus Tims",
+        "t": 3,
+        "alt": [
+          "tims",
+          "tim hortons",
+          "timmies",
+          "coffee",
+          "campus tims"
+        ],
+        "f": "No other Tims line feels like home. Even the long ones. Especially the long ones."
+      },
+      {
+        "a": "Intramurals",
+        "t": 3,
+        "alt": [
+          "intramural",
+          "ims",
+          "rec sports",
+          "pickup basketball",
+          "campus rec",
+          "pickup"
+        ],
+        "f": "Intramural finals at CIF: the most intense sport you’ll ever play in borrowed shoes."
+      },
+      {
+        "a": "Student discounts",
+        "t": 4,
+        "alt": [
+          "student discount",
+          "discounts",
+          "student prices",
+          "student deals"
+        ],
+        "f": "The WatCard still says student. The discount just feels guiltier on a co-op salary."
+      },
+      {
+        "a": "Uptown",
+        "t": 4,
+        "alt": [
+          "uptown waterloo",
+          "phils",
+          "ethels",
+          "princess cinemas",
+          "public square",
+          "the princess",
+          "parties",
+          "partying",
+          "nightlife"
+        ],
+        "f": "Princess Cinemas opened in 1985 with Casablanca, in a building that once held a brewery."
+      },
+      {
+        "a": "The residence caf",
+        "t": 4,
+        "alt": [
+          "meal plan",
+          "caf",
+          "cafeteria",
+          "res food",
+          "mudies",
+          "revelation",
+          "rev caf",
+          "dining hall"
+        ],
+        "f": "The V1-vs-REV caf debate rages on. One student guide says REV fans are simply wrong."
+      },
+      {
+        "a": "The Arts Quad",
+        "t": 4,
+        "alt": [
+          "arts quad",
+          "the quad",
+          "ping pong",
+          "grass",
+          "sitting on the grass"
+        ],
+        "f": "First warm day of spring: the Arts Quad fills up before the snow has finished melting."
+      },
+      {
+        "a": "Warriors games",
+        "t": 4,
+        "alt": [
+          "warriors",
+          "warriors games",
+          "football games",
+          "basketball games",
+          "varsity games",
+          "king warrior"
+        ],
+        "f": "King Warrior has been cheering on the Warriors since 2001."
+      },
+      {
+        "a": "Residence",
+        "t": 4,
+        "alt": [
+          "res",
+          "dorm",
+          "living in res",
+          "floor events",
+          "dons",
+          "v1",
+          "rev"
+        ],
+        "f": "Stream 4 students leave residence for a January co-op after a single term."
+      },
+      {
+        "a": "The MC–DC bridge",
+        "t": 5,
+        "alt": [
+          "bridge",
+          "mc dc bridge",
+          "dc bridge",
+          "the bridge",
+          "mc bridge"
+        ],
+        "f": "'Like a son to me,' said one mourner at the MC–DC bridge’s 2025 funeral. Yes, an actual funeral."
+      },
+      {
+        "a": "mathNEWS",
+        "t": 5,
+        "alt": [
+          "imprint",
+          "iron warrior",
+          "campus papers",
+          "math news"
+        ],
+        "f": "mathNEWS: 'definitely not a newspaper,' with free pizza on production nights."
+      },
+      {
+        "a": "Pi Day pies",
+        "t": 5,
+        "alt": [
+          "pi day",
+          "pie",
+          "mathsoc pi day",
+          "pie the execs",
+          "pieing"
+        ],
+        "f": "MathSoc runs Pi Day three times a year: free pie, a pi-recitation contest, and pie-ing the execs."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "midterms",
+          "exams",
+          "finals"
+        ],
+        "say": "Nobody misses midterms. We checked."
+      },
+      {
+        "alt": [
+          "nothing"
+        ],
+        "say": "Nothing? Give it until week three of a 9-to-5."
+      },
+      {
+        "alt": [
+          "money",
+          "co-op money",
+          "paycheque",
+          "salary"
+        ],
+        "say": "The co-op paycheque is the one thing campus can’t offer. Wrong direction."
+      },
+      {
+        "alt": [
+          "work",
+          "my job",
+          "the office"
+        ],
+        "say": "You’re at it right now. Name something back on campus."
+      }
+    ]
+  }
+]

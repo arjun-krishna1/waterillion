@@ -1,0 +1,2202 @@
+[
+ {
+  "id": "lore-media",
+  "cat": "lore",
+  "kind": "fact",
+  "prompt": "Name a UW paper, zine or radio station, past or present.",
+  "answers": [
+   {
+    "a": "Imprint",
+    "t": 1,
+    "alt": [
+     "imprint",
+     "uw imprint",
+     "uwimprint",
+     "imprint newspaper",
+     "student newspaper",
+     "student paper"
+    ],
+    "f": "UW's official student paper since 1978. In 2026 it ran 'Delulu or trululu', a myth-buster on UW stereotypes."
+   },
+   {
+    "a": "mathNEWS",
+    "t": 1,
+    "alt": [
+     "mathnews",
+     "math news",
+     "mathsoc newspaper",
+     "profquotes",
+     "prof quotes",
+     "gridword",
+     "mathnews paper",
+     "math newspaper"
+    ],
+    "f": "About 750 copies every two weeks, and its writers all publish under pen names."
+   },
+   {
+    "a": "The Iron Warrior",
+    "t": 2,
+    "alt": [
+     "iron warrior",
+     "the iron warrior",
+     "iwarrior",
+     "engsoc newspaper",
+     "engsoc paper",
+     "engineering newspaper",
+     "eng newspaper",
+     "iron warrior magazine"
+    ],
+    "f": "EngSoc's paper began in 1980 under a grand subtitle: 'a forum for engineering concepts'."
+   },
+   {
+    "a": "The Chevron",
+    "t": 2,
+    "alt": [
+     "chevron",
+     "the chevron",
+     "uw chevron",
+     "free chevron"
+    ],
+    "f": "UW's student paper from 1966. Its archive runs to 1981, by which time Imprint was the official paper."
+   },
+   {
+    "a": "CKMS (Radio Waterloo)",
+    "t": 2,
+    "alt": [
+     "ckms",
+     "ckms fm",
+     "radio waterloo",
+     "sound fm",
+     "soundfm",
+     "campus radio",
+     "uw radio",
+     "102.7",
+     "100.3",
+     "94.5"
+    ],
+    "f": "Signed on in 1977 at 94.5 FM, then hopped to 100.3 and later 102.7."
+   },
+   {
+    "a": "Daily Bulletin",
+    "t": 3,
+    "alt": [
+     "daily bulletin",
+     "uw daily bulletin",
+     "the bulletin",
+     "bulletin",
+     "uw bulletin"
+    ],
+    "f": "UW's online news digest since May 1993: five years older than Google."
+   },
+   {
+    "a": "The Coryphaeus",
+    "t": 3,
+    "alt": [
+     "coryphaeus",
+     "coryphaus",
+     "coryphaeous",
+     "the coryphaeus"
+    ],
+    "f": "UW's first student paper (1960–66). The name is Greek for the leader of a chorus."
+   },
+   {
+    "a": "Waterloo Magazine",
+    "t": 3,
+    "alt": [
+     "waterloo magazine",
+     "uw magazine",
+     "alumni magazine",
+     "uw alumni magazine",
+     "courier",
+     "uw courier",
+     "alumni courier"
+    ],
+    "f": "The alumni magazine's last chapter: 'The Waterloo Magazine turns its final page,' UW announced in 2025."
+   },
+   {
+    "a": "UW Gazette",
+    "t": 4,
+    "alt": [
+     "gazette",
+     "the gazette",
+     "uw gazette",
+     "waterloo gazette"
+    ],
+    "f": "UW's campus paper from 1960 to 2004. Yes, Western's student paper has the same name."
+   },
+   {
+    "a": "Enginews",
+    "t": 4,
+    "alt": [
+     "enginews",
+     "engi news",
+     "engineering news"
+    ],
+    "f": "Published from 1958 to 1985, so it's older than the 1959 act that made UW a university."
+   },
+   {
+    "a": "Math Medium",
+    "t": 5,
+    "alt": [
+     "math medium",
+     "the math medium"
+    ],
+    "f": "A 1968–69 math paper that came and went four years before mathNEWS arrived."
+   },
+   {
+    "a": "Arts Lion",
+    "t": 5,
+    "alt": [
+     "arts lion",
+     "the arts lion"
+    ],
+    "f": "Arts' own paper from 1981 to 1985. The lion lost out: Arts' mascot is a boar."
+   },
+   {
+    "a": "UW Quarterly",
+    "t": 5,
+    "alt": [
+     "quarterly",
+     "uw quarterly",
+     "quarterly report",
+     "university of waterloo quarterly"
+    ],
+    "f": "UW's first house publication, the Quarterly Report, launched in 1959, the year UW got its charter."
+   }
+  ],
+  "nope": [
+   {
+    "alt": [
+     "the cord",
+     "cord"
+    ],
+    "say": "Laurier's student paper. Good paper, other campus."
+   },
+   {
+    "alt": [
+     "the varsity",
+     "varsity"
+    ],
+    "say": "U of T's paper. Ours covers more geese."
+   },
+   {
+    "alt": [
+     "the record",
+     "waterloo region record",
+     "record"
+    ],
+    "say": "The region's daily paper. Not a campus one."
+   },
+   {
+    "alt": [
+     "r/uwaterloo",
+     "reddit",
+     "subreddit",
+     "uwaterloo subreddit"
+    ],
+    "say": "A subreddit, not a paper. Though fine, it breaks most of the news."
+   },
+   {
+    "alt": [
+     "omguw"
+    ],
+    "say": "The 2010–12 anonymous confession site. Gossip isn't journalism."
+   },
+   {
+    "alt": [
+     "the silhouette",
+     "silhouette"
+    ],
+    "say": "McMaster's paper. Try one printed in Waterloo."
+   }
+  ]
+ },
+ {
+  "id": "lore-founding",
+  "cat": "lore",
+  "kind": "fact",
+  "prompt": "Name something (not someone) from UW's founding story.",
+  "answers": [
+   {
+    "a": "Co-op (the Waterloo Plan)",
+    "t": 1,
+    "alt": [
+     "co op",
+     "coop",
+     "co-op",
+     "cooperative education",
+     "co-operative education",
+     "waterloo plan",
+     "co op program",
+     "work terms"
+    ],
+    "f": "Pitched as 'The Waterloo Plan': an engineering school with paid work terms built in from day one."
+   },
+   {
+    "a": "1957",
+    "t": 1,
+    "alt": [
+     "1957",
+     "july 1957",
+     "july 3 1957",
+     "summer 1957"
+    ],
+    "f": "Classes began Wednesday, July 3, 1957: a summer start, which co-op soon made normal."
+   },
+   {
+    "a": "The first 74 students",
+    "t": 1,
+    "alt": [
+     "74",
+     "74 students",
+     "first 74",
+     "first class",
+     "first students",
+     "engineering students",
+     "engineers",
+     "engineering"
+    ],
+    "f": "UW's entire student body in July 1957: about 74 engineers. Today it's over 40,000."
+   },
+   {
+    "a": "Waterloo College split (Laurier)",
+    "t": 1,
+    "alt": [
+     "waterloo college",
+     "laurier",
+     "wilfrid laurier",
+     "wlu",
+     "waterloo lutheran",
+     "the split",
+     "split from laurier"
+    ],
+    "f": "Lutheran Waterloo College wouldn't federate, so UW went its own way. The college became Laurier in 1973."
+   },
+   {
+    "a": "Portables",
+    "t": 2,
+    "alt": [
+     "portables",
+     "portable",
+     "portable classrooms",
+     "trailers",
+     "tin roofs",
+     "hot tin roofs",
+     "huts"
+    ],
+    "f": "Hot tin roofs in July. The first permanent building wasn't done until December 1958."
+   },
+   {
+    "a": "Farmland",
+    "t": 2,
+    "alt": [
+     "farmland",
+     "farms",
+     "farm",
+     "cows",
+     "corn",
+     "fields",
+     "horse and buggy",
+     "horses and buggies",
+     "wyzinski farm"
+    ],
+    "f": "Campus was farms, the Wyzinski and Amos W. Martin farms among them. Horses and buggies still used the roads."
+   },
+   {
+    "a": "Associate Faculties",
+    "t": 3,
+    "alt": [
+     "associate faculties",
+     "waterloo college associate faculties",
+     "university of waterloo act",
+     "1959 act",
+     "uw act",
+     "charter"
+    ],
+    "f": "UW's first identity. The 1959 University of Waterloo Act turned the Associate Faculties into a university."
+   },
+   {
+    "a": "B.F. Goodrich",
+    "t": 3,
+    "alt": [
+     "bf goodrich",
+     "b f goodrich",
+     "goodrich",
+     "tire company",
+     "tires"
+    ],
+    "f": "A tire company gave UW both its first president and its co-op pitchman."
+   },
+   {
+    "a": "\"Wanted: 150,000 Engineers\"",
+    "t": 3,
+    "alt": [
+     "wanted 150000 engineers",
+     "150000 engineers",
+     "150,000 engineers",
+     "rotary speech",
+     "rotary club speech",
+     "rotary club",
+     "needles speech",
+     "the speech",
+     "1956 speech"
+    ],
+    "f": "The 150,000 figure came from a Globe and Mail editorial. UW's alumni count passed it in 2010."
+   },
+   {
+    "a": "Schweitzer farmhouse",
+    "t": 3,
+    "alt": [
+     "schweitzer farmhouse",
+     "farmhouse",
+     "schweitzer farm",
+     "grad house",
+     "graduate house"
+    ],
+    "f": "It stood beside UW's first construction site in 1958 and lives on as Grad House."
+   },
+   {
+    "a": "The first building",
+    "t": 4,
+    "alt": [
+     "first building",
+     "chemistry building",
+     "chemical engineering building",
+     "chem building",
+     "chemistry and chemical engineering",
+     "engineering 1",
+     "e1"
+    ],
+    "f": "Chemistry & Chemical Engineering, finished in Dec 1958 with unusual precast-concrete walls."
+   },
+   {
+    "a": "Seagram Stadium",
+    "t": 4,
+    "alt": [
+     "seagram stadium",
+     "seagram",
+     "seagrams stadium",
+     "seagrams"
+    ],
+    "f": "Seagram's and the city gave UW a stadium in 1958, with seats salvaged from a racecourse."
+   },
+   {
+    "a": "St. Jerome's federates",
+    "t": 4,
+    "alt": [
+     "st jeromes",
+     "st jerome",
+     "saint jeromes",
+     "sju",
+     "federation",
+     "federated college",
+     "federated colleges"
+    ],
+    "f": "St. Jerome's federated with UW on Canada Day 1960, after nearly a century in Kitchener."
+   },
+   {
+    "a": "The Dec. 1955 meeting",
+    "t": 5,
+    "alt": [
+     "december 1955",
+     "dec 1955",
+     "dec 16 1955",
+     "1955 meeting",
+     "1955",
+     "founding meeting",
+     "boardroom meeting"
+    ],
+    "f": "About 17 business leaders met at 4 p.m. on Dec 16, 1955, and voted to start what became UW."
+   },
+   {
+    "a": "The first degree",
+    "t": 5,
+    "alt": [
+     "first degree",
+     "first graduate",
+     "first grad",
+     "ron mullin",
+     "1960 graduation",
+     "first convocation"
+    ],
+    "f": "Ron Mullin earned UW's first degree in 1960. Four years later he modelled the brand-new PhD gown."
+   }
+  ],
+  "nope": [
+   {
+    "alt": [
+     "ira needles",
+     "needles"
+    ],
+    "say": "The man behind co-op, but we said not someone. The things he started count."
+   },
+   {
+    "alt": [
+     "gerry hagey",
+     "hagey",
+     "gerald hagey"
+    ],
+    "say": "Founding president, but we said not someone. Think things, places, years."
+   },
+   {
+    "alt": [
+     "siegfried",
+     "corky siegfried",
+     "father siegfried"
+    ],
+    "say": "A founder, so off-limits here. Name a thing, a place or a year."
+   },
+   {
+    "alt": [
+     "mike lazaridis",
+     "lazaridis",
+     "blackberry",
+     "rim"
+    ],
+    "say": "A later chapter. The founding story runs 1955–1960."
+   },
+   {
+    "alt": [
+     "the tool",
+     "tool",
+     "pink tie"
+    ],
+    "say": "Mascots came later. The Tool showed up in 1968."
+   },
+   {
+    "alt": [
+     "geese",
+     "goose"
+    ],
+    "say": "They were probably here first. Not officially part of the founding."
+   }
+  ]
+ },
+ {
+  "id": "lore-blackberry-money",
+  "cat": "lore",
+  "kind": "fact",
+  "prompt": "Name something BlackBerry money built or funded.",
+  "answers": [
+   {
+    "a": "Perimeter Institute",
+    "t": 1,
+    "alt": [
+     "perimeter",
+     "perimeter institute",
+     "perimeter institute for theoretical physics",
+     "physics institute"
+    ],
+    "f": "Lazaridis pledged $100M in 2000. The building's black facade is meant to look like a blackboard."
+   },
+   {
+    "a": "Quantum-Nano Centre (QNC)",
+    "t": 1,
+    "alt": [
+     "qnc",
+     "quantum nano centre",
+     "quantum nano center",
+     "quantum nano",
+     "mike and ophelia lazaridis quantum nano centre"
+    ],
+    "f": "285,000 sq ft of quantum and nanotech labs, opened Sept 21, 2012."
+   },
+   {
+    "a": "Institute for Quantum Computing",
+    "t": 1,
+    "alt": [
+     "iqc",
+     "institute for quantum computing",
+     "quantum computing institute",
+     "quantum computing"
+    ],
+    "f": "Founded in 2002. Mike and Ophelia Lazaridis have given it more than $100M since."
+   },
+   {
+    "a": "Laurier's Lazaridis Hall",
+    "t": 2,
+    "alt": [
+     "lazaridis hall",
+     "lazaridis school",
+     "lazaridis school of business",
+     "lazaridis school of business and economics",
+     "laurier business school"
+    ],
+    "f": "A $20M gift in 2015 put the Lazaridis name on Laurier's business school, just up the road."
+   },
+   {
+    "a": "RIM Park",
+    "t": 2,
+    "alt": [
+     "rim park",
+     "rimpark"
+    ],
+    "f": "500 acres in east Waterloo, renamed in 2001 for RIM's employees, whose donations included $2M."
+   },
+   {
+    "a": "BlackBerry's Waterloo HQ",
+    "t": 2,
+    "alt": [
+     "blackberry hq",
+     "blackberry headquarters",
+     "rim headquarters",
+     "rim hq",
+     "blackberry campus",
+     "rim campus",
+     "blackberry office",
+     "rim office"
+    ],
+    "f": "The company behind all this money still calls Waterloo home."
+   },
+   {
+    "a": "CIGI",
+    "t": 3,
+    "alt": [
+     "cigi",
+     "centre for international governance innovation",
+     "cigi campus"
+    ],
+    "f": "Jim Balsillie's think tank, founded in Waterloo in 2001."
+   },
+   {
+    "a": "Balsillie School",
+    "t": 3,
+    "alt": [
+     "balsillie school",
+     "balsillie school of international affairs",
+     "bsia"
+    ],
+    "f": "A grad school shared by UW, Laurier and CIGI. Its namesake was BlackBerry's other co-CEO."
+   },
+   {
+    "a": "Stephen Hawking Centre",
+    "t": 3,
+    "alt": [
+     "hawking centre",
+     "stephen hawking centre",
+     "hawking center",
+     "stephen hawking center"
+    ],
+    "f": "Perimeter's 2011 expansion. Hawking couldn't travel for the opening, so he sent a video."
+   },
+   {
+    "a": "Quantum Valley Investments",
+    "t": 4,
+    "alt": [
+     "quantum valley investments",
+     "qvi",
+     "quantum valley"
+    ],
+    "f": "Lazaridis and Doug Fregin's 2013 fund for quantum startups, reported at $100M."
+   },
+   {
+    "a": "Tom Patterson Theatre",
+    "t": 5,
+    "alt": [
+     "tom patterson theatre",
+     "tom patterson theater",
+     "tom patterson",
+     "stratford festival",
+     "stratford theatre"
+    ],
+    "f": "Mike and Ophelia gave $10M in 2018 to help rebuild this Stratford Festival stage."
+   },
+   {
+    "a": "Arctic Research Foundation",
+    "t": 5,
+    "alt": [
+     "arctic research foundation",
+     "hms terror",
+     "arctic research"
+    ],
+    "f": "Balsillie's charity, whose research ship found the long-lost HMS Terror in 2016."
+   }
+  ],
+  "nope": [
+   {
+    "alt": [
+     "velocity",
+     "velocity garage",
+     "velocity incubator"
+    ],
+    "say": "UW's own incubator, born in a residence in 2008. Not a BlackBerry build."
+   },
+   {
+    "alt": [
+     "davis centre",
+     "davis center",
+     "dc"
+    ],
+    "say": "Named for Premier Bill Davis, who never sold a single phone."
+   },
+   {
+    "alt": [
+     "bbm",
+     "blackberry messenger",
+     "phones",
+     "blackberry phone",
+     "blackberry phones"
+    ],
+    "say": "That's what BlackBerry made. We want what the money paid for."
+   },
+   {
+    "alt": [
+     "laurier",
+     "wilfrid laurier"
+    ],
+    "say": "Warm. Now name the thing, not the school."
+   },
+   {
+    "alt": [
+     "mike lazaridis",
+     "lazaridis",
+     "jim balsillie",
+     "doug fregin",
+     "ophelia lazaridis"
+    ],
+    "say": "The people, not the projects. Name something their money paid for."
+   }
+  ]
+ },
+ {
+  "id": "lore-blackberry-phones",
+  "cat": "lore",
+  "kind": "fact",
+  "prompt": "Name a BlackBerry phone, app or feature.",
+  "answers": [
+   {
+    "a": "The keyboard",
+    "t": 1,
+    "alt": [
+     "keyboard",
+     "qwerty",
+     "qwerty keyboard",
+     "physical keyboard",
+     "keys",
+     "thumb keyboard",
+     "buttons"
+    ],
+    "f": "The QWERTY thumbboard was RIM's signature, from 1990s pagers to the 2017 KEYone."
+   },
+   {
+    "a": "BBM",
+    "t": 1,
+    "alt": [
+     "bbm",
+     "blackberry messenger",
+     "messenger"
+    ],
+    "f": "BlackBerry Messenger arrived in 2005. The consumer app shut down in 2019."
+   },
+   {
+    "a": "Bold",
+    "t": 1,
+    "alt": [
+     "bold",
+     "blackberry bold",
+     "bold 9000",
+     "bold 9700",
+     "bold 9900"
+    ],
+    "f": "The 2008 flagship for business users, and the line that carried BlackBerry into the touchscreen era."
+   },
+   {
+    "a": "Curve",
+    "t": 1,
+    "alt": [
+     "curve",
+     "blackberry curve",
+     "curve 8300",
+     "curve 8520"
+    ],
+    "f": "The 2007 consumer model, smaller and cheaper than RIM's business phones."
+   },
+   {
+    "a": "Pearl",
+    "t": 2,
+    "alt": [
+     "pearl",
+     "blackberry pearl",
+     "pearl 8100",
+     "pearl flip",
+     "suretype"
+    ],
+    "f": "2006: RIM's slim phone squeezed two letters onto most keys. RIM called it SureType."
+   },
+   {
+    "a": "Trackball",
+    "t": 2,
+    "alt": [
+     "trackball",
+     "track ball",
+     "trackpad",
+     "track pad",
+     "optical trackpad",
+     "scroll wheel",
+     "thumbwheel"
+    ],
+    "f": "Debuted on the 2006 Pearl; an optical trackpad replaced it around 2009."
+   },
+   {
+    "a": "PlayBook",
+    "t": 2,
+    "alt": [
+     "playbook",
+     "blackberry playbook",
+     "play book",
+     "tablet",
+     "blackberry tablet"
+    ],
+    "f": "RIM's 2011 tablet launched without its own email app. A BlackBerry. Without email."
+   },
+   {
+    "a": "Storm",
+    "t": 2,
+    "alt": [
+     "storm",
+     "blackberry storm",
+     "touchscreen",
+     "touch screen",
+     "surepress"
+    ],
+    "f": "2008's first touchscreen BlackBerry: the whole screen clicked down like a button."
+   },
+   {
+    "a": "Passport",
+    "t": 2,
+    "alt": [
+     "passport",
+     "blackberry passport"
+    ],
+    "f": "2014: a square 4.5-inch screen, roughly the width of an actual passport."
+   },
+   {
+    "a": "Push email",
+    "t": 2,
+    "alt": [
+     "push email",
+     "email",
+     "e-mail",
+     "emails",
+     "mail",
+     "push notifications"
+    ],
+    "f": "BlackBerry's original killer feature: email that arrived on its own, no refresh."
+   },
+   {
+    "a": "BlackBerry 10 (Z10)",
+    "t": 2,
+    "alt": [
+     "bb10",
+     "blackberry 10",
+     "z10",
+     "z30"
+    ],
+    "f": "Launched Jan 30, 2013, the same day RIM renamed itself BlackBerry."
+   },
+   {
+    "a": "Brick Breaker",
+    "t": 3,
+    "alt": [
+     "brick breaker",
+     "brickbreaker",
+     "breakout"
+    ],
+    "f": "The built-in game that quietly ate a million boring meetings."
+   },
+   {
+    "a": "Q10",
+    "t": 3,
+    "alt": [
+     "q10",
+     "q5",
+     "blackberry q10"
+    ],
+    "f": "BB10's 2013 keyboard model, for people who refused to tap glass."
+   },
+   {
+    "a": "Torch",
+    "t": 3,
+    "alt": [
+     "torch",
+     "blackberry torch",
+     "torch 9800"
+    ],
+    "f": "2010 slider: a touchscreen up top, the classic keyboard hidden underneath."
+   },
+   {
+    "a": "Priv",
+    "t": 3,
+    "alt": [
+     "priv",
+     "blackberry priv"
+    ],
+    "f": "2015: the first Android BlackBerry, with a keyboard that slid out."
+   },
+   {
+    "a": "KEYone",
+    "t": 3,
+    "alt": [
+     "keyone",
+     "key one",
+     "key1",
+     "key2",
+     "key 2",
+     "blackberry keyone"
+    ],
+    "f": "2017: built by TCL under licence, with a keyboard that doubled as a touchpad."
+   },
+   {
+    "a": "Classic",
+    "t": 3,
+    "alt": [
+     "classic",
+     "blackberry classic"
+    ],
+    "f": "2014's Classic brought back the call, menu, back and end keys around a trackpad."
+   },
+   {
+    "a": "PIN messaging",
+    "t": 3,
+    "alt": [
+     "pin",
+     "bbm pin",
+     "pin messages",
+     "pin to pin",
+     "blackberry pin"
+    ],
+    "f": "Every BlackBerry had an eight-character PIN for device-to-device messages."
+   },
+   {
+    "a": "\"Sent from my BlackBerry\"",
+    "t": 3,
+    "alt": [
+     "sent from my blackberry",
+     "email signature",
+     "signature"
+    ],
+    "f": "The default email sign-off that made every two-word reply look important."
+   },
+   {
+    "a": "Red blinking light",
+    "t": 3,
+    "alt": [
+     "red light",
+     "led",
+     "red led",
+     "blinking light",
+     "blinking red light",
+     "notification light"
+    ],
+    "f": "A blinking red LED meant a new message. Ex-owners still glance for it."
+   },
+   {
+    "a": "Inter@ctive Pager",
+    "t": 4,
+    "alt": [
+     "interactive pager",
+     "inter@ctive pager",
+     "pager",
+     "rim pager",
+     "rim 900",
+     "rim 950"
+    ],
+    "f": "RIM's 1996 two-way pager, three years before anything was called a BlackBerry."
+   },
+   {
+    "a": "BlackBerry 850",
+    "t": 4,
+    "alt": [
+     "850",
+     "blackberry 850"
+    ],
+    "f": "1999: the first device sold under the BlackBerry name. It was still a pager."
+   },
+   {
+    "a": "BlackBerry 5810",
+    "t": 4,
+    "alt": [
+     "5810",
+     "blackberry 5810"
+    ],
+    "f": "2002: the first BlackBerry that made calls, through a headset, since it had no earpiece."
+   },
+   {
+    "a": "BlackBerry Enterprise Server",
+    "t": 4,
+    "alt": [
+     "bes",
+     "blackberry enterprise server",
+     "enterprise server"
+    ],
+    "f": "The server behind corporate push email, and why IT departments loved RIM."
+   },
+   {
+    "a": "App World",
+    "t": 4,
+    "alt": [
+     "app world",
+     "blackberry app world",
+     "blackberry world"
+    ],
+    "f": "BlackBerry's app store opened in 2009, about nine months after Apple's."
+   },
+   {
+    "a": "QNX",
+    "t": 4,
+    "alt": [
+     "qnx",
+     "qnx os"
+    ],
+    "f": "Bought by RIM in 2010. Its OS ran the PlayBook and BlackBerry 10."
+   },
+   {
+    "a": "CrackBerry",
+    "t": 4,
+    "alt": [
+     "crackberry",
+     "crack berry"
+    ],
+    "f": "Webster's New World named 'crackberry' its Word of the Year for 2006."
+   },
+   {
+    "a": "Style",
+    "t": 5,
+    "alt": [
+     "style",
+     "blackberry style",
+     "style 9670"
+    ],
+    "f": "2010's Style was a flip phone, with the keyboard folded inside the clamshell."
+   },
+   {
+    "a": "Porsche Design P'9981",
+    "t": 5,
+    "alt": [
+     "porsche design",
+     "porsche",
+     "p9981",
+     "porsche blackberry"
+    ],
+    "f": "A 2011 luxury Bold, designed with Porsche Design."
+   }
+  ],
+  "nope": [
+   {
+    "alt": [
+     "blackberry",
+     "rim",
+     "research in motion"
+    ],
+    "say": "That's the brand. Name a phone, an app or a feature."
+   },
+   {
+    "alt": [
+     "iphone",
+     "apple"
+    ],
+    "say": "The 2007 rival from Cupertino. Pick a phone designed in Waterloo."
+   },
+   {
+    "alt": [
+     "blackberry movie",
+     "the blackberry movie",
+     "blackberry film"
+    ],
+    "say": "Great 2023 film, with Jay Baruchel as Lazaridis. It isn't a phone, though."
+   },
+   {
+    "alt": [
+     "android"
+    ],
+    "say": "BlackBerry did go Android in 2015. Name that phone."
+   },
+   {
+    "alt": [
+     "nokia",
+     "razr",
+     "motorola razr"
+    ],
+    "say": "Another company's icon. Name one designed in Waterloo."
+   },
+   {
+    "alt": [
+     "camera"
+    ],
+    "say": "Every phone has one. Name something only a BlackBerry had."
+   },
+   {
+    "alt": [
+     "fruit",
+     "jam",
+     "blackberry jam",
+     "berries"
+    ],
+    "say": "Wrong BlackBerry. Try the one with a keyboard."
+   }
+  ]
+ },
+ {
+  "id": "lore-leaders",
+  "cat": "lore",
+  "kind": "fact",
+  "prompt": "Name a UW president or chancellor, past or present.",
+  "answers": [
+   {
+    "a": "Feridun Hamdullahpur",
+    "t": 1,
+    "alt": [
+     "feridun",
+     "hamdullahpur",
+     "feridun hamdullahpur",
+     "praise feridun",
+     "ferry"
+    ],
+    "f": "President 2010–21. r/uwaterloo once petitioned to rename referendums 'Referiduns'."
+   },
+   {
+    "a": "Mike Lazaridis",
+    "t": 1,
+    "alt": [
+     "lazaridis",
+     "mike lazaridis",
+     "michael lazaridis"
+    ],
+    "f": "Chancellor 2003–09, 19 years after he left UW to start RIM."
+   },
+   {
+    "a": "Vivek Goel",
+    "t": 1,
+    "alt": [
+     "goel",
+     "vivek goel",
+     "vivek"
+    ],
+    "f": "A physician and public-health researcher who became UW's 7th president in July 2021, mid-pandemic."
+   },
+   {
+    "a": "Gerry Hagey",
+    "t": 2,
+    "alt": [
+     "hagey",
+     "gerry hagey",
+     "gerald hagey",
+     "jg hagey"
+    ],
+    "f": "Ran Waterloo College before UW existed, then served as UW's first president until 1969."
+   },
+   {
+    "a": "Bill Rosehart",
+    "t": 3,
+    "alt": [
+     "rosehart",
+     "bill rosehart",
+     "william rosehart"
+    ],
+    "f": "Took office July 1, 2026, as UW's 8th president: the first alum to hold the job."
+   },
+   {
+    "a": "David Johnston",
+    "t": 3,
+    "alt": [
+     "johnston",
+     "david johnston"
+    ],
+    "f": "Ran McGill for 15 years before becoming UW's 5th president in 1999."
+   },
+   {
+    "a": "Ira Needles",
+    "t": 3,
+    "alt": [
+     "needles",
+     "ira needles"
+    ],
+    "f": "Chaired UW's board from 1956 to 1966, then served as chancellor until 1975."
+   },
+   {
+    "a": "Dana Porter",
+    "t": 3,
+    "alt": [
+     "porter",
+     "dana porter"
+    ],
+    "f": "A lawyer and Ontario cabinet minister who became UW's first chancellor in 1960."
+   },
+   {
+    "a": "Jagdeep Singh Bachher",
+    "t": 3,
+    "alt": [
+     "bachher",
+     "jagdeep bachher",
+     "jagdeep singh bachher",
+     "jagdeep"
+    ],
+    "f": "Installed in 2024 as 12th chancellor. Day job: chief investment officer of the University of California."
+   },
+   {
+    "a": "Douglas Wright",
+    "t": 4,
+    "alt": [
+     "wright",
+     "doug wright",
+     "douglas wright"
+    ],
+    "f": "President 1981–93, the era that gave campus the Davis Centre in 1988."
+   },
+   {
+    "a": "Burt Matthews",
+    "t": 4,
+    "alt": [
+     "matthews",
+     "burt matthews",
+     "bc matthews"
+    ],
+    "f": "UW's second president (1970–81), taking over from founder Gerry Hagey."
+   },
+   {
+    "a": "Prem Watsa",
+    "t": 4,
+    "alt": [
+     "watsa",
+     "prem watsa"
+    ],
+    "f": "Chancellor 2009–15. The Fairfax founder is often called Canada's Warren Buffett."
+   },
+   {
+    "a": "Tom Jenkins",
+    "t": 4,
+    "alt": [
+     "jenkins",
+     "tom jenkins"
+    ],
+    "f": "Chancellor 2015–18 and longtime chair of OpenText, which grew out of UW's dictionary project."
+   },
+   {
+    "a": "Dominic Barton",
+    "t": 4,
+    "alt": [
+     "barton",
+     "dominic barton"
+    ],
+    "f": "Chancellor 2018–24: former global head of McKinsey and Canada's ex-ambassador to China."
+   },
+   {
+    "a": "Josef Kates",
+    "t": 4,
+    "alt": [
+     "kates",
+     "josef kates",
+     "joseph kates"
+    ],
+    "f": "Chancellor 1979–85. He also designed Toronto's computer-controlled traffic lights."
+   },
+   {
+    "a": "Carl Pollock",
+    "t": 4,
+    "alt": [
+     "pollock",
+     "carl pollock"
+    ],
+    "f": "One of the businessmen who started UW, he served as chancellor from 1975 to 1978."
+   },
+   {
+    "a": "James Downey",
+    "t": 4,
+    "alt": [
+     "downey",
+     "james downey",
+     "jim downey"
+    ],
+    "f": "UW's 4th president (1993–99). In 1995 he signed the Tri-University library pact with Guelph and Laurier."
+   },
+   {
+    "a": "Sylvia Ostry",
+    "t": 4,
+    "alt": [
+     "ostry",
+     "sylvia ostry"
+    ],
+    "f": "UW's first woman chancellor (1991–97), an economist who had been Canada's chief statistician."
+   },
+   {
+    "a": "Val O'Donovan",
+    "t": 5,
+    "alt": [
+     "odonovan",
+     "o donovan",
+     "val odonovan"
+    ],
+    "f": "Chancellor 1997–2003. He co-founded COM DEV, a space-tech firm in Cambridge, Ont."
+   },
+   {
+    "a": "J. Page Wadsworth",
+    "t": 5,
+    "alt": [
+     "wadsworth",
+     "page wadsworth"
+    ],
+    "f": "A banker and UW founder who served as chancellor from 1985 to 1991."
+   }
+  ],
+  "nope": [
+   {
+    "alt": [
+     "ralph stanton",
+     "stanton"
+    ],
+    "say": "Math's founding chair and Pink Tie legend. Never president, though."
+   },
+   {
+    "alt": [
+     "jim balsillie",
+     "balsillie"
+    ],
+    "say": "BlackBerry's other co-CEO. UW's chancellor was the other one."
+   },
+   {
+    "alt": [
+     "ophelia lazaridis",
+     "ophelia"
+    ],
+    "say": "A QNC namesake and a UW grad, but never chancellor."
+   },
+   {
+    "alt": [
+     "pearl sullivan"
+    ],
+    "say": "Engineering's first woman dean: a dean, not a president."
+   },
+   {
+    "alt": [
+     "bill gates"
+    ],
+    "say": "Visited three times. Never ran the place."
+   }
+  ]
+ },
+ {
+  "id": "lore-convocation",
+  "cat": "lore",
+  "kind": "vibe",
+  "prompt": "Name something you'd see at a UW convocation.",
+  "answers": [
+   {
+    "a": "Gowns",
+    "t": 1,
+    "alt": [
+     "gown",
+     "gowns",
+     "robe",
+     "robes",
+     "graduation gown",
+     "grad gown",
+     "black gown",
+     "black gowns",
+     "black robes"
+    ],
+    "f": "Bachelor's and master's gowns are black and cut in the Oxford style."
+   },
+   {
+    "a": "Diplomas",
+    "t": 1,
+    "alt": [
+     "diploma",
+     "diplomas",
+     "degree",
+     "degrees",
+     "certificate",
+     "scroll",
+     "parchment"
+    ],
+    "f": "Each one carries UW's coat of arms, in use since 1961."
+   },
+   {
+    "a": "Hoods",
+    "t": 1,
+    "alt": [
+     "hood",
+     "hoods",
+     "graduation hood"
+    ],
+    "f": "A master's hood is black silk lined in the degree colour. An MMath's is wine with white braid."
+   },
+   {
+    "a": "Grad caps",
+    "t": 1,
+    "alt": [
+     "cap",
+     "caps",
+     "grad cap",
+     "grad caps",
+     "mortarboard",
+     "mortar board",
+     "graduation cap",
+     "hat",
+     "hats",
+     "cap toss",
+     "throwing caps"
+    ],
+    "f": "Trick question: UW bachelor's and master's grads wear no cap or mortarboard at all."
+   },
+   {
+    "a": "Graduates",
+    "t": 1,
+    "alt": [
+     "grads",
+     "graduates",
+     "graduands",
+     "graduating students",
+     "students"
+    ],
+    "f": "Until the degree is conferred, you're officially a 'graduand'."
+   },
+   {
+    "a": "Families",
+    "t": 1,
+    "alt": [
+     "family",
+     "families",
+     "parents",
+     "mom",
+     "dad",
+     "moms",
+     "dads",
+     "grandparents",
+     "relatives",
+     "friends"
+    ],
+    "f": "Families send grads off with an exit tradition UW calls 'best experienced, not explained'."
+   },
+   {
+    "a": "Photos",
+    "t": 1,
+    "alt": [
+     "photos",
+     "photo",
+     "pictures",
+     "selfies",
+     "selfie",
+     "cameras",
+     "camera",
+     "photographers",
+     "photographer"
+    ],
+    "f": "After every ceremony, BMH Green turns into one giant family photo shoot."
+   },
+   {
+    "a": "Crossing the stage",
+    "t": 1,
+    "alt": [
+     "stage",
+     "crossing the stage",
+     "walking the stage",
+     "walk across the stage",
+     "walking across the stage"
+    ],
+    "f": "Bachelor's grads cross the stage one at a time, with their hoods already on."
+   },
+   {
+    "a": "Speeches",
+    "t": 1,
+    "alt": [
+     "speech",
+     "speeches",
+     "speaker",
+     "speakers",
+     "convocation address",
+     "keynote",
+     "address"
+    ],
+    "f": "Drumming and a welcome open the ceremony; speeches come before a single degree is handed out."
+   },
+   {
+    "a": "Flowers",
+    "t": 2,
+    "alt": [
+     "flowers",
+     "flower",
+     "bouquet",
+     "bouquets",
+     "roses"
+    ],
+    "f": "Bouquets are optional. The silver-and-ebony mace is not."
+   },
+   {
+    "a": "Names being called",
+    "t": 2,
+    "alt": [
+     "names",
+     "name called",
+     "names called",
+     "reading names",
+     "names read out",
+     "calling names",
+     "your name"
+    ],
+    "f": "PhDs are called first, one at a time; master's grads come up three at a time."
+   },
+   {
+    "a": "Handshakes",
+    "t": 2,
+    "alt": [
+     "handshake",
+     "handshakes",
+     "shaking hands",
+     "shake hands"
+    ],
+    "f": "Master's grads get a three-way welcome: the president, the chancellor and a dean."
+   },
+   {
+    "a": "The chancellor",
+    "t": 2,
+    "alt": [
+     "chancellor",
+     "uw chancellor"
+    ],
+    "f": "Chancellor Jagdeep Singh Bachher often matches his turban and tie to each faculty's colours."
+   },
+   {
+    "a": "The president",
+    "t": 2,
+    "alt": [
+     "president",
+     "uw president"
+    ],
+    "f": "Sits beside the chancellor on stage. Since July 2026, that's Bill Rosehart."
+   },
+   {
+    "a": "The PAC",
+    "t": 2,
+    "alt": [
+     "pac",
+     "physical activities complex",
+     "gym",
+     "the gym"
+    ],
+    "f": "The gym where you wrote your finals. Same floor, much better outfit."
+   },
+   {
+    "a": "Iron Rings",
+    "t": 2,
+    "alt": [
+     "iron ring",
+     "iron rings"
+    ],
+    "f": "Engineers arrive already wearing theirs. The ring ceremony comes earlier, in fourth year."
+   },
+   {
+    "a": "Geese",
+    "t": 2,
+    "alt": [
+     "goose",
+     "geese",
+     "canada geese",
+     "canada goose",
+     "goslings"
+    ],
+    "f": "Spring convocation lands right after nesting season. Expect uninvited guests."
+   },
+   {
+    "a": "Academic procession",
+    "t": 3,
+    "alt": [
+     "procession",
+     "academic procession",
+     "professors",
+     "profs",
+     "faculty",
+     "deans",
+     "dean",
+     "marching in"
+    ],
+    "f": "The Eagle Staff leads it, the mace follows, and the academics trail behind in full colour."
+   },
+   {
+    "a": "The mace",
+    "t": 3,
+    "alt": [
+     "mace",
+     "ceremonial mace",
+     "university mace"
+    ],
+    "f": "Silver and ebony, from 1965. Its four crown points reach toward each other but never touch."
+   },
+   {
+    "a": "Red-and-green PhD gowns",
+    "t": 3,
+    "alt": [
+     "phd gown",
+     "phd gowns",
+     "red gown",
+     "red gowns",
+     "red and green gown",
+     "doctoral gown",
+     "doctoral gowns"
+    ],
+    "f": "Red, with green facings and green lower sleeves. Easy to spot from the back row."
+   },
+   {
+    "a": "The Eagle Staff",
+    "t": 3,
+    "alt": [
+     "eagle staff"
+    ],
+    "f": "Welcomed to campus in 2023 with a Pipe Ceremony. It opens every convocation."
+   },
+   {
+    "a": "Drumming",
+    "t": 3,
+    "alt": [
+     "drums",
+     "drumming",
+     "drum",
+     "indigenous welcome",
+     "land acknowledgement",
+     "land acknowledgment"
+    ],
+    "f": "Ceremonies open with drumming and an Indigenous welcome, often led by Elder Myeengun Henry."
+   },
+   {
+    "a": "The red carpet",
+    "t": 3,
+    "alt": [
+     "red carpet",
+     "carpet",
+     "arch",
+     "convocation arch"
+    ],
+    "f": "Graduands walk it beneath the convocation arch, right before the stage."
+   },
+   {
+    "a": "BMH Green",
+    "t": 3,
+    "alt": [
+     "bmh green",
+     "bmh lawn"
+    ],
+    "f": "Post-ceremony HQ, where staff grab grads for interviews between the hugs."
+   },
+   {
+    "a": "Coat of arms",
+    "t": 3,
+    "alt": [
+     "coat of arms",
+     "crest",
+     "uw crest",
+     "shield",
+     "lions",
+     "chevrons",
+     "logo",
+     "uw logo"
+    ],
+    "f": "The lions echo the Duke of Wellington's; the double chevrons come from Lord Kitchener's arms."
+   },
+   {
+    "a": "Honorary degrees",
+    "t": 3,
+    "alt": [
+     "honorary degree",
+     "honorary degrees",
+     "honorary doctorate",
+     "honorary doctor",
+     "honorary grad",
+     "honorary"
+    ],
+    "f": "Honorary hoods get their own colours. A DMath is wine, lined in buff."
+   },
+   {
+    "a": "Medal winners",
+    "t": 3,
+    "alt": [
+     "medal",
+     "medals",
+     "awards",
+     "award",
+     "valedictorian",
+     "gold medal",
+     "governor generals medal",
+     "alumni gold medal",
+     "prizes"
+    ],
+    "f": "Governor General's and Alumni Gold medal winners are called up after the degrees."
+   },
+   {
+    "a": "Tassels",
+    "t": 4,
+    "alt": [
+     "tassel",
+     "tassels"
+    ],
+    "f": "Only PhD hats have one, gold, worn to the left once the degree is conferred."
+   },
+   {
+    "a": "Beefeater hats",
+    "t": 4,
+    "alt": [
+     "beefeater",
+     "beefeater hat",
+     "beefeater hats",
+     "phd hat",
+     "velvet hat",
+     "tudor bonnet",
+     "bonnet"
+    ],
+    "f": "PhDs carry a black velvet 'beefeater' hat until their degree is conferred, then put it on."
+   },
+   {
+    "a": "The motto",
+    "t": 4,
+    "alt": [
+     "motto",
+     "concordia cum veritate",
+     "in harmony with truth",
+     "latin motto"
+    ],
+    "f": "'Concordia cum veritate': in harmony with truth, adopted in October 1961."
+   },
+   {
+    "a": "Black, gold and white",
+    "t": 4,
+    "alt": [
+     "colours",
+     "colors",
+     "uw colours",
+     "uw colors",
+     "black and gold",
+     "gold and black"
+    ],
+    "f": "UW's colours. The black-and-white chevron borrows the colours of Prussia."
+   },
+   {
+    "a": "The ovum",
+    "t": 5,
+    "alt": [
+     "ovum",
+     "egg",
+     "silver egg",
+     "mace egg"
+    ],
+    "f": "The mace ends in a silver egg instead of an orb: an 'ovum' for creativity."
+   },
+   {
+    "a": "The seal",
+    "t": 5,
+    "alt": [
+     "seal",
+     "university seal"
+    ],
+    "f": "Your diploma carries the university seal and its officials' signatures."
+   }
+  ],
+  "nope": [
+   {
+    "alt": [
+     "hard hat",
+     "hard hats",
+     "yellow hard hat"
+    ],
+    "say": "That's Orientation. Convocation is hatless, unless you're a PhD."
+   },
+   {
+    "alt": [
+     "the tool",
+     "tool"
+    ],
+    "say": "The Tool keeps its own ceremonies. Only ringed hands may touch it."
+   },
+   {
+    "alt": [
+     "prom",
+     "dance",
+     "dancing"
+    ],
+    "say": "Wrong ceremony. This one has a mace."
+   }
+  ]
+ },
+ {
+  "id": "lore-tool-heist",
+  "cat": "lore",
+  "kind": "fact",
+  "prompt": "Name a detail of the 1982 TOOL heist.",
+  "answers": [
+   {
+    "a": "U of T engineers",
+    "t": 1,
+    "alt": [
+     "u of t",
+     "uoft",
+     "utoronto",
+     "university of toronto",
+     "toronto",
+     "skule",
+     "u of t engineers",
+     "uoft engineers",
+     "toronto engineers",
+     "u of t stole it"
+    ],
+    "f": "The thieves were U of T engineers. They even offered to pay for the car they damaged."
+   },
+   {
+    "a": "A drum of concrete",
+    "t": 1,
+    "alt": [
+     "concrete",
+     "cement",
+     "drum of concrete",
+     "concrete drum",
+     "oil drum",
+     "barrel",
+     "barrel of concrete",
+     "45 gallon drum",
+     "encased in concrete",
+     "drum"
+    ],
+    "f": "It came back set in concrete inside a steel drum. Freeing it became an all-nighter."
+   },
+   {
+    "a": "Back for Iron Ring",
+    "t": 2,
+    "alt": [
+     "iron ring",
+     "iron ring ceremony",
+     "before iron ring",
+     "returned before iron ring",
+     "march 1982",
+     "march 4"
+    ],
+    "f": "Returned March 4, 1982, just in time for Waterloo's Iron Ring ceremony."
+   },
+   {
+    "a": "Bolt cutters",
+    "t": 2,
+    "alt": [
+     "bolt cutters",
+     "bolt cutter",
+     "chain cutters",
+     "cut the chains",
+     "cut chains"
+    ],
+    "f": "Four-foot bolt cutters went through the chains. Imprint reported 'chain cutters'."
+   },
+   {
+    "a": "The Tool Bearer's car trunk",
+    "t": 2,
+    "alt": [
+     "trunk",
+     "car trunk",
+     "car",
+     "chained in a trunk",
+     "chains",
+     "chained",
+     "tool bearer",
+     "tool bearers",
+     "lead tool bearer"
+    ],
+    "f": "The lead Tool Bearer was driving it home, chained in his trunk, when it vanished."
+   },
+   {
+    "a": "Sledgehammers",
+    "t": 2,
+    "alt": [
+     "sledgehammer",
+     "sledgehammers",
+     "sledge hammers",
+     "hammers",
+     "jackhammer",
+     "chisel",
+     "chisels"
+    ],
+    "f": "About six hours of sledgehammer swings to get the Tool back out."
+   },
+   {
+    "a": "A sub sandwich stop",
+    "t": 3,
+    "alt": [
+     "sub",
+     "subs",
+     "sub sandwich",
+     "sandwich",
+     "sub shop",
+     "stopped for a sub",
+     "food stop"
+    ],
+    "f": "The lead Tool Bearer stopped for a sub on the way. The Tool waited in the trunk."
+   },
+   {
+    "a": "Skule Cannon photos",
+    "t": 3,
+    "alt": [
+     "skule cannon",
+     "cannon",
+     "cannon photo",
+     "photos",
+     "photo",
+     "pictures",
+     "hostage photos",
+     "hostage photo"
+    ],
+    "f": "U of T's hostage photos include one with their Skule Cannon perched on the Tool."
+   },
+   {
+    "a": "\"U of T\" engraved on it",
+    "t": 3,
+    "alt": [
+     "engraving",
+     "engraved",
+     "engraved u of t",
+     "u of t engraved",
+     "carved",
+     "scratched",
+     "rechromed",
+     "re chromed",
+     "chrome",
+     "chromed"
+    ],
+    "f": "The thieves engraved 'U of T' on it. Waterloo re-chromed the Tool to cover the scars."
+   },
+   {
+    "a": "Two months",
+    "t": 3,
+    "alt": [
+     "two months",
+     "2 months",
+     "eight weeks",
+     "negotiations",
+     "negotiating",
+     "negotiation"
+    ],
+    "f": "About two months of negotiations, from Jan 6 to March 4, 1982."
+   },
+   {
+    "a": "'Paul Lampart' letters",
+    "t": 4,
+    "alt": [
+     "paul lampart",
+     "lampart",
+     "letters",
+     "letter",
+     "ransom letter",
+     "ransom note",
+     "letter to imprint",
+     "imprint"
+    ],
+    "f": "Letters signed 'Paul Lampart' reached Imprint. The thieves later admitted the name was fake."
+   },
+   {
+    "a": "Montreal postmark",
+    "t": 4,
+    "alt": [
+     "montreal",
+     "montreal postmark",
+     "postmark",
+     "postmarked montreal"
+    ],
+    "f": "EngSoc's president got letters postmarked Montreal. Toronto thieves, Quebec stamps."
+   },
+   {
+    "a": "Brute Force Committee",
+    "t": 4,
+    "alt": [
+     "brute force committee",
+     "bfc",
+     "brute force"
+    ],
+    "f": "U of T's prank squad. Its members snapped the hostage photos."
+   },
+   {
+    "a": "Welcome Back Stag",
+    "t": 4,
+    "alt": [
+     "welcome back stag",
+     "stag",
+     "january 6",
+     "jan 6",
+     "january 1982"
+    ],
+    "f": "It vanished on January 6, 1982, right after EngSoc's Welcome Back Stag."
+   },
+   {
+    "a": "Bingemans",
+    "t": 5,
+    "alt": [
+     "bingemans",
+     "bingeman",
+     "bingemans parking lot"
+    ],
+    "f": "UW's own history places the theft at Bingemans in Kitchener. Imprint said a local plaza."
+   },
+   {
+    "a": "EngPlay 2025",
+    "t": 5,
+    "alt": [
+     "engplay",
+     "eng play",
+     "the tool thief",
+     "peter johnson"
+    ],
+    "f": "Fall 2025's EngPlay retold it on stage: 'Peter Johnson: The Tool Thief'."
+   }
+  ],
+  "nope": [
+   {
+    "alt": [
+     "ransom",
+     "ransom money",
+     "money"
+    ],
+    "say": "No ransom demand on record. Keep digging."
+   },
+   {
+    "alt": [
+     "stolen",
+     "it was stolen",
+     "theft",
+     "stole it"
+    ],
+    "say": "That's the premise. Now: who, how, and what came back with it?"
+   },
+   {
+    "alt": [
+     "1982"
+    ],
+    "say": "That's in the question! What happened that year?"
+   },
+   {
+    "alt": [
+     "laurier",
+     "golden hawks"
+    ],
+    "say": "Not guilty this time. Look further down the 401."
+   },
+   {
+    "alt": [
+     "pink tie",
+     "the pink tie"
+    ],
+    "say": "Different heist. The tie had kidnappers of its own."
+   }
+  ]
+ },
+ {
+  "id": "lore-renamed",
+  "cat": "lore",
+  "kind": "fact",
+  "prompt": "Name a UW group, office or service that changed its name.",
+  "note": "Old name or new name, either counts.",
+  "answers": [
+   {
+    "a": "Feds → WUSA",
+    "t": 1,
+    "alt": [
+     "feds",
+     "wusa",
+     "federation of students",
+     "waterloo undergraduate student association",
+     "student union",
+     "feds to wusa"
+    ],
+    "f": "Feds was born in 1967, its name a nod to Confederation's centennial year."
+   },
+   {
+    "a": "St. Paul's → United College",
+    "t": 1,
+    "alt": [
+     "st pauls",
+     "saint pauls",
+     "st pauls college",
+     "st pauls united college",
+     "united",
+     "united college"
+    ],
+    "f": "Renamed in 2022. Toast Time survived the rebrand."
+   },
+   {
+    "a": "JobMine → WaterlooWorks",
+    "t": 1,
+    "alt": [
+     "jobmine",
+     "job mine",
+     "waterlooworks",
+     "waterloo works",
+     "ww"
+    ],
+    "f": "The subreddit wiki still documents the old 'JobMine glitch' for peeking at offers early."
+   },
+   {
+    "a": "CECA → CEE → CCD",
+    "t": 2,
+    "alt": [
+     "ceca",
+     "cee",
+     "ccd",
+     "co op office",
+     "coop office",
+     "co-op office",
+     "co op department"
+    ],
+    "f": "The co-op office has changed names more often than most students change programs."
+   },
+   {
+    "a": "Chevron → Imprint",
+    "t": 2,
+    "alt": [
+     "chevron",
+     "the chevron",
+     "imprint",
+     "coryphaeus"
+    ],
+    "f": "The paper began as The Coryphaeus, became The Chevron in 1966, then gave way to Imprint."
+   },
+   {
+    "a": "International News → Flock Stop",
+    "t": 2,
+    "alt": [
+     "international news",
+     "flock stop",
+     "the flock stop",
+     "federation express",
+     "aussies down under"
+    ],
+    "f": "Same SLC counter, four names: Aussie's Down Under, Federation Express, International News, Flock Stop."
+   },
+   {
+    "a": "Bombshelter → the Bomber",
+    "t": 2,
+    "alt": [
+     "bombshelter",
+     "orange bombshelter",
+     "bomber",
+     "the bomber",
+     "cc pub",
+     "campus centre pub"
+    ],
+    "f": "It opened as the C.C. Pub and became the 'Orange Bombshelter' in 1976."
+   },
+   {
+    "a": "Applied Health Sciences → Health",
+    "t": 3,
+    "alt": [
+     "applied health sciences",
+     "ahs",
+     "faculty of health",
+     "health",
+     "faculty of applied health sciences"
+    ],
+    "f": "Became the Faculty of Health on Jan 1, 2021. AHSSIE the kangaroo kept the old initials."
+   },
+   {
+    "a": "Athenas → Warriors",
+    "t": 3,
+    "alt": [
+     "athenas",
+     "athena",
+     "warriors",
+     "waterloo warriors",
+     "womens teams"
+    ],
+    "f": "Women's varsity teams were the Athenas from 1971–72 until every team became the Warriors in 1999."
+   },
+   {
+    "a": "AA&CS → Cheriton School of CS",
+    "t": 3,
+    "alt": [
+     "applied analysis and computer science",
+     "aacs",
+     "cheriton school",
+     "cheriton",
+     "cheriton school of computer science",
+     "school of computer science",
+     "cs school"
+    ],
+    "f": "Born in 1967 as Applied Analysis & Computer Science. A $25M gift made it the Cheriton School in 2005."
+   },
+   {
+    "a": "CKMS → Sound FM",
+    "t": 4,
+    "alt": [
+     "ckms",
+     "sound fm",
+     "soundfm",
+     "radio waterloo"
+    ],
+    "f": "After a 2008 referendum ended its student fee, CKMS rebranded as Sound FM."
+   },
+   {
+    "a": "Phys. Ed. → Kinesiology",
+    "t": 5,
+    "alt": [
+     "physical education",
+     "phys ed",
+     "department of physical education",
+     "kinesiology",
+     "kin"
+    ],
+    "f": "Kinesiology began life as the Department of Physical Education, then left gym class behind."
+   },
+   {
+    "a": "Alumni Courier → UW Magazine",
+    "t": 5,
+    "alt": [
+     "alumni courier",
+     "courier",
+     "uw courier",
+     "waterloo magazine",
+     "uw magazine",
+     "uw alumni magazine"
+    ],
+    "f": "Alumni Courier (1970), then UW Courier, UW Alumni Magazine and UW Magazine, which closed in 2025."
+   }
+  ],
+  "nope": [
+   {
+    "alt": [
+     "e7",
+     "pearl sullivan",
+     "pse",
+     "village 2",
+     "v2",
+     "rev",
+     "campus centre",
+     "slc",
+     "arts library",
+     "dp",
+     "dana porter"
+    ],
+    "say": "A building! Renamed, yes, but we asked for groups, offices and services."
+   },
+   {
+    "alt": [
+     "rim",
+     "research in motion",
+     "blackberry"
+    ],
+    "say": "BlackBerry's old name, but that's a company, not a UW group."
+   },
+   {
+    "alt": [
+     "waterloo lutheran",
+     "laurier",
+     "waterloo college"
+    ],
+    "say": "Waterloo Lutheran became Laurier in 1973. Their rename, not ours."
+   },
+   {
+    "alt": [
+     "arriba",
+     "cobalt",
+     "arriba the amoeba"
+    ],
+    "say": "A new mascot, not a new name: Cobalt replaced Arriba the Amoeba."
+   },
+   {
+    "alt": [
+     "the tool",
+     "tool",
+     "ridgid tool"
+    ],
+    "say": "A mascot, not a group. Though Ridgid did want it called 'The Ridgid Tool'."
+   }
+  ]
+ }
+]

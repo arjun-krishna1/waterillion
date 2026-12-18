@@ -1,0 +1,53 @@
+[
+  {
+    "id": "fx-buildings", "cat": "campus", "kind": "fact",
+    "prompt": "Name a building on UW's main campus.", "note": "Codes or full names count.",
+    "answers": [
+      { "a": "Mathematics & Computer (MC)", "t": 1, "alt": ["math building", "math and computer"], "f": "Fixture." },
+      { "a": "Davis Centre (DC)", "t": 1, "f": "Fixture." },
+      { "a": "Student Life Centre (SLC)", "t": 1, "f": "Fixture." },
+      { "a": "Dana Porter Library", "t": 2, "alt": ["dp", "dana porter"], "f": "Fixture." },
+      { "a": "Engineering 7 (E7)", "t": 2, "f": "Fixture." },
+      { "a": "Engineering 5 (E5)", "t": 2, "f": "Fixture." },
+      { "a": "Engineering 6 (E6)", "t": 3, "f": "Fixture." },
+      { "a": "Physical Activities Complex (PAC)", "t": 3, "f": "Fixture." },
+      { "a": "Quantum-Nano Centre (QNC)", "t": 4, "f": "Fixture." },
+      { "a": "Needles Hall (NH)", "t": 4, "f": "Fixture." },
+      { "a": "Hagey Hall (HH)", "t": 5, "f": "Fixture." }
+    ]
+  },
+  {
+    "id": "fx-courses", "cat": "life", "kind": "fact",
+    "prompt": "Name a first- or second-year course code.",
+    "answers": [
+      { "a": "CS 135", "t": 1, "f": "Fixture." },
+      { "a": "CS 136", "t": 2, "f": "Fixture." },
+      { "a": "MATH 135", "t": 1, "f": "Fixture." },
+      { "a": "CS 246", "t": 3, "f": "Fixture." },
+      { "a": "STAT 230", "t": 4, "f": "Fixture." },
+      { "a": "ECON 101", "t": 5, "f": "Fixture." }
+    ]
+  },
+  {
+    "id": "fx-food", "cat": "food", "kind": "fact",
+    "prompt": "Name somewhere to eat near campus.",
+    "answers": [
+      { "a": "Tim Hortons", "t": 1, "alt": ["timmies", "tims"], "f": "Fixture." },
+      { "a": "Bubble Tea", "t": 1, "f": "Fixture." },
+      { "a": "Shawarma", "t": 2, "f": "Fixture." },
+      { "a": "Plaza Dumpling", "t": 3, "alt": ["plaza"], "f": "Fixture." },
+      { "a": "Mike's Bakery", "t": 4, "f": "Fixture." },
+      { "a": "Mikes Bakers", "t": 5, "f": "Fixture." }
+    ]
+  },
+  {
+    "id": "fx-complaints", "cat": "life", "kind": "vibe",
+    "prompt": "Name something UW students complain about.",
+    "answers": [
+      { "a": "Geese", "t": 1, "alt": ["goose"], "f": "Fixture." },
+      { "a": "WaterlooWorks", "t": 2, "f": "Fixture." },
+      { "a": "Construction", "t": 3, "f": "Fixture." },
+      { "a": "The wind", "t": 4, "f": "Fixture." }
+    ]
+  }
+]

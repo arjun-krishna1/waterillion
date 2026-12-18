@@ -1,0 +1,1914 @@
+{
+  "generated": "2026-12-18T03:45:31.368Z",
+  "totals": {
+    "prompts": 29,
+    "guesses": 1006,
+    "ok": 750,
+    "validRejected": 69,
+    "missingRejected": 6,
+    "verifyRejected": 50,
+    "missingButAccepted": 92,
+    "wrongAccepted": 7,
+    "wrongMapped": 32,
+    "promptsWithoutGuesses": [
+      "campus-bridges-tunnels",
+      "campus-mc",
+      "campus-dp",
+      "campus-creatures",
+      "campus-rip",
+      "campus-art",
+      "city-other-waterloos",
+      "city-laurier",
+      "city-fun-things",
+      "city-transit-late",
+      "food-shawarma",
+      "food-legendary-order",
+      "food-cheap-hacks",
+      "life-first-year-mistakes",
+      "life-thank-mr-goose",
+      "life-interview-fails",
+      "life-course-selection",
+      "life-coop-miss-campus",
+      "life-winter",
+      "lore-mascots",
+      "lore-pranks",
+      "lore-eng-traditions",
+      "lore-math-traditions",
+      "lore-myths",
+      "lore-firsts",
+      "lore-wat",
+      "lore-inventions",
+      "lore-namesakes",
+      "lore-orientation",
+      "lore-alumni",
+      "lore-founders",
+      "lore-profs",
+      "lore-courses",
+      "lore-programs",
+      "lore-bird-courses",
+      "lore-cemc",
+      "lore-reddit",
+      "lore-memes",
+      "lore-rivals",
+      "lore-visitors",
+      "campus-davis-centre",
+      "campus-e7",
+      "campus-pac-cif",
+      "campus-design-teams",
+      "campus-colleges",
+      "campus-res-quirks",
+      "campus-w-store",
+      "city-oktoberfest",
+      "city-waterloo-park",
+      "city-old-factories",
+      "city-kitchener-has",
+      "city-older-than-uw",
+      "city-blackberry-money",
+      "food-cnd-menu",
+      "food-st-jacobs",
+      "food-local-brands",
+      "food-coop-snacks",
+      "life-watcard",
+      "life-acronyms",
+      "life-warm-day",
+      "life-flex",
+      "life-sublet",
+      "life-term-quirks",
+      "life-nesting-season",
+      "lore-media",
+      "lore-founding",
+      "lore-blackberry-phones",
+      "lore-convocation",
+      "lore-tool-heist"
+    ]
+  },
+  "prompts": {
+    "campus-buildings": {
+      "prompt": "Name a building on UW's Waterloo campus.",
+      "validButRejected": [
+        {
+          "guess": "math 4",
+          "want": "Mathematics 4"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [],
+      "missingButAccepted": [
+        {
+          "guess": "humanities theatre",
+          "want": "Hagey Hall (Humanities Theatre)",
+          "got": "Hagey Hall (HH) (T2)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 44,
+        "ok": 42,
+        "validButRejected": 1,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 0,
+        "missingButAccepted": 1,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "campus-residences": {
+      "prompt": "Name a UW residence, colleges included.",
+      "validButRejected": [
+        {
+          "guess": "nrb",
+          "want": "New Residence"
+        },
+        {
+          "guess": "married student housing",
+          "want": "Married"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [],
+      "missingButAccepted": [],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 26,
+        "ok": 24,
+        "validButRejected": 2,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 0,
+        "missingButAccepted": 0,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "campus-landmarks": {
+      "prompt": "Name a campus landmark that isn't a building or a statue.",
+      "validButRejected": [
+        {
+          "guess": "porcellino",
+          "want": "Porcellino"
+        },
+        {
+          "guess": "the boar",
+          "want": "Porcellino"
+        },
+        {
+          "guess": "the pig",
+          "want": "Porcellino"
+        },
+        {
+          "guess": "mc egg",
+          "want": "Egg"
+        },
+        {
+          "guess": "the egg",
+          "want": "Egg"
+        },
+        {
+          "guess": "fountain",
+          "want": "Egg"
+        },
+        {
+          "guess": "goose statue",
+          "want": "Goose"
+        },
+        {
+          "guess": "arts tunnel",
+          "want": "tunnel"
+        },
+        {
+          "guess": "tunnels",
+          "want": "tunnel"
+        },
+        {
+          "guess": "e5 bridge",
+          "want": "E5"
+        },
+        {
+          "guess": "glass bridge",
+          "want": "E5"
+        },
+        {
+          "guess": "disc golf",
+          "want": "Disc"
+        },
+        {
+          "guess": "triad",
+          "want": "Triad"
+        },
+        {
+          "guess": "community garden",
+          "want": "Village"
+        },
+        {
+          "guess": "weather station",
+          "want": "Weather"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [],
+      "missingButAccepted": [
+        {
+          "guess": "grad house green",
+          "want": "Gradhouse Green",
+          "got": "Grad House Green (T4)"
+        },
+        {
+          "guess": "ion tracks",
+          "want": "ION line across campus",
+          "got": "ION tracks (UW station) (T3)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 34,
+        "ok": 17,
+        "validButRejected": 15,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 0,
+        "missingButAccepted": 2,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "campus-study-spots": {
+      "prompt": "Name a place where UW students study.",
+      "validButRejected": [
+        {
+          "guess": "cnd",
+          "want": "CnD"
+        },
+        {
+          "guess": "c&d",
+          "want": "CnD"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [],
+      "missingButAccepted": [
+        {
+          "guess": "empty classroom",
+          "want": "Empty classrooms",
+          "got": "Empty classrooms (T2)"
+        },
+        {
+          "guess": "home",
+          "want": "Home",
+          "got": "Home / my room (T1)"
+        },
+        {
+          "guess": "starbucks",
+          "want": "Campus cafés",
+          "got": "A campus café (T2)"
+        },
+        {
+          "guess": "grad house",
+          "want": "Graduate House",
+          "got": "Grad House (T3)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [
+        {
+          "guess": "grebel library",
+          "want": "Milton",
+          "got": "A college library (T4)"
+        },
+        {
+          "guess": "ev3",
+          "want": "Environment 3",
+          "got": "Environment buildings (EV) (T3)"
+        },
+        {
+          "guess": "my room",
+          "want": "Residence",
+          "got": "Home / my room (T1)"
+        }
+      ],
+      "counts": {
+        "guesses": 28,
+        "ok": 19,
+        "validButRejected": 2,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 0,
+        "missingButAccepted": 4,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 3
+      }
+    },
+    "campus-slc": {
+      "prompt": "Name something in the SLC, past or present.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [],
+      "missingButAccepted": [
+        {
+          "guess": "microwaves",
+          "want": "Microwaves",
+          "got": "Microwaves (T1)"
+        },
+        {
+          "guess": "couches",
+          "want": "Lounges/couches",
+          "got": "Study spaces (T1)"
+        },
+        {
+          "guess": "info desk",
+          "want": "Turnkey alias",
+          "got": "Turnkey Desk (T1)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [
+        {
+          "guess": "subway",
+          "want": "Subway",
+          "got": "Brubakers (food court) (T1)"
+        },
+        {
+          "guess": "pizza pizza",
+          "want": "Pizza Pizza",
+          "got": "Brubakers (food court) (T1)"
+        },
+        {
+          "guess": "fedbus",
+          "want": "FedBus",
+          "got": "Fed Bus (T3)"
+        },
+        {
+          "guess": "smashbites",
+          "want": "SmashBites",
+          "got": "The Bomber (T2)"
+        },
+        {
+          "guess": "quesada",
+          "want": "Quesada",
+          "got": "Brubakers (food court) (T1)"
+        },
+        {
+          "guess": "shawarma",
+          "want": "Shawarma",
+          "got": "Brubakers (food court) (T1)"
+        },
+        {
+          "guess": "wok stop",
+          "want": "Wok",
+          "got": "Brubakers (food court) (T1)"
+        }
+      ],
+      "counts": {
+        "guesses": 38,
+        "ok": 28,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 0,
+        "missingButAccepted": 3,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 7
+      }
+    },
+    "campus-food": {
+      "prompt": "Name a place to eat or get coffee on campus, past or present.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [],
+      "missingButAccepted": [
+        {
+          "guess": "grad house",
+          "want": "Graduate House (pub food)",
+          "got": "Grad House (T3)"
+        },
+        {
+          "guess": "vending machines",
+          "want": "Vending machines",
+          "got": "Vending machines (T2)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [
+        {
+          "guess": "cafeteria",
+          "want": "Mudie/REVelation/Market",
+          "got": "Residence dining hall (T1)"
+        },
+        {
+          "guess": "subway",
+          "want": "Subway",
+          "got": "Brubakers (T1)"
+        },
+        {
+          "guess": "math cnd",
+          "want": "Math CnD",
+          "got": "Math C&D (T2)"
+        },
+        {
+          "guess": "teriyaki",
+          "want": "Teriyaki",
+          "got": "Brubakers (T1)"
+        },
+        {
+          "guess": "chaska",
+          "want": "Chaska",
+          "got": "Brubakers (T1)"
+        },
+        {
+          "guess": "wok stop",
+          "want": "Wok",
+          "got": "Brubakers (T1)"
+        },
+        {
+          "guess": "williams",
+          "want": "Williams",
+          "got": "Ev3rgreen Café (T3)"
+        },
+        {
+          "guess": "jugo juice",
+          "want": "Jugo",
+          "got": "Brubakers (T1)"
+        }
+      ],
+      "counts": {
+        "guesses": 36,
+        "ok": 26,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 0,
+        "missingButAccepted": 2,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 8
+      }
+    },
+    "city-ion-stations": {
+      "prompt": "Name an ION light rail station.",
+      "validButRejected": [
+        {
+          "guess": "sportsworld",
+          "want": "Sportsworld"
+        },
+        {
+          "guess": "ainslie",
+          "want": "Ainslie"
+        },
+        {
+          "guess": "cambridge centre",
+          "want": "Cambridge"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "innovation district",
+          "want": "Central Station alias",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 36,
+        "ok": 32,
+        "validButRejected": 3,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 1,
+        "missingButAccepted": 0,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "city-grt-routes": {
+      "prompt": "Name a bus or train route that serves UW.",
+      "validButRejected": [
+        {
+          "guess": "91",
+          "want": "91"
+        },
+        {
+          "guess": "late night",
+          "want": "91"
+        },
+        {
+          "guess": "92",
+          "want": "92"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "7",
+          "want": "7 King (verify stops at UW)",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "ixpress",
+          "want": "iXpress (generic)",
+          "got": "201 iXpress Fischer-Hallman (T2)"
+        },
+        {
+          "guess": "8",
+          "want": "8 (former route, verify)",
+          "got": "8 Weber (T4)"
+        },
+        {
+          "guess": "301r",
+          "want": "301R ION replacement shuttle",
+          "got": "301R ION Replacement Shuttle (T5)"
+        }
+      ],
+      "wrongButAccepted": [
+        {
+          "guess": "fed bus",
+          "got": "Fed Bus (T2)"
+        },
+        {
+          "guess": "flixbus",
+          "got": "FlixBus (T4)"
+        }
+      ],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 35,
+        "ok": 26,
+        "validButRejected": 3,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 1,
+        "missingButAccepted": 3,
+        "wrongButAccepted": 2,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "city-known-for": {
+      "prompt": "Name something Kitchener-Waterloo is known for.",
+      "validButRejected": [
+        {
+          "guess": "ezra",
+          "want": "Ezra"
+        },
+        {
+          "guess": "st patricks day",
+          "want": "Ezra"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "beer",
+          "want": "Beer (Oktoberfest alias)",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "snow",
+          "want": "Snow / long winters",
+          "got": "Snow and long winters (T2)"
+        },
+        {
+          "guess": "students",
+          "want": "Students",
+          "got": "Students (T2)"
+        },
+        {
+          "guess": "being boring",
+          "want": "Being boring",
+          "got": "Being boring (T2)"
+        },
+        {
+          "guess": "busker carnival",
+          "want": "Busker Carnival",
+          "got": "Busker Carnival (T3)"
+        },
+        {
+          "guess": "hockey",
+          "want": "Hockey (Rangers alias)",
+          "got": "Kitchener Rangers (T3)"
+        }
+      ],
+      "wrongButAccepted": [
+        {
+          "guess": "nothing",
+          "got": "Being boring (T2)"
+        }
+      ],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 34,
+        "ok": 25,
+        "validButRejected": 2,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 1,
+        "missingButAccepted": 5,
+        "wrongButAccepted": 1,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "city-getting-to-toronto": {
+      "prompt": "Name a way students get from Waterloo to Toronto.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "bike",
+          "want": "Bike",
+          "verify": true
+        },
+        {
+          "guess": "hitchhike",
+          "want": "Hitchhike",
+          "verify": true
+        },
+        {
+          "guess": "megabus",
+          "want": "Megabus (former)",
+          "verify": true
+        },
+        {
+          "guess": "rider express",
+          "want": "Rider Express",
+          "verify": true
+        },
+        {
+          "guess": "coach canada",
+          "want": "Coach Canada",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "bus",
+          "want": "generic \"bus\" (GO bus alias)",
+          "got": "GO bus (T1)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 28,
+        "ok": 22,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 5,
+        "missingButAccepted": 1,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "city-student-housing": {
+      "prompt": "Name an off-campus student tower or landlord.",
+      "validButRejected": [
+        {
+          "guess": "rez one",
+          "want": "Rez-One"
+        },
+        {
+          "guess": "csl",
+          "want": "Canadian"
+        },
+        {
+          "guess": "myrez",
+          "want": "MyRez"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "luxe",
+          "want": "Luxe Waterloo",
+          "verify": true
+        },
+        {
+          "guess": "schembri",
+          "want": "Schembri",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "kw4rent",
+          "want": "KW4Rent",
+          "got": "KW4Rent (T3)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 24,
+        "ok": 18,
+        "validButRejected": 3,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 2,
+        "missingButAccepted": 1,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "city-streets": {
+      "prompt": "Name a street in Northdale, borders included.",
+      "validButRejected": [
+        {
+          "guess": "erb",
+          "want": "Erb"
+        },
+        {
+          "guess": "weber",
+          "want": "Weber"
+        },
+        {
+          "guess": "westmount",
+          "want": "Westmount"
+        },
+        {
+          "guess": "fischer hallman",
+          "want": "Fischer"
+        },
+        {
+          "guess": "bridgeport",
+          "want": "Bridgeport"
+        },
+        {
+          "guess": "caroline",
+          "want": "Caroline"
+        },
+        {
+          "guess": "ring road",
+          "want": "Ring"
+        },
+        {
+          "guess": "northfield",
+          "want": "Northfield"
+        },
+        {
+          "guess": "regina",
+          "want": "Regina"
+        },
+        {
+          "guess": "ezra",
+          "want": "Ezra"
+        },
+        {
+          "guess": "seagram",
+          "want": "Seagram"
+        },
+        {
+          "guess": "bricker",
+          "want": "Bricker"
+        }
+      ],
+      "missingAnswerRejected": [
+        {
+          "guess": "bearinger",
+          "want": "Bearinger Road"
+        },
+        {
+          "guess": "davenport",
+          "want": "Davenport Road"
+        },
+        {
+          "guess": "parkside",
+          "want": "Parkside Drive"
+        },
+        {
+          "guess": "ira needles",
+          "want": "Ira Needles Boulevard"
+        },
+        {
+          "guess": "william street",
+          "want": "William Street"
+        },
+        {
+          "guess": "princess street",
+          "want": "Princess Street"
+        }
+      ],
+      "verifyRejected": [
+        {
+          "guess": "marshall",
+          "want": "Marshall Street",
+          "verify": true
+        },
+        {
+          "guess": "euclid",
+          "want": "Euclid Avenue",
+          "verify": true
+        },
+        {
+          "guess": "moore",
+          "want": "Moore Avenue",
+          "verify": true
+        },
+        {
+          "guess": "dearborn",
+          "want": "Dearborn Street",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "balsam",
+          "want": "Balsam Street",
+          "got": "Balsam Street (T4)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 41,
+        "ok": 18,
+        "validButRejected": 12,
+        "missingAnswerRejected": 6,
+        "verifyRejected": 4,
+        "missingButAccepted": 1,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "food-plaza": {
+      "prompt": "Name a place to eat in the University Plaza, past or present.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "mels",
+          "want": "Mel's (Campus Court — players call it \"the Plaza\")",
+          "verify": true
+        },
+        {
+          "guess": "kenzo",
+          "want": "Kenzo (Campus Court)",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "farah foods",
+          "want": "Farah Foods (Plaza grocer)",
+          "got": "Farah Foods (T4)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 38,
+        "ok": 35,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 2,
+        "missingButAccepted": 1,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "food-lazeez": {
+      "prompt": "Name something on the menu at Lazeez Shawarma.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "pickles",
+          "want": "Pickles / turnips (toppings)",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "donair",
+          "want": "Donair meat (currently aliased to the T4 sauce)",
+          "got": "Donair (T4)"
+        },
+        {
+          "guess": "pop",
+          "want": "Pop / soft drinks",
+          "got": "Pop (T2)"
+        },
+        {
+          "guess": "coke",
+          "want": "Pop / soft drinks",
+          "got": "Pop (T2)"
+        },
+        {
+          "guess": "salad",
+          "want": "generic \"salad\"",
+          "got": "Salad (T3)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 35,
+        "ok": 30,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 1,
+        "missingButAccepted": 4,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "food-bubble-tea": {
+      "prompt": "Name a Waterloo bubble tea shop, past or present.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "tiger sugar",
+          "want": "Tiger Sugar",
+          "verify": true
+        },
+        {
+          "guess": "onezo",
+          "want": "OneZo",
+          "verify": true
+        },
+        {
+          "guess": "tea shop 168",
+          "want": "Tea Shop 168",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "tsujiri",
+          "want": "Tsujiri (matcha drinks)",
+          "got": "Tsujiri (T4)"
+        },
+        {
+          "guess": "machi machi",
+          "want": "Machi Machi",
+          "got": "Machi Machi (T3)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 31,
+        "ok": 26,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 3,
+        "missingButAccepted": 2,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "food-late-night": {
+      "prompt": "Name a place near UW to eat after midnight, past or present.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "mcdonalds",
+          "want": "McDonald's",
+          "verify": true
+        },
+        {
+          "guess": "tim hortons",
+          "want": "Tim Hortons (24 h)",
+          "verify": true
+        },
+        {
+          "guess": "dominos",
+          "want": "Domino's",
+          "verify": true
+        },
+        {
+          "guess": "pizza pizza",
+          "want": "Pizza Pizza",
+          "verify": true
+        },
+        {
+          "guess": "shawarma plus",
+          "want": "Shawerma Plus",
+          "verify": true
+        },
+        {
+          "guess": "popeyes",
+          "want": "Popeyes",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "mels",
+          "want": "Mel's Diner",
+          "got": "Mel's Diner (T3)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 22,
+        "ok": 15,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 6,
+        "missingButAccepted": 1,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "food-bars": {
+      "prompt": "Name a bar or pub UW students go to, past or present.",
+      "validButRejected": [
+        {
+          "guess": "maxwells",
+          "want": "Maxwell"
+        },
+        {
+          "guess": "dallas",
+          "want": "Dallas"
+        },
+        {
+          "guess": "the drink",
+          "want": "Drink"
+        },
+        {
+          "guess": "owl of minerva",
+          "want": "Owl"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "turret",
+          "want": "The Turret (Laurier)",
+          "verify": true
+        },
+        {
+          "guess": "lyric",
+          "want": "Lyric (Kitchener)",
+          "verify": true
+        },
+        {
+          "guess": "jack astors",
+          "want": "Jack Astor's",
+          "verify": true
+        },
+        {
+          "guess": "mcginnis",
+          "want": "McGinnis Front Row",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 35,
+        "ok": 27,
+        "validButRejected": 4,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 4,
+        "missingButAccepted": 0,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "food-uptown": {
+      "prompt": "Name a place to eat in Uptown Waterloo, past or present.",
+      "validButRejected": [
+        {
+          "guess": "pub on king",
+          "want": "Pub on King"
+        },
+        {
+          "guess": "babylon",
+          "want": "Babylon"
+        },
+        {
+          "guess": "jazz room",
+          "want": "Jazz"
+        },
+        {
+          "guess": "mccabes",
+          "want": "McCabe"
+        },
+        {
+          "guess": "chainsaw",
+          "want": "Chainsaw"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [],
+      "missingButAccepted": [
+        {
+          "guess": "bauer kitchen",
+          "want": "Bauer Kitchen",
+          "got": "The Bauer Kitchen (T3)"
+        },
+        {
+          "guess": "taco farm",
+          "want": "Taco Farm",
+          "got": "Taco Farm (T3)"
+        },
+        {
+          "guess": "vincenzos",
+          "want": "Vincenzo's (food counter)",
+          "got": "Vincenzo's (T3)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 41,
+        "ok": 33,
+        "validButRejected": 5,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 0,
+        "missingButAccepted": 3,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "food-student-staples": {
+      "prompt": "Name a cheap meal UW students live on.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [],
+      "missingButAccepted": [
+        {
+          "guess": "oatmeal",
+          "want": "Oatmeal",
+          "got": "Oatmeal (T3)"
+        },
+        {
+          "guess": "toast",
+          "want": "Toast",
+          "got": "Toast (T4)"
+        },
+        {
+          "guess": "soup",
+          "want": "Soup",
+          "got": "Soup (T2)"
+        },
+        {
+          "guess": "sandwich",
+          "want": "Sandwiches",
+          "got": "Sandwiches (T2)"
+        }
+      ],
+      "wrongButAccepted": [
+        {
+          "guess": "sushi",
+          "got": "Sushi (T4)"
+        }
+      ],
+      "mappedToWrongAnswer": [
+        {
+          "guess": "costco hot dog",
+          "want": "Costco",
+          "got": "Hot dogs (T3)"
+        },
+        {
+          "guess": "c&d samosa",
+          "want": "C&D",
+          "got": "Samosas (T4)"
+        }
+      ],
+      "counts": {
+        "guesses": 35,
+        "ok": 28,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 0,
+        "missingButAccepted": 4,
+        "wrongButAccepted": 1,
+        "mappedToWrongAnswer": 2
+      }
+    },
+    "life-geese": {
+      "prompt": "Name something the campus geese do.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "terrorize first years",
+          "want": "Chase alias",
+          "verify": true
+        },
+        {
+          "guess": "sit on cars",
+          "want": "Sit on cars",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "chase cyclists",
+          "want": "Chase alias",
+          "got": "Chase people (T1)"
+        },
+        {
+          "guess": "fight each other",
+          "want": "Fight each other",
+          "got": "Fight each other (T3)"
+        },
+        {
+          "guess": "wake you up",
+          "want": "Honk alias",
+          "got": "Honk (T1)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [
+        {
+          "guess": "sleep",
+          "want": "Sleep",
+          "got": "Stand on one leg (T3)"
+        },
+        {
+          "guess": "beg for food",
+          "want": "fed",
+          "got": "Beg for food (T3)"
+        },
+        {
+          "guess": "goose watch",
+          "want": "tracked",
+          "got": "Get mapped (T4)"
+        }
+      ],
+      "counts": {
+        "guesses": 34,
+        "ok": 26,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 2,
+        "missingButAccepted": 3,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 3
+      }
+    },
+    "life-complaints": {
+      "prompt": "Name something UW students complain about.",
+      "validButRejected": [
+        {
+          "guess": "no social life",
+          "want": "social"
+        },
+        {
+          "guess": "quest",
+          "want": "Quest"
+        },
+        {
+          "guess": "course selection",
+          "want": "Quest"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "sleep",
+          "want": "Lack of sleep",
+          "verify": true
+        },
+        {
+          "guess": "laurier",
+          "want": "Laurier",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "construction",
+          "want": "Construction",
+          "got": "Construction (T2)"
+        },
+        {
+          "guess": "profs",
+          "want": "Profs / TAs",
+          "got": "Profs and TAs (T2)"
+        },
+        {
+          "guess": "group projects",
+          "want": "Group projects",
+          "got": "Group projects (T2)"
+        },
+        {
+          "guess": "elevators",
+          "want": "Elevators",
+          "got": "Elevators (T4)"
+        },
+        {
+          "guess": "crowdmark",
+          "want": "Crowdmark",
+          "got": "LEARN (T4)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [
+        {
+          "guess": "goose poop",
+          "want": "poop",
+          "got": "The geese (T1)"
+        },
+        {
+          "guess": "co-op fee",
+          "want": "co-op fee",
+          "got": "Tuition and fees (T2)"
+        }
+      ],
+      "counts": {
+        "guesses": 44,
+        "ok": 32,
+        "validButRejected": 3,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 2,
+        "missingButAccepted": 5,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 2
+      }
+    },
+    "life-late-to-class": {
+      "prompt": "Name a reason UW students are late to class.",
+      "validButRejected": [
+        {
+          "guess": "geese",
+          "want": "Geese"
+        },
+        {
+          "guess": "830",
+          "want": "8:30"
+        },
+        {
+          "guess": "waterlooworks",
+          "want": "jobs"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [],
+      "missingButAccepted": [
+        {
+          "guess": "parking",
+          "want": "Couldn't find parking",
+          "got": "Parking (T3)"
+        },
+        {
+          "guess": "elevator",
+          "want": "Elevator",
+          "got": "Waiting for an elevator (T3)"
+        },
+        {
+          "guess": "gym",
+          "want": "Gym",
+          "got": "The gym (T3)"
+        },
+        {
+          "guess": "talking to friends",
+          "want": "Chatting with friends",
+          "got": "Chatting with friends (T3)"
+        },
+        {
+          "guess": "bike",
+          "want": "Bike trouble",
+          "got": "Bike trouble (T3)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [
+        {
+          "guess": "jet lag",
+          "want": "co-op time",
+          "got": "Co-op jet lag (T5)"
+        }
+      ],
+      "counts": {
+        "guesses": 32,
+        "ok": 23,
+        "validButRejected": 3,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 0,
+        "missingButAccepted": 5,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 1
+      }
+    },
+    "life-exam-season": {
+      "prompt": "Name something students do during exam season.",
+      "validButRejected": [
+        {
+          "guess": "pink tie",
+          "want": "Pink Tie"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [],
+      "missingButAccepted": [
+        {
+          "guess": "calculator",
+          "want": "generic calculator (currently T5 Pink Tie)",
+          "got": "Buy a calculator (T2)"
+        },
+        {
+          "guess": "sleep",
+          "want": "Sleep / nap",
+          "got": "Nap (T2)"
+        },
+        {
+          "guess": "gym",
+          "want": "Go to the gym",
+          "got": "Hit the gym (T3)"
+        },
+        {
+          "guess": "chatgpt",
+          "want": "Use ChatGPT",
+          "got": "Ask ChatGPT (T3)"
+        },
+        {
+          "guess": "go home",
+          "want": "Go home after the last exam",
+          "got": "Go home (T3)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [
+        {
+          "guess": "panic",
+          "want": "Panic",
+          "got": "Stress out (T2)"
+        },
+        {
+          "guess": "instant noodles",
+          "want": "noodles",
+          "got": "Live on junk food (T2)"
+        }
+      ],
+      "counts": {
+        "guesses": 31,
+        "ok": 23,
+        "validButRejected": 1,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 0,
+        "missingButAccepted": 5,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 2
+      }
+    },
+    "life-coop-process": {
+      "prompt": "Name a step or term from the UW co-op process.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "job description",
+          "want": "Job description",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "offer",
+          "want": "Offer (Ranked 1 alias)",
+          "got": "Offer (ranked 1) (T2)"
+        },
+        {
+          "guess": "shortlist",
+          "want": "Shortlist",
+          "got": "Job postings (T2)"
+        },
+        {
+          "guess": "selected for interview",
+          "want": "Selected for interview",
+          "got": "Selected for interview (T3)"
+        },
+        {
+          "guess": "unmatched",
+          "want": "Unmatched",
+          "got": "Unmatched (T2)"
+        },
+        {
+          "guess": "sequence",
+          "want": "Co-op sequence",
+          "got": "Stream 4 or 8 (T3)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 43,
+        "ok": 37,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 1,
+        "missingButAccepted": 5,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "life-coop-cities": {
+      "prompt": "Name a city where UW students do co-op terms.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "burnaby",
+          "want": "Burnaby",
+          "verify": true
+        },
+        {
+          "guess": "singapore",
+          "want": "Singapore",
+          "verify": true
+        },
+        {
+          "guess": "hong kong",
+          "want": "Hong Kong",
+          "verify": true
+        },
+        {
+          "guess": "edmonton",
+          "want": "Edmonton",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "mississauga",
+          "want": "Mississauga",
+          "got": "Mississauga (T2)"
+        },
+        {
+          "guess": "los angeles",
+          "want": "Los Angeles",
+          "got": "Los Angeles (T3)"
+        },
+        {
+          "guess": "la",
+          "want": "Los Angeles",
+          "got": "Los Angeles (T3)"
+        },
+        {
+          "guess": "kirkland",
+          "want": "Kirkland",
+          "got": "Kirkland (T4)"
+        },
+        {
+          "guess": "dublin",
+          "want": "Dublin",
+          "got": "Dublin (T4)"
+        },
+        {
+          "guess": "zurich",
+          "want": "Zurich",
+          "got": "Zürich (T5)"
+        },
+        {
+          "guess": "amsterdam",
+          "want": "Amsterdam",
+          "got": "Amsterdam (T5)"
+        },
+        {
+          "guess": "brampton",
+          "want": "Brampton",
+          "got": "Brampton (T4)"
+        },
+        {
+          "guess": "oakville",
+          "want": "Oakville",
+          "got": "Oakville (T4)"
+        },
+        {
+          "guess": "pittsburgh",
+          "want": "Pittsburgh",
+          "got": "Pittsburgh (T4)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 44,
+        "ok": 30,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 4,
+        "missingButAccepted": 10,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "life-websites": {
+      "prompt": "Name a website or app every UW student uses.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "instagram",
+          "want": "Instagram",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "ed discussion",
+          "want": "Ed Discussion",
+          "got": "Ed Discussion (T3)"
+        },
+        {
+          "guess": "rate my prof",
+          "want": "RateMyProfessors",
+          "got": "RateMyProfessors (T2)"
+        },
+        {
+          "guess": "chatgpt",
+          "want": "ChatGPT",
+          "got": "ChatGPT (T2)"
+        },
+        {
+          "guess": "gitlab",
+          "want": "UW GitLab",
+          "got": "UW GitLab (T4)"
+        },
+        {
+          "guess": "github",
+          "want": "GitHub",
+          "got": "GitHub (T3)"
+        },
+        {
+          "guess": "wolfram alpha",
+          "want": "Wolfram Alpha",
+          "got": "Wolfram Alpha (T4)"
+        }
+      ],
+      "wrongButAccepted": [
+        {
+          "guess": "google",
+          "got": "Google Drive (T3)"
+        }
+      ],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 36,
+        "ok": 28,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 1,
+        "missingButAccepted": 6,
+        "wrongButAccepted": 1,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "life-languages": {
+      "prompt": "Name a programming language taught in UW courses.",
+      "validButRejected": [],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "verilog",
+          "want": "SystemVerilog",
+          "verify": true
+        },
+        {
+          "guess": "cobol",
+          "want": "COBOL (WATBOL)",
+          "verify": true
+        },
+        {
+          "guess": "pascal",
+          "want": "Pascal",
+          "verify": true
+        },
+        {
+          "guess": "c#",
+          "want": "C#",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "bash",
+          "want": "Bash / shell (CS 246)",
+          "got": "Bash (T2)"
+        },
+        {
+          "guess": "maple",
+          "want": "Maple (math courses)",
+          "got": "Maple (T4)"
+        },
+        {
+          "guess": "rust",
+          "want": "Rust (ECE 459)",
+          "got": "Rust (T3)"
+        },
+        {
+          "guess": "javascript",
+          "want": "JavaScript",
+          "got": "TypeScript (T3)"
+        },
+        {
+          "guess": "typescript",
+          "want": "TypeScript",
+          "got": "TypeScript (T3)"
+        },
+        {
+          "guess": "prolog",
+          "want": "Prolog",
+          "got": "Prolog (T4)"
+        },
+        {
+          "guess": "fortran",
+          "want": "Fortran (WATFOR era)",
+          "got": "Fortran (T5)"
+        },
+        {
+          "guess": "uc++",
+          "want": "uC++ (CS 343)",
+          "got": "Micro-C++ (T4)"
+        },
+        {
+          "guess": "joos",
+          "want": "Joos (CS 444)",
+          "got": "Joos (T4)"
+        }
+      ],
+      "wrongButAccepted": [],
+      "mappedToWrongAnswer": [
+        {
+          "guess": "assembly",
+          "want": "MIPS",
+          "got": "Assembly (T2)"
+        },
+        {
+          "guess": "arm",
+          "want": "ARM",
+          "got": "Assembly (T2)"
+        }
+      ],
+      "counts": {
+        "guesses": 38,
+        "ok": 23,
+        "validButRejected": 0,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 4,
+        "missingButAccepted": 9,
+        "wrongButAccepted": 0,
+        "mappedToWrongAnswer": 2
+      }
+    },
+    "food-groceries": {
+      "prompt": "Name a store where UW students buy groceries.",
+      "validButRejected": [
+        {
+          "guess": "farm boy",
+          "want": "Farm"
+        },
+        {
+          "guess": "freshco",
+          "want": "FreshCo"
+        },
+        {
+          "guess": "superstore",
+          "want": "Superstore"
+        },
+        {
+          "guess": "waterloo central",
+          "want": "Waterloo Central"
+        },
+        {
+          "guess": "m&m",
+          "want": "M&M"
+        },
+        {
+          "guess": "goodness me",
+          "want": "Goodness"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "metro",
+          "want": "Metro",
+          "verify": true
+        },
+        {
+          "guess": "h mart",
+          "want": "H Mart",
+          "verify": true
+        },
+        {
+          "guess": "adonis",
+          "want": "Adonis",
+          "verify": true
+        },
+        {
+          "guess": "galleria",
+          "want": "Galleria",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "shoppers",
+          "want": "Shoppers Drug Mart",
+          "got": "Shoppers Drug Mart (T3)"
+        }
+      ],
+      "wrongButAccepted": [
+        {
+          "guess": "dollarama",
+          "got": "Dollarama (T3)"
+        }
+      ],
+      "mappedToWrongAnswer": [],
+      "counts": {
+        "guesses": 27,
+        "ok": 15,
+        "validButRejected": 6,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 4,
+        "missingButAccepted": 1,
+        "wrongButAccepted": 1,
+        "mappedToWrongAnswer": 0
+      }
+    },
+    "life-lineups": {
+      "prompt": "Name something UW students line up for.",
+      "validButRejected": [
+        {
+          "guess": "washroom",
+          "want": "Washrooms"
+        },
+        {
+          "guess": "swag",
+          "want": "swag"
+        },
+        {
+          "guess": "frosh",
+          "want": "Orientation"
+        },
+        {
+          "guess": "pink tie",
+          "want": "Pink"
+        }
+      ],
+      "missingAnswerRejected": [],
+      "verifyRejected": [
+        {
+          "guess": "calculator",
+          "want": "generic calculator (currently T5)",
+          "verify": true
+        },
+        {
+          "guess": "water fountain",
+          "want": "Bottle-filling station",
+          "verify": true
+        }
+      ],
+      "missingButAccepted": [
+        {
+          "guess": "lazeez",
+          "want": "Lazeez (Plaza food alias)",
+          "got": "The lunch rush (T1)"
+        },
+        {
+          "guess": "starbucks",
+          "want": "Starbucks",
+          "got": "Coffee at Tims (T1)"
+        },
+        {
+          "guess": "fedbus",
+          "want": "Fed Bus",
+          "got": "Fed Bus or GO home (T2)"
+        },
+        {
+          "guess": "grad photos",
+          "want": "Grad photos",
+          "got": "Convocation (T4)"
+        },
+        {
+          "guess": "convocation",
+          "want": "Convocation",
+          "got": "Convocation (T4)"
+        }
+      ],
+      "wrongButAccepted": [
+        {
+          "guess": "concert",
+          "got": "A concert at the PAC (T5)"
+        }
+      ],
+      "mappedToWrongAnswer": [
+        {
+          "guess": "plaza",
+          "want": "Plaza",
+          "got": "The lunch rush (T1)"
+        },
+        {
+          "guess": "flu shot",
+          "want": "Health",
+          "got": "Flu shots (T3)"
+        }
+      ],
+      "counts": {
+        "guesses": 36,
+        "ok": 22,
+        "validButRejected": 4,
+        "missingAnswerRejected": 0,
+        "verifyRejected": 2,
+        "missingButAccepted": 5,
+        "wrongButAccepted": 1,
+        "mappedToWrongAnswer": 2
+      }
+    }
+  }
+}

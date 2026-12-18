@@ -1,0 +1,805 @@
+[
+  {
+    "id": "food-oktoberfest",
+    "cat": "food",
+    "kind": "fact",
+    "prompt": "Name something you'd eat at K-W Oktoberfest.",
+    "answers": [
+      {
+        "a": "Sausage",
+        "t": 1,
+        "alt": [
+          "sausages",
+          "oktoberfest sausage",
+          "sausage on a bun",
+          "hot dog",
+          "hot dogs",
+          "wurst",
+          "kielbasa",
+          "smokie",
+          "summer sausage",
+          "weisswurst",
+          "white sausage",
+          "german sausage"
+        ],
+        "f": "Onkel Hans, the festival's mascot, carries a beer stein in one hand and a sausage in a roll in the other."
+      },
+      {
+        "a": "Schnitzel",
+        "t": 1,
+        "alt": [
+          "schnitzels",
+          "pork schnitzel",
+          "jaeger schnitzel",
+          "jager schnitzel",
+          "hunter schnitzel",
+          "wiener schnitzel",
+          "schnitzel sandwich",
+          "schnitzel on a bun",
+          "pork"
+        ],
+        "f": "Kitchener's Metro Restaurant has billed itself the 'Best Schnitzel Place in Town since 1961'."
+      },
+      {
+        "a": "Pretzels",
+        "t": 1,
+        "alt": [
+          "pretzel",
+          "soft pretzel",
+          "soft pretzels",
+          "bretzel",
+          "brezel",
+          "giant pretzel"
+        ],
+        "f": "Grainharvest Breadhouse bakes the festival's official pretzels: thousands of them a year."
+      },
+      {
+        "a": "Sauerkraut",
+        "t": 1,
+        "alt": [
+          "kraut",
+          "sauer kraut",
+          "saurkraut",
+          "sour kraut"
+        ],
+        "f": "Come October, a CBC food columnist found sauerkraut on local pizzas, nachos and burgers."
+      },
+      {
+        "a": "Bratwurst",
+        "t": 2,
+        "alt": [
+          "brat",
+          "brats",
+          "bratwursts",
+          "bratwurst on a bun"
+        ],
+        "f": "Bratwurst even lands on burgers and nachos in Oktoberfest season."
+      },
+      {
+        "a": "Apple strudel",
+        "t": 2,
+        "alt": [
+          "strudel",
+          "apfelstrudel",
+          "apple strudl"
+        ],
+        "f": "The old Viennese test: the dough should be thin enough to read a newspaper through."
+      },
+      {
+        "a": "Potato pancakes",
+        "t": 2,
+        "alt": [
+          "potato pancake",
+          "kartoffelpuffer",
+          "reibekuchen",
+          "latkes",
+          "latke"
+        ],
+        "f": "Grated potato fried crisp, and traditionally eaten with applesauce."
+      },
+      {
+        "a": "Cabbage rolls",
+        "t": 2,
+        "alt": [
+          "cabbage roll",
+          "krautwickel",
+          "holubtsi",
+          "golabki",
+          "sarmale"
+        ],
+        "f": "On the Concordia Club's Schenke menu, the original 1967 Oktoberfest venue, beside spätzle."
+      },
+      {
+        "a": "Spätzle",
+        "t": 2,
+        "alt": [
+          "spaetzle",
+          "spatzle",
+          "spaetzli",
+          "cheese spaetzle",
+          "kasespatzle",
+          "egg noodles"
+        ],
+        "f": "Soft egg noodles whose Swabian name means 'little sparrows'. Schnitzel's usual sidekick."
+      },
+      {
+        "a": "Black Forest cake",
+        "t": 3,
+        "alt": [
+          "black forest",
+          "black forest gateau",
+          "schwarzwalder kirschtorte"
+        ],
+        "f": "Schwarzwälder Kirschtorte: chocolate, cherries and whipped cream, from Germany's Black Forest."
+      },
+      {
+        "a": "Red cabbage",
+        "t": 3,
+        "alt": [
+          "rotkohl",
+          "blaukraut",
+          "braised red cabbage",
+          "rotkraut"
+        ],
+        "f": "One Kitchener bistro told CBC it never takes red cabbage off the menu. The customers won't allow it."
+      },
+      {
+        "a": "German potato salad",
+        "t": 3,
+        "alt": [
+          "potato salad",
+          "kartoffelsalat"
+        ],
+        "f": "Warm, vinegary and bacon-flecked: the German take, no mayo jar required."
+      },
+      {
+        "a": "Pork hock",
+        "t": 3,
+        "alt": [
+          "schweinshaxe",
+          "pork knuckle",
+          "ham hock",
+          "haxe",
+          "pork hocks",
+          "schweinshaxn"
+        ],
+        "f": "The Olde Heidelberg, in the village of Heidelberg, is famous for its pork hocks."
+      },
+      {
+        "a": "Currywurst",
+        "t": 3,
+        "alt": [
+          "curry wurst",
+          "curry sausage"
+        ],
+        "f": "Berlin street food: sausage in curry ketchup. Kitchener was called Berlin until 1916."
+      },
+      {
+        "a": "Mustard",
+        "t": 3,
+        "alt": [
+          "grainy mustard",
+          "german mustard",
+          "senf",
+          "sweet mustard"
+        ],
+        "f": "The sausage's co-star. Ketchup on a bratwurst is a debate for another festival."
+      },
+      {
+        "a": "Rouladen",
+        "t": 4,
+        "alt": [
+          "roulade",
+          "beef rouladen",
+          "beef roulade",
+          "rinderrouladen"
+        ],
+        "f": "Thin beef rolled around bacon, onion and pickle. The Concordia Club still serves it."
+      },
+      {
+        "a": "Sauerbraten",
+        "t": 4,
+        "alt": [
+          "sauer braten",
+          "pot roast"
+        ],
+        "f": "Pot roast marinated for days. One Kitchener kitchen even put it on a poutine."
+      },
+      {
+        "a": "Bavarian poutine",
+        "t": 4,
+        "alt": [
+          "oktoberfest poutine",
+          "german poutine",
+          "schnitzel poutine"
+        ],
+        "f": "Fries, Oktoberfest sausage, sauerkraut and grainy-mustard gravy, as a CBC column found it."
+      },
+      {
+        "a": "Berliner",
+        "t": 4,
+        "alt": [
+          "berliner donut",
+          "berliners",
+          "jelly donut",
+          "krapfen",
+          "bismarck",
+          "pfannkuchen"
+        ],
+        "f": "Waterloo's Bread & Bretzel Basket fills its signature Berliner with raspberry compote."
+      },
+      {
+        "a": "Pigtails",
+        "t": 5,
+        "alt": [
+          "pig tails",
+          "pigs tails",
+          "pig tail"
+        ],
+        "f": "Served with sausage and sauerkraut at the Olde Heidelberg. Yes, actual pig tails."
+      },
+      {
+        "a": "Quark",
+        "t": 5,
+        "alt": [
+          "quark cheese",
+          "quarkkase",
+          "topfen"
+        ],
+        "f": "A fresh, creamy cheese a CBC food column calls traditional in German cooking."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "beer",
+          "stein",
+          "lager",
+          "pint",
+          "a stein"
+        ],
+        "say": "That one's poured, not eaten. Name something on the plate."
+      },
+      {
+        "alt": [
+          "turkey",
+          "thanksgiving dinner",
+          "stuffing"
+        ],
+        "say": "The parade lands on Thanksgiving, but turkey is left to the Turkey Trot."
+      },
+      {
+        "alt": [
+          "apple fritters",
+          "fritters",
+          "fritter"
+        ],
+        "say": "Fritters are the St. Jacobs Market's claim to fame. Think German."
+      },
+      {
+        "alt": [
+          "onkel hans",
+          "tante frieda"
+        ],
+        "say": "That's the mascot. Please don't eat the mascot."
+      },
+      {
+        "alt": [
+          "shawarma",
+          "chicken on the rocks"
+        ],
+        "say": "Wrong festival, right appetite. Think Bavarian."
+      }
+    ]
+  },
+  {
+    "id": "food-boba-order",
+    "cat": "food",
+    "kind": "vibe",
+    "prompt": "Name a bubble tea flavour or topping.",
+    "answers": [
+      {
+        "a": "Tapioca pearls",
+        "t": 1,
+        "alt": [
+          "pearls",
+          "boba",
+          "tapioca",
+          "black pearls",
+          "bubbles",
+          "boba pearls",
+          "tapioca balls",
+          "pearl",
+          "tapioca pearl",
+          "extra pearls",
+          "regular pearls"
+        ],
+        "f": "Tapioca is starch from the cassava root, rolled into the chewy pearls that clog your straw."
+      },
+      {
+        "a": "Taro",
+        "t": 1,
+        "alt": [
+          "taro milk tea",
+          "taro bubble tea",
+          "taro slush",
+          "taro smoothie",
+          "taro latte"
+        ],
+        "f": "Taro is a starchy root. That vivid purple usually comes from the powder, not the plant."
+      },
+      {
+        "a": "Brown sugar",
+        "t": 1,
+        "alt": [
+          "brown sugar milk",
+          "brown sugar boba",
+          "tiger",
+          "tiger milk tea",
+          "tiger sugar",
+          "dirty boba",
+          "brown sugar milk tea",
+          "brown sugar pearls",
+          "deerioca",
+          "brown sugar deerioca",
+          "tiger boba"
+        ],
+        "f": "Those syrup streaks down the cup are why it gets sold as 'tiger' milk tea."
+      },
+      {
+        "a": "Milk tea",
+        "t": 1,
+        "alt": [
+          "classic milk tea",
+          "black milk tea",
+          "original milk tea",
+          "black tea",
+          "pearl milk tea",
+          "bubble milk tea",
+          "house milk tea",
+          "regular milk tea"
+        ],
+        "f": "Black tea, milk and sugar: the drink Taiwan's tea stands shook into a craze in the 1980s."
+      },
+      {
+        "a": "Mango",
+        "t": 1,
+        "alt": [
+          "mango slush",
+          "mango smoothie",
+          "mango green tea",
+          "mango tea",
+          "mango milk tea",
+          "mango jelly"
+        ],
+        "f": "The default fruit order, and the reason half the cups on Phillip St glow orange in June."
+      },
+      {
+        "a": "Matcha",
+        "t": 1,
+        "alt": [
+          "matcha latte",
+          "matcha milk tea",
+          "green tea latte",
+          "matcha milk"
+        ],
+        "f": "Stone-ground green tea. St. Jerome's Funcken Café even makes a matcha lemonade."
+      },
+      {
+        "a": "Popping boba",
+        "t": 2,
+        "alt": [
+          "popping pearls",
+          "bursting boba",
+          "juice balls",
+          "popping balls",
+          "popping bubbles",
+          "poppers",
+          "strawberry popping boba"
+        ],
+        "f": "Juice sealed in a thin skin made with alginate, a gel from brown seaweed."
+      },
+      {
+        "a": "Lychee jelly",
+        "t": 2,
+        "alt": [
+          "lychee",
+          "lychee jellies",
+          "lychee tea",
+          "litchi",
+          "jelly",
+          "jellies",
+          "fruit jelly"
+        ],
+        "f": "Translucent cubes that taste of lychee and slide up the straw faster than you're ready for."
+      },
+      {
+        "a": "Grass jelly",
+        "t": 2,
+        "alt": [
+          "grass jellies",
+          "herbal jelly",
+          "black jelly"
+        ],
+        "f": "Made from a plant in the mint family. Dark, faintly bitter, and very good with milk tea."
+      },
+      {
+        "a": "Pudding",
+        "t": 2,
+        "alt": [
+          "egg pudding",
+          "custard",
+          "custard pudding",
+          "puddings"
+        ],
+        "f": "Egg custard, spooned into the cup. Dessert hiding inside your drink."
+      },
+      {
+        "a": "Red bean",
+        "t": 2,
+        "alt": [
+          "red beans",
+          "azuki",
+          "adzuki",
+          "red bean paste"
+        ],
+        "f": "Sweet azuki beans, the same filling you'll find inside a lot of Asian pastries."
+      },
+      {
+        "a": "Aloe vera",
+        "t": 2,
+        "alt": [
+          "aloe",
+          "aloe jelly"
+        ],
+        "f": "Yes, the sunburn plant. Cubed and sweetened, it's honestly great."
+      },
+      {
+        "a": "Cheese foam",
+        "t": 2,
+        "alt": [
+          "cheese tea",
+          "cheese cap",
+          "salted cheese foam",
+          "milk foam",
+          "cream cap",
+          "sea salt cream",
+          "salted cream",
+          "cheese top",
+          "foam"
+        ],
+        "f": "Salty cream-cheese foam on top. Purists sip it from the rim, not through the straw."
+      },
+      {
+        "a": "Passion fruit",
+        "t": 2,
+        "alt": [
+          "passionfruit",
+          "passion fruit green tea",
+          "passion fruit tea",
+          "passion"
+        ],
+        "f": "The crunch in your fruit tea is passion fruit seeds. They're meant to be there."
+      },
+      {
+        "a": "Strawberry",
+        "t": 2,
+        "alt": [
+          "strawberry milk",
+          "strawberry slush",
+          "strawberry milk tea",
+          "strawberry smoothie",
+          "strawberry tea"
+        ],
+        "f": "Strawberry milk tea: dessert in disguise, ordered after every last midterm."
+      },
+      {
+        "a": "Thai tea",
+        "t": 2,
+        "alt": [
+          "thai milk tea",
+          "thai iced tea",
+          "thai"
+        ],
+        "f": "That bright orange owes more to food colouring than to the tea."
+      },
+      {
+        "a": "Wintermelon",
+        "t": 2,
+        "alt": [
+          "winter melon",
+          "wintermelon tea",
+          "winter melon tea",
+          "wintermelon milk tea"
+        ],
+        "f": "Tastes like caramel, not melon. Wintermelon is actually a gourd."
+      },
+      {
+        "a": "Honeydew",
+        "t": 2,
+        "alt": [
+          "honey dew",
+          "honeydew milk tea",
+          "honeydew slush",
+          "melon"
+        ],
+        "f": "Pale green and sweet, and nothing like the honeydew left in a fruit cup."
+      },
+      {
+        "a": "Sugar level",
+        "t": 2,
+        "alt": [
+          "50% sugar",
+          "half sugar",
+          "less sugar",
+          "25% sugar",
+          "no sugar",
+          "0% sugar",
+          "75% sugar",
+          "sweetness",
+          "sugar",
+          "50 sugar",
+          "30% sugar",
+          "less sweet",
+          "100% sugar",
+          "full sugar"
+        ],
+        "f": "Pick 0, 25, 50, 75 or 100%. Half sugar is the unofficial Waterloo default."
+      },
+      {
+        "a": "Less ice",
+        "t": 2,
+        "alt": [
+          "no ice",
+          "ice level",
+          "extra ice",
+          "light ice",
+          "hot",
+          "regular ice",
+          "less ice please"
+        ],
+        "f": "'Less ice' gets you more drink. Every boba veteran learns this by second year."
+      },
+      {
+        "a": "Coconut jelly",
+        "t": 3,
+        "alt": [
+          "nata de coco",
+          "coconut",
+          "coconut jellies",
+          "coconut milk"
+        ],
+        "f": "Nata de coco: coconut water fermented into chewy cubes. Born in the Philippines."
+      },
+      {
+        "a": "Oreo",
+        "t": 3,
+        "alt": [
+          "oreo crumbs",
+          "cookies and cream",
+          "oreo milk tea",
+          "oreo smoothie",
+          "cookie crumbs"
+        ],
+        "f": "Crushed cookies in milk tea: the crossover nobody asked for and everybody orders."
+      },
+      {
+        "a": "Jasmine green tea",
+        "t": 3,
+        "alt": [
+          "jasmine",
+          "green tea",
+          "jasmine tea",
+          "jasmine milk tea"
+        ],
+        "f": "Green tea scented with jasmine blossoms, and the base under most fruit teas."
+      },
+      {
+        "a": "Oolong",
+        "t": 3,
+        "alt": [
+          "oolong tea",
+          "oolong milk tea",
+          "roasted oolong",
+          "tie guan yin"
+        ],
+        "f": "Half-oxidized tea, somewhere between green and black. Taiwan is famous for it."
+      },
+      {
+        "a": "Hokkaido milk tea",
+        "t": 3,
+        "alt": [
+          "hokkaido"
+        ],
+        "f": "Named for Hokkaido, the Japanese island known for its dairy."
+      },
+      {
+        "a": "Okinawa milk tea",
+        "t": 3,
+        "alt": [
+          "okinawa",
+          "okinawa brown sugar"
+        ],
+        "f": "Named for Okinawa's kokuto, a dark, rich brown sugar."
+      },
+      {
+        "a": "Mini pearls",
+        "t": 3,
+        "alt": [
+          "mini boba",
+          "small pearls",
+          "mini tapioca",
+          "small boba"
+        ],
+        "f": "Smaller tapioca for the thin-straw crowd. Twice the pearls, half the chewing."
+      },
+      {
+        "a": "Crystal boba",
+        "t": 3,
+        "alt": [
+          "crystal pearls",
+          "white pearls",
+          "agar boba",
+          "konjac pearls",
+          "white boba",
+          "crystal balls",
+          "konjac jelly"
+        ],
+        "f": "Clear, chewy pearls, usually made from konjac or agar instead of tapioca."
+      },
+      {
+        "a": "Slush",
+        "t": 3,
+        "alt": [
+          "slushie",
+          "smoothie",
+          "fruit slush",
+          "ice blended",
+          "slushy",
+          "smoothies"
+        ],
+        "f": "Blended ice, for a 30 °C co-op summer or an overheated DC study room."
+      },
+      {
+        "a": "Yakult",
+        "t": 3,
+        "alt": [
+          "yakult green tea",
+          "yogurt",
+          "yogurt drink",
+          "yakult tea"
+        ],
+        "f": "A Japanese probiotic drink from 1935, now mixed into green tea."
+      },
+      {
+        "a": "Lemon",
+        "t": 3,
+        "alt": [
+          "lemon tea",
+          "lemon green tea",
+          "lemonade",
+          "lemon black tea",
+          "hand pressed lemon tea"
+        ],
+        "f": "Hand-pounded lemon tea has become its own whole boba genre."
+      },
+      {
+        "a": "Coffee milk tea",
+        "t": 3,
+        "alt": [
+          "coffee",
+          "coffee tea",
+          "yuenyeung",
+          "yuan yang",
+          "coffee boba"
+        ],
+        "f": "Coffee and milk tea in one cup: Hong Kong calls it yuenyeung, after a pair of mandarin ducks."
+      },
+      {
+        "a": "Taro balls",
+        "t": 4,
+        "alt": [
+          "taro ball",
+          "yam balls",
+          "sweet potato balls",
+          "taro mochi"
+        ],
+        "f": "Chewy balls of taro or sweet potato, from Taiwanese dessert shops."
+      },
+      {
+        "a": "Chia seeds",
+        "t": 4,
+        "alt": [
+          "chia",
+          "chia seed",
+          "basil seeds"
+        ],
+        "f": "They swell into a gel in liquid: fibre, disguised as boba."
+      },
+      {
+        "a": "Rainbow jelly",
+        "t": 4,
+        "alt": [
+          "rainbow",
+          "rainbow jellies"
+        ],
+        "f": "Multicoloured jelly strips: the confetti of bubble tea."
+      },
+      {
+        "a": "Rose",
+        "t": 4,
+        "alt": [
+          "rose milk tea",
+          "rose tea",
+          "rose syrup"
+        ],
+        "f": "Floral, pink and deeply polarizing. You'll know on the first sip."
+      },
+      {
+        "a": "Coffee jelly",
+        "t": 5,
+        "alt": [
+          "coffee jellies",
+          "coffee jelly topping"
+        ],
+        "f": "Coffee set into jelly, a long-time favourite in Japanese cafés."
+      },
+      {
+        "a": "Sago",
+        "t": 5,
+        "alt": [
+          "sago pearls",
+          "sago palm"
+        ],
+        "f": "Tiny pearls of palm starch: tapioca's older cousin."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "double double",
+          "iced capp",
+          "timbits"
+        ],
+        "say": "That's the Tims line. Right caffeine, wrong queue."
+      },
+      {
+        "alt": [
+          "chatime",
+          "sweet dreams",
+          "gong cha",
+          "the alley",
+          "coco",
+          "sharetea",
+          "now tea",
+          "presotea",
+          "xing fu tang"
+        ],
+        "say": "That's a shop. Name what goes in the cup."
+      },
+      {
+        "alt": [
+          "starbucks",
+          "frappuccino"
+        ],
+        "say": "No pearls at Starbucks. Name a flavour or a topping."
+      },
+      {
+        "alt": [
+          "garlic sauce",
+          "shawarma"
+        ],
+        "say": "Please, not in the boba."
+      },
+      {
+        "alt": [
+          "straw",
+          "big straw",
+          "plastic straw",
+          "cup"
+        ],
+        "say": "Essential gear, sure. Now name what's in the cup."
+      }
+    ]
+  }
+]

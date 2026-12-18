@@ -1,0 +1,1 @@
+await new Promise(r=>setTimeout(r,1600)); const a=document.activeElement; return {focus:a.tagName+'.'+a.className, phase: window.__wl.engine.state().phase, idx: window.__wl.engine.state().index, last: window.__wl.engine.state().last?.answer, outline: getComputedStyle(a).outlineStyle+' '+getComputedStyle(a).outlineColor}

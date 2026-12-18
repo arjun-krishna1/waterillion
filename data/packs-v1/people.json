@@ -1,0 +1,3452 @@
+[
+  {
+    "id": "people-alumni",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name a notable person who attended UW.",
+    "note": "Graduates and dropouts both count.",
+    "answers": [
+      {
+        "a": "Mike Lazaridis",
+        "t": 1,
+        "alt": [
+          "lazaridis",
+          "mike laz"
+        ],
+        "f": "Studied electrical engineering at UW and left just before graduating to found Research In Motion in 1984."
+      },
+      {
+        "a": "Vitalik Buterin",
+        "t": 1,
+        "alt": [
+          "buterin",
+          "vitalik"
+        ],
+        "f": "Studied computer science at UW before leaving in 2014 to build Ethereum."
+      },
+      {
+        "a": "Chris Hadfield",
+        "t": 1,
+        "alt": [
+          "hadfield"
+        ],
+        "f": "The astronaut did postgraduate research at UW years before commanding the ISS in 2013."
+      },
+      {
+        "a": "Kevin O'Leary",
+        "t": 1,
+        "alt": [
+          "oleary",
+          "mr wonderful"
+        ],
+        "f": "The Dragons' Den and Shark Tank investor earned an undergraduate degree at UW."
+      },
+      {
+        "a": "Rupi Kaur",
+        "t": 2,
+        "alt": [
+          "kaur"
+        ],
+        "f": "Studied at UW before her poetry collection 'milk and honey' became a global bestseller."
+      },
+      {
+        "a": "Disguised Toast",
+        "t": 2,
+        "alt": [
+          "jeremy wang",
+          "toast"
+        ],
+        "f": "Streamer Jeremy Wang studied computer science and math at UW."
+      },
+      {
+        "a": "Chamath Palihapitiya",
+        "t": 2,
+        "alt": [
+          "chamath",
+          "palihapitiya"
+        ],
+        "f": "UW electrical engineering grad, early Facebook executive and founder of Social Capital."
+      },
+      {
+        "a": "Apoorva Mehta",
+        "t": 2,
+        "alt": [
+          "mehta"
+        ],
+        "f": "UW electrical engineering grad who founded Instacart in 2012."
+      },
+      {
+        "a": "Eric Migicovsky",
+        "t": 2,
+        "alt": [
+          "migicovsky"
+        ],
+        "f": "UW systems design grad who founded Pebble and set Kickstarter records with its smartwatch."
+      },
+      {
+        "a": "Ted Livingston",
+        "t": 2,
+        "alt": [
+          "livingston"
+        ],
+        "f": "Founded the messaging app Kik with fellow UW students in 2009."
+      },
+      {
+        "a": "David Eby",
+        "t": 3,
+        "alt": [
+          "eby"
+        ],
+        "f": "Earned his undergraduate degree at UW before becoming Premier of British Columbia."
+      },
+      {
+        "a": "Matei Zaharia",
+        "t": 2,
+        "alt": [
+          "zaharia",
+          "matei"
+        ],
+        "f": "UW CS grad who created Apache Spark and co-founded Databricks."
+      },
+      {
+        "a": "Rasmus Lerdorf",
+        "t": 2,
+        "alt": [
+          "lerdorf"
+        ],
+        "f": "UW systems design engineering grad who created the PHP programming language."
+      },
+      {
+        "a": "Erik Demaine",
+        "t": 2,
+        "alt": [
+          "demaine"
+        ],
+        "f": "Earned his UW PhD at 20 and became the youngest professor MIT had ever hired."
+      },
+      {
+        "a": "Stephen Lake",
+        "t": 2,
+        "alt": [],
+        "f": "Mechatronics grad who co-founded Thalmic Labs, later renamed North and bought by Google."
+      },
+      {
+        "a": "Piotr Szulczewski",
+        "t": 3,
+        "alt": [
+          "szulczewski",
+          "piotr"
+        ],
+        "f": "UW CS grad who founded ContextLogic, the company behind the Wish shopping app."
+      },
+      {
+        "a": "Martin Basiri",
+        "t": 3,
+        "alt": [
+          "basiri"
+        ],
+        "f": "Earned a UW master's in engineering and co-founded ApplyBoard."
+      },
+      {
+        "a": "Bardish Chagger",
+        "t": 3,
+        "alt": [
+          "chagger"
+        ],
+        "f": "UW science grad who has represented Waterloo in Parliament since 2015."
+      },
+      {
+        "a": "Heather Moyse",
+        "t": 3,
+        "alt": [
+          "moyse"
+        ],
+        "f": "UW kinesiology grad and two-time Olympic gold medallist in bobsleigh."
+      },
+      {
+        "a": "Glenn Howard",
+        "t": 3,
+        "alt": [],
+        "f": "Multiple-time world curling champion who studied environmental studies at UW."
+      },
+      {
+        "a": "David McKay",
+        "t": 3,
+        "alt": [
+          "dave mckay"
+        ],
+        "f": "UW math grad who became president and CEO of Royal Bank of Canada."
+      },
+      {
+        "a": "David Cheriton",
+        "t": 3,
+        "alt": [
+          "cheriton"
+        ],
+        "f": "UW PhD and early Google investor; the Cheriton School of Computer Science bears his name."
+      },
+      {
+        "a": "John Baker",
+        "t": 3,
+        "alt": [],
+        "f": "UW engineering grad who founded D2L, maker of the Brightspace learning platform."
+      },
+      {
+        "a": "Gordon Bell",
+        "t": 4,
+        "alt": [],
+        "f": "Co-created the QNX real-time operating system with Dan Dodge after studying at UW."
+      },
+      {
+        "a": "Dan Dodge",
+        "t": 4,
+        "alt": [
+          "dodge"
+        ],
+        "f": "Co-created the QNX operating system with fellow UW student Gordon Bell."
+      },
+      {
+        "a": "Eric Veach",
+        "t": 4,
+        "alt": [
+          "veach"
+        ],
+        "f": "UW math grad whose rendering research won a technical Oscar; later a key Google AdWords engineer."
+      },
+      {
+        "a": "William Reeves",
+        "t": 4,
+        "alt": [
+          "bill reeves"
+        ],
+        "f": "UW alum who pioneered particle systems in film and shared an Oscar for Pixar's short 'Tin Toy'."
+      },
+      {
+        "a": "Garth Gibson",
+        "t": 4,
+        "alt": [],
+        "f": "UW math grad who co-authored the original RAID storage paper at Berkeley."
+      },
+      {
+        "a": "Robert Tibshirani",
+        "t": 3,
+        "alt": [
+          "tibshirani"
+        ],
+        "f": "UW math grad and Stanford statistician who invented the lasso."
+      },
+      {
+        "a": "Lisa Feldman Barrett",
+        "t": 4,
+        "alt": [
+          "feldman barrett"
+        ],
+        "f": "Psychologist and author of 'How Emotions Are Made' who earned her PhD at UW."
+      },
+      {
+        "a": "David Morrell",
+        "t": 3,
+        "alt": [
+          "morrell"
+        ],
+        "f": "Studied at UW's St. Jerome's before writing 'First Blood', the novel that created Rambo."
+      },
+      {
+        "a": "George Elliott Clarke",
+        "t": 4,
+        "alt": [],
+        "f": "Poet and former Parliamentary Poet Laureate who earned his BA at UW."
+      },
+      {
+        "a": "Alison Brooks",
+        "t": 4,
+        "alt": [],
+        "f": "Stirling Prize-winning, London-based architect who studied architecture at UW."
+      },
+      {
+        "a": "Stella Meghie",
+        "t": 4,
+        "alt": [
+          "meghie"
+        ],
+        "f": "Film director and screenwriter of 'The Photograph' who attended UW."
+      },
+      {
+        "a": "Rick Green",
+        "t": 4,
+        "alt": [],
+        "f": "Comedian from the sketch troupe The Frantics who studied at UW."
+      },
+      {
+        "a": "Michele Mosca",
+        "t": 3,
+        "alt": [],
+        "f": "UW math grad who co-founded the Institute for Quantum Computing."
+      },
+      {
+        "a": "Jagdeep Singh Bachher",
+        "t": 3,
+        "alt": [
+          "bachher",
+          "jagdeep bachher"
+        ],
+        "f": "Triple UW alum and investment chief who became UW's 12th chancellor."
+      },
+      {
+        "a": "Mike Silagadze",
+        "t": 3,
+        "alt": [
+          "silagadze"
+        ],
+        "f": "UW engineering grad who co-founded the classroom-engagement platform Top Hat."
+      },
+      {
+        "a": "Michael Litt",
+        "t": 3,
+        "alt": [
+          "litt"
+        ],
+        "f": "UW systems design grad who co-founded the video platform Vidyard."
+      },
+      {
+        "a": "Sanjay Beri",
+        "t": 4,
+        "alt": [],
+        "f": "UW alum who founded the cloud-security company Netskope."
+      },
+      {
+        "a": "Cole Pearn",
+        "t": 4,
+        "alt": [
+          "pearn"
+        ],
+        "f": "UW mechanical engineering grad who won the 2017 NASCAR Cup title as Martin Truex Jr.'s crew chief."
+      },
+      {
+        "a": "Julie Czerneda",
+        "t": 4,
+        "alt": [
+          "czerneda"
+        ],
+        "f": "Science fiction and fantasy author who studied at UW."
+      },
+      {
+        "a": "Tim Wynne-Jones",
+        "t": 4,
+        "alt": [
+          "wynne jones"
+        ],
+        "f": "Award-winning children's and young-adult author who studied at UW."
+      },
+      {
+        "a": "Tom Duff",
+        "t": 5,
+        "alt": [],
+        "f": "UW alum best known for 'Duff's device', a famously strange C loop-unrolling trick."
+      },
+      {
+        "a": "Celeste Anderson",
+        "t": 5,
+        "alt": [],
+        "f": "UW computer science grad who won the TV competition 'King of the Nerds'."
+      },
+      {
+        "a": "Vaclav Chvatal",
+        "t": 5,
+        "alt": [
+          "chvatal"
+        ],
+        "f": "Mathematician who earned his UW PhD; the Chvátal graph is named after him."
+      }
+    ]
+  },
+  {
+    "id": "people-companies",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name a company founded by UW alumni or spun out of UW.",
+    "note": "Co-founders count. Current and former companies count.",
+    "answers": [
+      {
+        "a": "BlackBerry (RIM)",
+        "t": 1,
+        "alt": [
+          "research in motion",
+          "blackberry limited"
+        ],
+        "f": "Founded as Research In Motion in 1984 by Mike Lazaridis, who studied electrical engineering at UW."
+      },
+      {
+        "a": "OpenText",
+        "t": 1,
+        "alt": [
+          "open text"
+        ],
+        "f": "Spun out to commercialize the search engine built for UW's project to digitize the Oxford English Dictionary."
+      },
+      {
+        "a": "Kik",
+        "t": 1,
+        "alt": [
+          "kik messenger",
+          "kik interactive"
+        ],
+        "f": "Messaging app founded in 2009 by UW students led by Ted Livingston."
+      },
+      {
+        "a": "Instacart",
+        "t": 2,
+        "alt": [],
+        "f": "Grocery-delivery giant founded in 2012 by UW electrical engineering grad Apoorva Mehta."
+      },
+      {
+        "a": "Pebble",
+        "t": 2,
+        "alt": [
+          "pebble technology"
+        ],
+        "f": "Smartwatch maker founded by UW systems design grad Eric Migicovsky."
+      },
+      {
+        "a": "North (Thalmic Labs)",
+        "t": 2,
+        "alt": [
+          "thalmic",
+          "thalmic labs"
+        ],
+        "f": "Founded by three UW mechatronics grads; made the Myo armband and Focals glasses before Google bought it."
+      },
+      {
+        "a": "Maplesoft",
+        "t": 2,
+        "alt": [
+          "waterloo maple",
+          "maple"
+        ],
+        "f": "Commercializes Maple, the computer algebra system created at UW by Keith Geddes and Gaston Gonnet."
+      },
+      {
+        "a": "ApplyBoard",
+        "t": 2,
+        "alt": [
+          "apply board"
+        ],
+        "f": "Co-founded by UW engineering grad Martin Basiri and his brothers to help students study abroad."
+      },
+      {
+        "a": "Vidyard",
+        "t": 2,
+        "alt": [],
+        "f": "Video platform that began as a UW systems design capstone project by Michael Litt and Devon Galloway."
+      },
+      {
+        "a": "Clearpath Robotics",
+        "t": 2,
+        "alt": [
+          "clearpath",
+          "otto motors"
+        ],
+        "f": "Robotics company founded by UW mechatronics grads; Rockwell Automation acquired it in 2023."
+      },
+      {
+        "a": "D2L",
+        "t": 3,
+        "alt": [
+          "desire2learn",
+          "desire to learn",
+          "brightspace"
+        ],
+        "f": "Founded by UW engineering student John Baker; its Brightspace platform runs UW's LEARN."
+      },
+      {
+        "a": "Databricks",
+        "t": 3,
+        "alt": [],
+        "f": "Data and AI company co-founded by UW CS grad Matei Zaharia, creator of Apache Spark."
+      },
+      {
+        "a": "Wish (ContextLogic)",
+        "t": 3,
+        "alt": [
+          "contextlogic",
+          "context logic"
+        ],
+        "f": "Shopping app company founded by UW CS grad Piotr Szulczewski with Danny Zhang."
+      },
+      {
+        "a": "Faire",
+        "t": 3,
+        "alt": [],
+        "f": "Wholesale marketplace co-founded by UW math alum Marcelo Cortes; it has a major Kitchener office."
+      },
+      {
+        "a": "Top Hat",
+        "t": 3,
+        "alt": [
+          "tophat"
+        ],
+        "f": "Classroom-engagement platform founded by UW grads Mike Silagadze and Mohsen Shahini."
+      },
+      {
+        "a": "Prodigy",
+        "t": 3,
+        "alt": [
+          "prodigy education",
+          "prodigy math"
+        ],
+        "f": "Kids' math game company founded by UW engineering grads Rohan Mahimker and Alex Peters."
+      },
+      {
+        "a": "TextNow",
+        "t": 3,
+        "alt": [
+          "enflick",
+          "text now"
+        ],
+        "f": "Free-calling app founded as Enflick by UW grad Derek Ting; still headquartered in Waterloo."
+      },
+      {
+        "a": "QNX",
+        "t": 3,
+        "alt": [
+          "quantum software systems"
+        ],
+        "f": "Real-time OS company founded by UW students Dan Dodge and Gordon Bell; now part of BlackBerry."
+      },
+      {
+        "a": "Watcom",
+        "t": 3,
+        "alt": [],
+        "f": "Spin-off founded by Wes Graham and UW colleagues; its compilers later passed to Sybase."
+      },
+      {
+        "a": "Miovision",
+        "t": 4,
+        "alt": [],
+        "f": "Kitchener traffic-technology company founded by UW grads."
+      },
+      {
+        "a": "Avidbots",
+        "t": 4,
+        "alt": [],
+        "f": "Maker of autonomous floor-scrubbing robots, founded by UW grads Faizan Sheikh and Pablo Molina."
+      },
+      {
+        "a": "Maluuba",
+        "t": 4,
+        "alt": [],
+        "f": "Natural-language AI startup founded by UW grads; Microsoft acquired it in 2017."
+      },
+      {
+        "a": "BufferBox",
+        "t": 4,
+        "alt": [
+          "buffer box"
+        ],
+        "f": "Parcel-locker startup founded by UW grads and acquired by Google in 2012."
+      },
+      {
+        "a": "Super.com (SnapTravel)",
+        "t": 4,
+        "alt": [
+          "snaptravel",
+          "snap travel",
+          "super"
+        ],
+        "f": "Savings app founded as SnapTravel by UW grads Hussein Fazal and Henry Shi."
+      },
+      {
+        "a": "Netskope",
+        "t": 4,
+        "alt": [],
+        "f": "Cloud-security company founded by UW alum Sanjay Beri."
+      },
+      {
+        "a": "Certicom",
+        "t": 4,
+        "alt": [],
+        "f": "Cryptography company co-founded by UW professors including Scott Vanstone; BlackBerry later bought it."
+      },
+      {
+        "a": "DALSA",
+        "t": 4,
+        "alt": [
+          "teledyne dalsa"
+        ],
+        "f": "Image-sensor maker founded in Waterloo by UW engineering professor Savvas Chamberlain."
+      },
+      {
+        "a": "Passage",
+        "t": 4,
+        "alt": [],
+        "f": "Newer venture from ApplyBoard co-founder and UW grad Martin Basiri."
+      },
+      {
+        "a": "Social Capital",
+        "t": 4,
+        "alt": [],
+        "f": "Venture firm founded by UW electrical engineering grad Chamath Palihapitiya."
+      },
+      {
+        "a": "Teklogix",
+        "t": 5,
+        "alt": [],
+        "f": "Industrial mobile-computing company founded by UW electrical engineering grad Rod Coutts."
+      },
+      {
+        "a": "Granite Systems",
+        "t": 5,
+        "alt": [],
+        "f": "Gigabit Ethernet startup co-founded by UW PhD David Cheriton; Cisco bought it in 1996."
+      },
+      {
+        "a": "Quack.com",
+        "t": 5,
+        "alt": [
+          "quack"
+        ],
+        "f": "Early voice-portal startup co-founded by UW grad Steven Woods; AOL bought it in 2000."
+      }
+    ]
+  },
+  {
+    "id": "people-kw-tech",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name a tech company with an office in Kitchener-Waterloo.",
+    "note": "Current and former offices count.",
+    "answers": [
+      {
+        "a": "Google",
+        "t": 1,
+        "alt": [
+          "alphabet"
+        ],
+        "f": "Its Canadian engineering HQ fills the Breithaupt Block, a converted factory in Kitchener."
+      },
+      {
+        "a": "BlackBerry (RIM)",
+        "t": 1,
+        "alt": [
+          "research in motion",
+          "blackberry limited"
+        ],
+        "f": "Founded in Waterloo in 1984 and still headquartered there."
+      },
+      {
+        "a": "OpenText",
+        "t": 1,
+        "alt": [
+          "open text"
+        ],
+        "f": "Enterprise-software giant that started in Waterloo as a UW spin-off."
+      },
+      {
+        "a": "Shopify",
+        "t": 2,
+        "alt": [],
+        "f": "The Ottawa-born commerce company has grown an engineering presence in Waterloo."
+      },
+      {
+        "a": "D2L",
+        "t": 2,
+        "alt": [
+          "desire2learn",
+          "desire to learn"
+        ],
+        "f": "Kitchener-headquartered maker of Brightspace, the platform behind UW's LEARN."
+      },
+      {
+        "a": "Faire",
+        "t": 2,
+        "alt": [],
+        "f": "San Francisco wholesale marketplace with a major engineering office in Kitchener."
+      },
+      {
+        "a": "ApplyBoard",
+        "t": 2,
+        "alt": [
+          "apply board"
+        ],
+        "f": "Kitchener edtech company that helps international students apply abroad."
+      },
+      {
+        "a": "Vidyard",
+        "t": 2,
+        "alt": [],
+        "f": "Kitchener video-platform company that began as a UW capstone project."
+      },
+      {
+        "a": "Arctic Wolf",
+        "t": 2,
+        "alt": [],
+        "f": "Cybersecurity unicorn whose largest office is in Waterloo."
+      },
+      {
+        "a": "Kik",
+        "t": 3,
+        "alt": [
+          "kik interactive"
+        ],
+        "f": "Messaging company founded by UW students and long based in Waterloo."
+      },
+      {
+        "a": "Clearpath Robotics",
+        "t": 3,
+        "alt": [
+          "clearpath",
+          "otto motors"
+        ],
+        "f": "Kitchener robotics company acquired by Rockwell Automation in 2023."
+      },
+      {
+        "a": "North (Thalmic Labs)",
+        "t": 3,
+        "alt": [
+          "thalmic",
+          "thalmic labs"
+        ],
+        "f": "Kitchener smart-glasses maker that Google acquired in 2020."
+      },
+      {
+        "a": "TextNow",
+        "t": 3,
+        "alt": [
+          "enflick"
+        ],
+        "f": "Free-calling and texting app headquartered in Waterloo."
+      },
+      {
+        "a": "eSentire",
+        "t": 3,
+        "alt": [],
+        "f": "Waterloo-based managed detection and response cybersecurity company."
+      },
+      {
+        "a": "Miovision",
+        "t": 3,
+        "alt": [],
+        "f": "Kitchener company that makes traffic-intersection technology."
+      },
+      {
+        "a": "Christie Digital",
+        "t": 3,
+        "alt": [
+          "christie"
+        ],
+        "f": "Kitchener-based maker of cinema projectors and projection-mapping systems."
+      },
+      {
+        "a": "Maplesoft",
+        "t": 3,
+        "alt": [
+          "waterloo maple"
+        ],
+        "f": "Waterloo maker of the Maple computer algebra system."
+      },
+      {
+        "a": "SAP",
+        "t": 3,
+        "alt": [
+          "sybase"
+        ],
+        "f": "Its Waterloo office traces back through Sybase to UW spin-off Watcom."
+      },
+      {
+        "a": "Oracle NetSuite",
+        "t": 3,
+        "alt": [
+          "netsuite",
+          "oracle"
+        ],
+        "f": "Came to Kitchener through NetSuite's 2013 purchase of Waterloo startup TribeHR."
+      },
+      {
+        "a": "Square",
+        "t": 3,
+        "alt": [
+          "block"
+        ],
+        "f": "The payments company has kept an engineering team in Waterloo for years."
+      },
+      {
+        "a": "McAfee",
+        "t": 4,
+        "alt": [],
+        "f": "Security company with a Waterloo R&D team for more than two decades."
+      },
+      {
+        "a": "Descartes Systems Group",
+        "t": 3,
+        "alt": [
+          "descartes"
+        ],
+        "f": "Logistics-software company headquartered in Waterloo."
+      },
+      {
+        "a": "Sandvine",
+        "t": 3,
+        "alt": [],
+        "f": "Network-equipment company long headquartered in Waterloo."
+      },
+      {
+        "a": "Magnet Forensics",
+        "t": 4,
+        "alt": [
+          "magnet"
+        ],
+        "f": "Waterloo digital-forensics company founded by a former police officer."
+      },
+      {
+        "a": "Auvik",
+        "t": 4,
+        "alt": [
+          "auvik networks"
+        ],
+        "f": "Network-management software company headquartered in Waterloo."
+      },
+      {
+        "a": "Dejero",
+        "t": 4,
+        "alt": [],
+        "f": "Waterloo company making live-video transmission gear for broadcasters."
+      },
+      {
+        "a": "Avidbots",
+        "t": 4,
+        "alt": [],
+        "f": "Kitchener maker of autonomous floor-cleaning robots."
+      },
+      {
+        "a": "Teledyne DALSA",
+        "t": 4,
+        "alt": [
+          "dalsa",
+          "teledyne"
+        ],
+        "f": "Image-sensor company founded in Waterloo by a UW professor."
+      },
+      {
+        "a": "Agfa HealthCare",
+        "t": 4,
+        "alt": [
+          "agfa"
+        ],
+        "f": "Medical-imaging software company with a large Waterloo office."
+      },
+      {
+        "a": "Axonify",
+        "t": 4,
+        "alt": [],
+        "f": "Waterloo company that makes training software for frontline workers."
+      },
+      {
+        "a": "Carta",
+        "t": 4,
+        "alt": [],
+        "f": "Equity-management company whose Waterloo office began with a team from Kik."
+      },
+      {
+        "a": "MasterClass",
+        "t": 4,
+        "alt": [
+          "master class"
+        ],
+        "f": "The online-class company opened an engineering office in Waterloo."
+      },
+      {
+        "a": "EPAM Systems",
+        "t": 5,
+        "alt": [
+          "epam"
+        ],
+        "f": "Global software-services firm that set up in Waterloo in 2021."
+      },
+      {
+        "a": "OVHcloud",
+        "t": 5,
+        "alt": [
+          "ovh"
+        ],
+        "f": "French cloud provider that expanded into Waterloo Region in 2024."
+      },
+      {
+        "a": "Watcom",
+        "t": 5,
+        "alt": [],
+        "f": "Former Waterloo compiler company spun out of UW; it was bought in 1994."
+      }
+    ]
+  },
+  {
+    "id": "people-coop-employers",
+    "cat": "people",
+    "kind": "vibe",
+    "prompt": "Name a company UW co-op students dream of working at.",
+    "answers": [
+      {
+        "a": "Google",
+        "t": 1,
+        "alt": [
+          "alphabet"
+        ],
+        "f": "Its Canadian engineering HQ is a short GRT ride away in Kitchener."
+      },
+      {
+        "a": "Jane Street",
+        "t": 1,
+        "alt": [
+          "janestreet"
+        ],
+        "f": "Quant trading firm famous for building nearly everything in OCaml."
+      },
+      {
+        "a": "Meta",
+        "t": 1,
+        "alt": [
+          "facebook"
+        ],
+        "f": "Owner of Facebook, Instagram and WhatsApp, based in Menlo Park."
+      },
+      {
+        "a": "Citadel",
+        "t": 1,
+        "alt": [
+          "citadel securities"
+        ],
+        "f": "Ken Griffin's hedge fund; Citadel Securities is its market-making sibling."
+      },
+      {
+        "a": "Apple",
+        "t": 2,
+        "alt": [],
+        "f": "Headquartered at Apple Park, the ring-shaped campus in Cupertino."
+      },
+      {
+        "a": "Amazon",
+        "t": 2,
+        "alt": [
+          "aws",
+          "amazon web services"
+        ],
+        "f": "Founded by Jeff Bezos in 1994 and headquartered in Seattle."
+      },
+      {
+        "a": "Microsoft",
+        "t": 2,
+        "alt": [],
+        "f": "Redmond giant behind Windows, Azure and VS Code."
+      },
+      {
+        "a": "Netflix",
+        "t": 2,
+        "alt": [],
+        "f": "Known for its 'freedom and responsibility' culture and top-of-market pay."
+      },
+      {
+        "a": "Hudson River Trading",
+        "t": 2,
+        "alt": [
+          "hrt"
+        ],
+        "f": "Algorithmic trading firm headquartered in New York."
+      },
+      {
+        "a": "Tesla",
+        "t": 2,
+        "alt": [],
+        "f": "Electric-car and energy company led by Elon Musk."
+      },
+      {
+        "a": "Shopify",
+        "t": 2,
+        "alt": [],
+        "f": "Ottawa-founded commerce platform and a Canadian co-op favourite."
+      },
+      {
+        "a": "Stripe",
+        "t": 2,
+        "alt": [],
+        "f": "Payments company founded by Irish brothers Patrick and John Collison."
+      },
+      {
+        "a": "SpaceX",
+        "t": 3,
+        "alt": [
+          "space x"
+        ],
+        "f": "Builds the Falcon 9 rocket, Dragon capsule and Starship."
+      },
+      {
+        "a": "Databricks",
+        "t": 3,
+        "alt": [],
+        "f": "Data and AI company co-founded by UW alum Matei Zaharia."
+      },
+      {
+        "a": "NVIDIA",
+        "t": 3,
+        "alt": [],
+        "f": "GPU maker whose chips power most modern AI training."
+      },
+      {
+        "a": "OpenAI",
+        "t": 3,
+        "alt": [
+          "open ai"
+        ],
+        "f": "San Francisco AI lab behind ChatGPT."
+      },
+      {
+        "a": "Two Sigma",
+        "t": 3,
+        "alt": [
+          "2 sigma"
+        ],
+        "f": "New York quant firm founded by John Overdeck and David Siegel."
+      },
+      {
+        "a": "Jump Trading",
+        "t": 3,
+        "alt": [
+          "jump"
+        ],
+        "f": "Chicago-based proprietary trading firm."
+      },
+      {
+        "a": "Optiver",
+        "t": 3,
+        "alt": [],
+        "f": "Market maker founded in Amsterdam, with a big office in Chicago."
+      },
+      {
+        "a": "IMC Trading",
+        "t": 3,
+        "alt": [
+          "imc"
+        ],
+        "f": "Amsterdam-founded market maker and trading firm."
+      },
+      {
+        "a": "Figma",
+        "t": 3,
+        "alt": [],
+        "f": "Browser-based design tool co-founded by Dylan Field."
+      },
+      {
+        "a": "Anthropic",
+        "t": 3,
+        "alt": [],
+        "f": "AI safety company behind the Claude models."
+      },
+      {
+        "a": "Snowflake",
+        "t": 4,
+        "alt": [],
+        "f": "Cloud data-warehouse company."
+      },
+      {
+        "a": "Uber",
+        "t": 4,
+        "alt": [],
+        "f": "Ride-hailing and delivery company based in San Francisco."
+      },
+      {
+        "a": "Airbnb",
+        "t": 4,
+        "alt": [
+          "air bnb"
+        ],
+        "f": "Home-sharing company founded in San Francisco in 2008."
+      },
+      {
+        "a": "Robinhood",
+        "t": 4,
+        "alt": [],
+        "f": "Commission-free trading app based in California."
+      },
+      {
+        "a": "Wealthsimple",
+        "t": 4,
+        "alt": [],
+        "f": "Toronto-based investing and money app."
+      },
+      {
+        "a": "Cohere",
+        "t": 4,
+        "alt": [],
+        "f": "Toronto-based enterprise AI company co-founded by Transformer co-author Aidan Gomez."
+      },
+      {
+        "a": "D. E. Shaw",
+        "t": 5,
+        "alt": [
+          "de shaw",
+          "deshaw"
+        ],
+        "f": "Investment firm founded in 1988 by computer scientist David E. Shaw."
+      },
+      {
+        "a": "Tower Research Capital",
+        "t": 5,
+        "alt": [
+          "tower research",
+          "tower"
+        ],
+        "f": "New York high-frequency trading firm."
+      }
+    ]
+  },
+  {
+    "id": "people-presidents",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name a UW president or chancellor.",
+    "note": "Past or present.",
+    "answers": [
+      {
+        "a": "Vivek Goel",
+        "t": 1,
+        "alt": [
+          "goel"
+        ],
+        "f": "Physician and public-health researcher who was UW's seventh president, 2021–2026."
+      },
+      {
+        "a": "Bill Rosehart",
+        "t": 1,
+        "alt": [
+          "rosehart"
+        ],
+        "f": "A Waterloo alum, installed in 2026 as UW's eighth president."
+      },
+      {
+        "a": "Feridun Hamdullahpur",
+        "t": 1,
+        "alt": [
+          "hamdullahpur",
+          "feridun"
+        ],
+        "f": "Mechanical engineer who was UW's sixth president, 2010–2021."
+      },
+      {
+        "a": "Mike Lazaridis",
+        "t": 1,
+        "alt": [
+          "lazaridis"
+        ],
+        "f": "BlackBerry co-founder who served as UW's chancellor from 2003 to 2009."
+      },
+      {
+        "a": "David Johnston",
+        "t": 2,
+        "alt": [
+          "johnston"
+        ],
+        "f": "UW president 1999–2010 who then became Governor General; the R+T Park bears his name."
+      },
+      {
+        "a": "Gerry Hagey",
+        "t": 2,
+        "alt": [
+          "hagey"
+        ],
+        "f": "UW's founding president, from 1957; Hagey Hall is named for him."
+      },
+      {
+        "a": "Dominic Barton",
+        "t": 2,
+        "alt": [
+          "barton"
+        ],
+        "f": "Former McKinsey global head and ambassador to China; chancellor 2018–2024."
+      },
+      {
+        "a": "Jagdeep Singh Bachher",
+        "t": 2,
+        "alt": [
+          "bachher",
+          "jagdeep bachher"
+        ],
+        "f": "Triple UW alum installed as the university's 12th chancellor."
+      },
+      {
+        "a": "Tom Jenkins",
+        "t": 2,
+        "alt": [],
+        "f": "Longtime OpenText chairman who was UW chancellor 2014–2018."
+      },
+      {
+        "a": "Prem Watsa",
+        "t": 3,
+        "alt": [
+          "watsa"
+        ],
+        "f": "Fairfax Financial founder who was UW chancellor 2009–2014."
+      },
+      {
+        "a": "Ira Needles",
+        "t": 3,
+        "alt": [
+          "needles"
+        ],
+        "f": "Chancellor 1966–1975 and co-op champion; Needles Hall is named after him."
+      },
+      {
+        "a": "Dana Porter",
+        "t": 3,
+        "alt": [
+          "porter"
+        ],
+        "f": "UW's first chancellor, 1960–1966; the Dana Porter Library bears his name."
+      },
+      {
+        "a": "Douglas Wright",
+        "t": 3,
+        "alt": [
+          "doug wright"
+        ],
+        "f": "Civil engineer and UW's third president, 1981–1993."
+      },
+      {
+        "a": "Burt Matthews",
+        "t": 3,
+        "alt": [
+          "matthews"
+        ],
+        "f": "UW's second president, 1970–1981; Burt Matthews Hall is named for him."
+      },
+      {
+        "a": "James Downey",
+        "t": 3,
+        "alt": [
+          "downey"
+        ],
+        "f": "UW's fourth president, 1993–1999."
+      },
+      {
+        "a": "Howard Petch",
+        "t": 4,
+        "alt": [
+          "petch"
+        ],
+        "f": "Served as UW's president pro tem from 1969 to 1970."
+      },
+      {
+        "a": "Val O'Donovan",
+        "t": 4,
+        "alt": [
+          "odonovan"
+        ],
+        "f": "COM DEV co-founder who was UW chancellor 1997–2003."
+      },
+      {
+        "a": "Sylvia Ostry",
+        "t": 4,
+        "alt": [
+          "ostry"
+        ],
+        "f": "Renowned economist and trade negotiator; UW chancellor 1991–1997."
+      },
+      {
+        "a": "Josef Kates",
+        "t": 4,
+        "alt": [
+          "kates"
+        ],
+        "f": "Computer pioneer behind 1950's 'Bertie the Brain'; UW chancellor 1979–1985."
+      },
+      {
+        "a": "Carl Pollock",
+        "t": 5,
+        "alt": [
+          "pollock"
+        ],
+        "f": "Kitchener industrialist who was UW chancellor 1975–1978."
+      },
+      {
+        "a": "J. Page Wadsworth",
+        "t": 5,
+        "alt": [
+          "page wadsworth",
+          "wadsworth"
+        ],
+        "f": "Banker who was UW chancellor 1985–1991."
+      }
+    ]
+  },
+  {
+    "id": "people-professors",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name a famous UW professor or researcher.",
+    "note": "Past or present.",
+    "answers": [
+      {
+        "a": "Donna Strickland",
+        "t": 1,
+        "alt": [
+          "strickland"
+        ],
+        "f": "Shared the 2018 Nobel Prize in Physics for chirped pulse amplification."
+      },
+      {
+        "a": "Larry Smith",
+        "t": 1,
+        "alt": [],
+        "f": "Economics professor and startup mentor behind the TEDx talk 'Why you will fail to have a great career'."
+      },
+      {
+        "a": "W. T. Tutte",
+        "t": 2,
+        "alt": [
+          "tutte",
+          "bill tutte",
+          "william tutte"
+        ],
+        "f": "Bletchley Park codebreaker who helped found UW's Combinatorics & Optimization department."
+      },
+      {
+        "a": "Wes Graham",
+        "t": 2,
+        "alt": [
+          "graham",
+          "wesley graham"
+        ],
+        "f": "The 'father of computing at Waterloo', behind WATFOR and a co-founder of Watcom."
+      },
+      {
+        "a": "Ralph Stanton",
+        "t": 2,
+        "alt": [
+          "stanton"
+        ],
+        "f": "Founding force of UW Math; the Pink Tie honours his taste in neckwear."
+      },
+      {
+        "a": "Raymond Laflamme",
+        "t": 2,
+        "alt": [
+          "laflamme"
+        ],
+        "f": "Founding executive director of the Institute for Quantum Computing."
+      },
+      {
+        "a": "Adel Sedra",
+        "t": 3,
+        "alt": [
+          "sedra"
+        ],
+        "f": "Co-author of the 'Sedra/Smith' Microelectronic Circuits textbook and a former UW engineering dean."
+      },
+      {
+        "a": "Keith Geddes",
+        "t": 2,
+        "alt": [
+          "geddes"
+        ],
+        "f": "Co-created the Maple computer algebra system in 1980."
+      },
+      {
+        "a": "Gaston Gonnet",
+        "t": 3,
+        "alt": [
+          "gonnet"
+        ],
+        "f": "Co-created Maple and worked on UW's New Oxford English Dictionary project."
+      },
+      {
+        "a": "Scott Vanstone",
+        "t": 3,
+        "alt": [
+          "vanstone"
+        ],
+        "f": "Elliptic-curve cryptography pioneer who co-founded Certicom."
+      },
+      {
+        "a": "Anthony Leggett",
+        "t": 3,
+        "alt": [
+          "leggett",
+          "tony leggett"
+        ],
+        "f": "2003 Nobel physics laureate who has held a research chair at UW."
+      },
+      {
+        "a": "Jack Edmonds",
+        "t": 4,
+        "alt": [
+          "edmonds"
+        ],
+        "f": "Combinatorial optimization pioneer known for the blossom algorithm for matchings."
+      },
+      {
+        "a": "Michele Mosca",
+        "t": 3,
+        "alt": [
+          "mosca"
+        ],
+        "f": "Co-founder of the Institute for Quantum Computing and a quantum-safe crypto researcher."
+      },
+      {
+        "a": "Frank Tompa",
+        "t": 4,
+        "alt": [
+          "tompa"
+        ],
+        "f": "Co-led UW's New OED project, which spawned OpenText."
+      },
+      {
+        "a": "Alfred Menezes",
+        "t": 4,
+        "alt": [
+          "menezes"
+        ],
+        "f": "Co-author of the 'Handbook of Applied Cryptography'."
+      },
+      {
+        "a": "Doug Stinson",
+        "t": 4,
+        "alt": [
+          "stinson",
+          "douglas stinson"
+        ],
+        "f": "Author of the textbook 'Cryptography: Theory and Practice'."
+      },
+      {
+        "a": "Ian Goldberg",
+        "t": 3,
+        "alt": [
+          "goldberg"
+        ],
+        "f": "Privacy researcher who co-created Off-the-Record (OTR) messaging."
+      },
+      {
+        "a": "Jeffrey Shallit",
+        "t": 3,
+        "alt": [
+          "shallit",
+          "jeff shallit"
+        ],
+        "f": "CS professor known for automatic sequences and his blog 'Recursivity'."
+      },
+      {
+        "a": "Ric Holt",
+        "t": 3,
+        "alt": [
+          "holt",
+          "richard holt"
+        ],
+        "f": "Co-created the Turing programming language, long taught in Ontario high schools."
+      },
+      {
+        "a": "Donald Cowan",
+        "t": 4,
+        "alt": [
+          "don cowan",
+          "cowan"
+        ],
+        "f": "Computing pioneer who co-founded Watcom with Wes Graham."
+      },
+      {
+        "a": "Lee Smolin",
+        "t": 3,
+        "alt": [
+          "smolin"
+        ],
+        "f": "Perimeter Institute physicist and UW adjunct professor; author of 'The Trouble with Physics'."
+      },
+      {
+        "a": "Thomas Homer-Dixon",
+        "t": 4,
+        "alt": [
+          "homer dixon"
+        ],
+        "f": "Author of 'The Upside of Down' who held a chair at the Balsillie School."
+      },
+      {
+        "a": "Paul Thagard",
+        "t": 4,
+        "alt": [
+          "thagard"
+        ],
+        "f": "Philosopher and cognitive scientist, author of 'Mind: Introduction to Cognitive Science'."
+      },
+      {
+        "a": "Arthur Carty",
+        "t": 4,
+        "alt": [
+          "carty"
+        ],
+        "f": "UW chemist who went on to become Canada's National Science Advisor."
+      },
+      {
+        "a": "Ming Li",
+        "t": 4,
+        "alt": [],
+        "f": "Co-author of the standard textbook on Kolmogorov complexity."
+      },
+      {
+        "a": "Paul Cress",
+        "t": 5,
+        "alt": [
+          "cress"
+        ],
+        "f": "Co-wrote the WATFIV compiler and shared the 1972 Grace Murray Hopper Award."
+      },
+      {
+        "a": "Robert Mundell",
+        "t": 5,
+        "alt": [
+          "mundell"
+        ],
+        "f": "Nobel economics laureate (1999) who once chaired UW's economics department."
+      },
+      {
+        "a": "Gordon Cormack",
+        "t": 5,
+        "alt": [
+          "cormack"
+        ],
+        "f": "Co-invented Dynamic Markov Compression and is a noted spam-filtering researcher."
+      }
+    ]
+  },
+  {
+    "id": "people-institutes",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name a research institute or centre based at or tied to UW.",
+    "note": "Full names or common acronyms count.",
+    "answers": [
+      {
+        "a": "Institute for Quantum Computing",
+        "t": 1,
+        "alt": [
+          "iqc",
+          "quantum computing institute"
+        ],
+        "f": "UW's quantum research institute, founded in 2002 and housed in the Quantum-Nano Centre."
+      },
+      {
+        "a": "Perimeter Institute",
+        "t": 1,
+        "alt": [
+          "perimeter",
+          "pi",
+          "perimeter institute for theoretical physics"
+        ],
+        "f": "Independent theoretical-physics institute in Waterloo, founded in 1999 by Mike Lazaridis."
+      },
+      {
+        "a": "Velocity",
+        "t": 2,
+        "alt": [
+          "velocity incubator"
+        ],
+        "f": "UW's startup incubator, which has launched hundreds of student companies."
+      },
+      {
+        "a": "Nanotechnology Institute (WIN)",
+        "t": 2,
+        "alt": [
+          "waterloo institute for nanotechnology"
+        ],
+        "f": "UW's nanotechnology institute, sharing the Quantum-Nano Centre with IQC."
+      },
+      {
+        "a": "Waterloo AI Institute",
+        "t": 2,
+        "alt": [
+          "waterloo ai",
+          "waterloo artificial intelligence institute"
+        ],
+        "f": "UW's institute for artificial-intelligence research."
+      },
+      {
+        "a": "Games Institute",
+        "t": 2,
+        "alt": [
+          "gi"
+        ],
+        "f": "UW research institute for games and interactive media."
+      },
+      {
+        "a": "CEMC",
+        "t": 2,
+        "alt": [
+          "centre for education in mathematics and computing"
+        ],
+        "f": "Runs the Euclid contest and the Canadian Computing Competition."
+      },
+      {
+        "a": "Balsillie School",
+        "t": 3,
+        "alt": [
+          "bsia",
+          "balsillie school of international affairs"
+        ],
+        "f": "Founded by UW, Laurier and Jim Balsillie's think tank CIGI."
+      },
+      {
+        "a": "Water Institute",
+        "t": 3,
+        "alt": [],
+        "f": "UW's institute for water research."
+      },
+      {
+        "a": "WISE",
+        "t": 3,
+        "alt": [
+          "waterloo institute for sustainable energy"
+        ],
+        "f": "The Waterloo Institute for Sustainable Energy."
+      },
+      {
+        "a": "Cybersecurity and Privacy Institute",
+        "t": 3,
+        "alt": [
+          "cpi"
+        ],
+        "f": "UW's institute for security and privacy research."
+      },
+      {
+        "a": "WatCAR",
+        "t": 3,
+        "alt": [
+          "waterloo centre for automotive research"
+        ],
+        "f": "The Waterloo Centre for Automotive Research."
+      },
+      {
+        "a": "Waterloo Climate Institute",
+        "t": 3,
+        "alt": [
+          "ic3",
+          "interdisciplinary centre on climate change"
+        ],
+        "f": "Formerly the Interdisciplinary Centre on Climate Change (IC3)."
+      },
+      {
+        "a": "David Johnston R+T Park",
+        "t": 3,
+        "alt": [
+          "research and technology park",
+          "r and t park",
+          "rt park"
+        ],
+        "f": "UW's research and technology park on its north campus."
+      },
+      {
+        "a": "Accelerator Centre",
+        "t": 3,
+        "alt": [],
+        "f": "Startup incubator in the David Johnston R+T Park."
+      },
+      {
+        "a": "RoboHub",
+        "t": 3,
+        "alt": [
+          "waterloo robohub"
+        ],
+        "f": "UW's shared robotics research facility."
+      },
+      {
+        "a": "Centre for Bioengineering & Biotech",
+        "t": 4,
+        "alt": [
+          "cbb",
+          "centre for bioengineering and biotechnology"
+        ],
+        "f": "UW research centre for bioengineering and biotechnology."
+      },
+      {
+        "a": "Waterloo Centre for Astrophysics",
+        "t": 4,
+        "alt": [
+          "wca"
+        ],
+        "f": "UW's astrophysics research centre."
+      },
+      {
+        "a": "Institute for Polymer Research",
+        "t": 4,
+        "alt": [
+          "ipr"
+        ],
+        "f": "UW research institute for polymer science."
+      },
+      {
+        "a": "CORE",
+        "t": 4,
+        "alt": [
+          "centre for ocular research and education"
+        ],
+        "f": "Eye and contact-lens research centre tied to UW's School of Optometry."
+      },
+      {
+        "a": "CPATT",
+        "t": 4,
+        "alt": [
+          "centre for pavement and transportation technology"
+        ],
+        "f": "UW research centre for pavement engineering and transportation."
+      },
+      {
+        "a": "Centre for Theoretical Neuroscience",
+        "t": 4,
+        "alt": [
+          "ctn"
+        ],
+        "f": "UW research centre for computational and theoretical neuroscience."
+      },
+      {
+        "a": "WICI",
+        "t": 3,
+        "alt": [
+          "waterloo institute for complexity and innovation"
+        ],
+        "f": "The Waterloo Institute for Complexity and Innovation."
+      },
+      {
+        "a": "WISA",
+        "t": 4,
+        "alt": [
+          "waterloo institute for sustainable aeronautics"
+        ],
+        "f": "The Waterloo Institute for Sustainable Aeronautics."
+      },
+      {
+        "a": "Survey Research Centre",
+        "t": 4,
+        "alt": [
+          "src"
+        ],
+        "f": "UW centre that designs and runs surveys for researchers."
+      },
+      {
+        "a": "Centre for Adv. Materials Joining",
+        "t": 5,
+        "alt": [
+          "camj",
+          "centre for advanced materials joining"
+        ],
+        "f": "UW centre for welding, bonding and other materials-joining research."
+      },
+      {
+        "a": "Hellenistic Studies Institute",
+        "t": 5,
+        "alt": [
+          "hellenistic studies",
+          "waterloo institute for hellenistic studies"
+        ],
+        "f": "UW centre for the study of the Hellenistic world."
+      },
+      {
+        "a": "Waterloo Centre for German Studies",
+        "t": 5,
+        "alt": [
+          "german studies"
+        ],
+        "f": "UW centre for German-language and German-Canadian studies."
+      }
+    ]
+  },
+  {
+    "id": "people-clubs-teams",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name a UW student society, club or design team.",
+    "note": "Current and former count.",
+    "answers": [
+      {
+        "a": "WUSA",
+        "t": 1,
+        "alt": [
+          "waterloo undergraduate student association",
+          "feds",
+          "federation of students"
+        ],
+        "f": "UW's undergraduate student union, formerly the Federation of Students (Feds)."
+      },
+      {
+        "a": "MathSoc",
+        "t": 1,
+        "alt": [
+          "math society",
+          "mathematics society"
+        ],
+        "f": "The Math students' society, keeper of Pink Tie memorabilia."
+      },
+      {
+        "a": "EngSoc",
+        "t": 1,
+        "alt": [
+          "engineering society"
+        ],
+        "f": "The Engineering Society, keeper of the TOOL and other traditions."
+      },
+      {
+        "a": "Hack the North",
+        "t": 1,
+        "alt": [
+          "htn"
+        ],
+        "f": "Canada's biggest hackathon, run by UW students."
+      },
+      {
+        "a": "Midnight Sun",
+        "t": 2,
+        "alt": [
+          "midnight sun solar car",
+          "midnight sun solar car team"
+        ],
+        "f": "UW's long-running solar-car design team."
+      },
+      {
+        "a": "WATonomous",
+        "t": 2,
+        "alt": [],
+        "f": "Student design team building self-driving vehicle software."
+      },
+      {
+        "a": "Waterloo Rocketry",
+        "t": 2,
+        "alt": [
+          "rocketry",
+          "waterloo rocketry team"
+        ],
+        "f": "Design team that builds and launches high-power rockets."
+      },
+      {
+        "a": "UW Formula Electric",
+        "t": 2,
+        "alt": [
+          "formula electric",
+          "formula motorsports",
+          "uwfe",
+          "formula sae"
+        ],
+        "f": "UW's Formula SAE team, building an electric open-wheel race car."
+      },
+      {
+        "a": "Computer Science Club",
+        "t": 2,
+        "alt": [
+          "csc",
+          "cs club"
+        ],
+        "f": "Long-running club that hosts talks and runs student UNIX servers."
+      },
+      {
+        "a": "mathNEWS",
+        "t": 2,
+        "alt": [
+          "math news"
+        ],
+        "f": "The Math faculty's irreverent student newspaper."
+      },
+      {
+        "a": "Imprint",
+        "t": 2,
+        "alt": [],
+        "f": "UW's official student newspaper."
+      },
+      {
+        "a": "The Iron Warrior",
+        "t": 3,
+        "alt": [
+          "iron warrior"
+        ],
+        "f": "The Engineering Society's newspaper."
+      },
+      {
+        "a": "Waterloop",
+        "t": 3,
+        "alt": [
+          "waterloo hyperloop"
+        ],
+        "f": "Design team building hyperloop pods."
+      },
+      {
+        "a": "WARG",
+        "t": 3,
+        "alt": [
+          "waterloo aerial robotics group",
+          "aerial robotics"
+        ],
+        "f": "The Waterloo Aerial Robotics Group, which builds autonomous drones."
+      },
+      {
+        "a": "UW Orbital",
+        "t": 3,
+        "alt": [
+          "orbital"
+        ],
+        "f": "Student team designing a CubeSat satellite."
+      },
+      {
+        "a": "UW Blueprint",
+        "t": 3,
+        "alt": [
+          "blueprint"
+        ],
+        "f": "Students who build free software for nonprofits."
+      },
+      {
+        "a": "UW Robotics Team",
+        "t": 3,
+        "alt": [
+          "uwrt",
+          "robotics team"
+        ],
+        "f": "Design team that builds planetary-style rovers."
+      },
+      {
+        "a": "UWAFT",
+        "t": 3,
+        "alt": [
+          "alternative fuels team",
+          "waterloo alternative fuels team"
+        ],
+        "f": "The Alternative Fuels Team, which competes in EcoCAR-style vehicle challenges."
+      },
+      {
+        "a": "Concrete Toboggan Team",
+        "t": 3,
+        "alt": [
+          "concrete toboggan"
+        ],
+        "f": "Builds a toboggan with a concrete running surface — and races it."
+      },
+      {
+        "a": "Concrete Canoe Team",
+        "t": 3,
+        "alt": [
+          "concrete canoe"
+        ],
+        "f": "Builds a canoe out of concrete — and paddles it."
+      },
+      {
+        "a": "Arts Student Union",
+        "t": 3,
+        "alt": [
+          "asu"
+        ],
+        "f": "The student society for the Faculty of Arts."
+      },
+      {
+        "a": "Baja SAE",
+        "t": 3,
+        "alt": [
+          "baja",
+          "uw baja"
+        ],
+        "f": "Design team building an off-road vehicle for Baja SAE competitions."
+      },
+      {
+        "a": "Steel Bridge Design Team",
+        "t": 4,
+        "alt": [
+          "steel bridge"
+        ],
+        "f": "Designs and builds a scale steel bridge for competition."
+      },
+      {
+        "a": "UW Reality Labs",
+        "t": 4,
+        "alt": [
+          "reality labs",
+          "uwrl"
+        ],
+        "f": "Student team working on virtual and augmented reality projects."
+      },
+      {
+        "a": "iGEM",
+        "t": 4,
+        "alt": [
+          "waterloo igem",
+          "international genetically engineered machine"
+        ],
+        "f": "UW's synthetic-biology team for the iGEM competition."
+      },
+      {
+        "a": "WAT.ai",
+        "t": 4,
+        "alt": [
+          "watai"
+        ],
+        "f": "Student design team building artificial-intelligence projects."
+      },
+      {
+        "a": "UW VEX U Robotics Team",
+        "t": 4,
+        "alt": [
+          "vex u",
+          "vex"
+        ],
+        "f": "Builds robots for the university-level VEX U competition."
+      },
+      {
+        "a": "Engineers Without Borders",
+        "t": 4,
+        "alt": [
+          "ewb"
+        ],
+        "f": "The UW chapter of EWB Canada, which two UW grads founded in 2000."
+      },
+      {
+        "a": "EngPlay",
+        "t": 4,
+        "alt": [
+          "eng play",
+          "engineering play"
+        ],
+        "f": "Engineering students' theatre group that stages an annual play."
+      },
+      {
+        "a": "Engineering Jazz Band",
+        "t": 4,
+        "alt": [
+          "jazz band"
+        ],
+        "f": "Engineering students' big band."
+      },
+      {
+        "a": "Hacker Fab",
+        "t": 5,
+        "alt": [
+          "hackerfab"
+        ],
+        "f": "Student team building low-cost tools for making semiconductor chips."
+      },
+      {
+        "a": "UW BIOMOD Team",
+        "t": 5,
+        "alt": [
+          "biomod"
+        ],
+        "f": "Design team for the BIOMOD biomolecular design competition."
+      }
+    ]
+  },
+  {
+    "id": "people-traditions",
+    "cat": "people",
+    "kind": "vibe",
+    "prompt": "Name a UW tradition or piece of campus lore.",
+    "answers": [
+      {
+        "a": "The Pink Tie",
+        "t": 1,
+        "alt": [
+          "pink tie",
+          "pinky"
+        ],
+        "f": "An 85-foot pink tie went up on MC in 1968 to honour Math founder Ralph Stanton."
+      },
+      {
+        "a": "The TOOL",
+        "t": 1,
+        "alt": [
+          "tool",
+          "ridgid tool",
+          "giant wrench"
+        ],
+        "f": "Engineering's mascot: a 60-inch pipe wrench, first shown on October 5, 1968."
+      },
+      {
+        "a": "Geese",
+        "t": 1,
+        "alt": [
+          "goose",
+          "canada geese",
+          "mr goose",
+          "goose attacks"
+        ],
+        "f": "Canada geese are UW's unofficial mascot, notorious for hissing at students in nesting season."
+      },
+      {
+        "a": "Goose Watch map",
+        "t": 3,
+        "alt": [
+          "goose watch",
+          "goosewatch",
+          "goose map",
+          "waddleloo"
+        ],
+        "f": "Each spring UW posts a map of nesting geese so students can route around them."
+      },
+      {
+        "a": "Hard hats",
+        "t": 2,
+        "alt": [
+          "yellow hard hat",
+          "hard hat"
+        ],
+        "f": "Every engineering first-year gets a yellow hard hat at Orientation."
+      },
+      {
+        "a": "Iron Ring",
+        "t": 2,
+        "alt": [
+          "ring ceremony",
+          "calling of an engineer"
+        ],
+        "f": "Graduating engineers receive the Iron Ring, worn on the little finger of the working hand."
+      },
+      {
+        "a": "Purpling",
+        "t": 2,
+        "alt": [
+          "purple dye",
+          "dyeing purple",
+          "purple"
+        ],
+        "f": "Engineers dyeing themselves purple is an official EngSoc tradition."
+      },
+      {
+        "a": "Tie Guard",
+        "t": 2,
+        "alt": [],
+        "f": "Math students guard the Pink Tie around the clock during Orientation Week."
+      },
+      {
+        "a": "Tool Bearers",
+        "t": 2,
+        "alt": [
+          "tool bearer"
+        ],
+        "f": "The guardians of the TOOL; only Iron Ring holders may touch it barehanded."
+      },
+      {
+        "a": "King Warrior",
+        "t": 3,
+        "alt": [],
+        "f": "The Warriors' athletics mascot, who debuted at a basketball game in November 2001."
+      },
+      {
+        "a": "Pi Day",
+        "t": 3,
+        "alt": [],
+        "f": "March 14 is a celebration for UW Math students and alumni around the world."
+      },
+      {
+        "a": "TOOL stolen by U of T",
+        "t": 3,
+        "alt": [
+          "tool heist",
+          "stolen tool",
+          "tool theft"
+        ],
+        "f": "University of Toronto students stole the TOOL in 1982."
+      },
+      {
+        "a": "Porcellino",
+        "t": 3,
+        "alt": [
+          "the boar",
+          "boar statue",
+          "il porcellino"
+        ],
+        "f": "Arts' mascot is a replica of Florence's bronze boar; students rubbed its snout for luck."
+      },
+      {
+        "a": "The Big Banana",
+        "t": 3,
+        "alt": [
+          "big banana",
+          "banana"
+        ],
+        "f": "Environment's mascot — legend says a student found the costume in the trash in the 1970s."
+      },
+      {
+        "a": "Leather jackets",
+        "t": 3,
+        "alt": [
+          "leather jacket",
+          "eng jacket"
+        ],
+        "f": "Engineering leather jackets are an official EngSoc tradition."
+      },
+      {
+        "a": "Coveralls",
+        "t": 3,
+        "alt": [],
+        "f": "Decorated engineering coveralls are another official EngSoc tradition."
+      },
+      {
+        "a": "Bus Push",
+        "t": 3,
+        "alt": [],
+        "f": "Engineering students team up to push a bus — a listed Waterloo Engineering tradition."
+      },
+      {
+        "a": "Fourth-Year Prank Day",
+        "t": 4,
+        "alt": [
+          "prank day",
+          "4th year prank"
+        ],
+        "f": "A Waterloo Engineering tradition for students in their final year."
+      },
+      {
+        "a": "The Engineering Hymn",
+        "t": 4,
+        "alt": [
+          "engineers hymn",
+          "hymn",
+          "the hymn"
+        ],
+        "f": "'The Hymn' is one of EngSoc's official traditions."
+      },
+      {
+        "a": "Cobalt the dinosaur",
+        "t": 4,
+        "alt": [
+          "cobalt"
+        ],
+        "f": "Science's mascot since 2022, inspired by an albertosaurus skeleton."
+      },
+      {
+        "a": "Arriba the Amoeba",
+        "t": 5,
+        "alt": [
+          "arriba",
+          "amoeba"
+        ],
+        "f": "Science's old mascot from 1997 to 2019, before Cobalt took over."
+      },
+      {
+        "a": "AHSSIE the kangaroo",
+        "t": 4,
+        "alt": [
+          "ahssie",
+          "kangaroo"
+        ],
+        "f": "Health's kangaroo mascot, officially adopted in 2009."
+      },
+      {
+        "a": "Conrad the Cookie",
+        "t": 4,
+        "alt": [
+          "conrad cookie"
+        ],
+        "f": "Conrad Grebel University College's mascot is a cookie."
+      },
+      {
+        "a": "Toast Time",
+        "t": 4,
+        "alt": [
+          "toasty",
+          "toast"
+        ],
+        "f": "United College's tradition — and its mascot, Toast."
+      },
+      {
+        "a": "Reni the Moose",
+        "t": 4,
+        "alt": [
+          "reni",
+          "moose"
+        ],
+        "f": "Renison's mascot; its birthday is January 14, 1959, the college's charter date."
+      },
+      {
+        "a": "EngSoc crest",
+        "t": 5,
+        "alt": [
+          "engineering crest",
+          "crest"
+        ],
+        "f": "Designed in 1968 by Veikko Kuronen for a logo contest, and still unchanged."
+      }
+    ]
+  },
+  {
+    "id": "people-courses",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name a UW course code every student has heard of.",
+    "note": "Subject + number, e.g. \"CS 135\".",
+    "answers": [
+      {
+        "a": "CS 135",
+        "t": 1,
+        "alt": [
+          "designing functional programs"
+        ],
+        "f": "Designing Functional Programs — the Racket course that greets first-year CS students."
+      },
+      {
+        "a": "MATH 135",
+        "t": 1,
+        "alt": [
+          "algebra for honours mathematics"
+        ],
+        "f": "Algebra for Honours Mathematics — many first-years' first real proofs course."
+      },
+      {
+        "a": "MATH 137",
+        "t": 1,
+        "alt": [
+          "calculus 1 for honours mathematics"
+        ],
+        "f": "Calculus 1 for Honours Mathematics."
+      },
+      {
+        "a": "CS 136",
+        "t": 1,
+        "alt": [
+          "elementary algorithm design and data abstraction"
+        ],
+        "f": "Elementary Algorithm Design and Data Abstraction — where first-years switch to C."
+      },
+      {
+        "a": "CS 246",
+        "t": 1,
+        "alt": [
+          "object oriented software development"
+        ],
+        "f": "Object-Oriented Software Development in C++, capped by a big final project."
+      },
+      {
+        "a": "CS 241",
+        "t": 2,
+        "alt": [
+          "foundations of sequential programs"
+        ],
+        "f": "Foundations of Sequential Programs — students build an assembler and a compiler."
+      },
+      {
+        "a": "CS 240",
+        "t": 2,
+        "alt": [
+          "data structures and data management"
+        ],
+        "f": "Data Structures and Data Management."
+      },
+      {
+        "a": "MATH 136",
+        "t": 2,
+        "alt": [
+          "linear algebra 1 for honours mathematics"
+        ],
+        "f": "Linear Algebra 1 for Honours Mathematics."
+      },
+      {
+        "a": "MATH 138",
+        "t": 2,
+        "alt": [
+          "calculus 2 for honours mathematics"
+        ],
+        "f": "Calculus 2 for Honours Mathematics."
+      },
+      {
+        "a": "MATH 239",
+        "t": 2,
+        "alt": [
+          "introduction to combinatorics"
+        ],
+        "f": "Introduction to Combinatorics — counting and graph theory."
+      },
+      {
+        "a": "CS 341",
+        "t": 2,
+        "alt": [],
+        "f": "Algorithms — greedy, divide-and-conquer, dynamic programming and NP-completeness."
+      },
+      {
+        "a": "CS 350",
+        "t": 2,
+        "alt": [],
+        "f": "Operating Systems — infamous for its kernel-hacking assignments."
+      },
+      {
+        "a": "STAT 230",
+        "t": 2,
+        "alt": [],
+        "f": "Probability — a core second-year course for Math students."
+      },
+      {
+        "a": "ECON 101",
+        "t": 2,
+        "alt": [
+          "introduction to microeconomics"
+        ],
+        "f": "Introduction to Microeconomics — a staple elective across faculties."
+      },
+      {
+        "a": "PD 1",
+        "t": 2,
+        "alt": [
+          "career fundamentals"
+        ],
+        "f": "Career Fundamentals — the first professional development course for many co-op students."
+      },
+      {
+        "a": "CS 245",
+        "t": 3,
+        "alt": [
+          "logic and computation"
+        ],
+        "f": "Logic and Computation."
+      },
+      {
+        "a": "CS 251",
+        "t": 3,
+        "alt": [
+          "computer organization and design"
+        ],
+        "f": "Computer Organization and Design."
+      },
+      {
+        "a": "CS 145",
+        "t": 3,
+        "alt": [],
+        "f": "Designing Functional Programs (Advanced Level) — the enriched version of CS 135."
+      },
+      {
+        "a": "CS 146",
+        "t": 3,
+        "alt": [],
+        "f": "Elementary Algorithm Design and Data Abstraction (Advanced Level)."
+      },
+      {
+        "a": "CS 115",
+        "t": 3,
+        "alt": [],
+        "f": "Introduction to Computer Science 1 — the intro CS course for non-CS majors."
+      },
+      {
+        "a": "CS 343",
+        "t": 3,
+        "alt": [
+          "concurrent and parallel programming"
+        ],
+        "f": "Concurrent and Parallel Programming."
+      },
+      {
+        "a": "CS 348",
+        "t": 3,
+        "alt": [
+          "introduction to database management"
+        ],
+        "f": "Introduction to Database Management."
+      },
+      {
+        "a": "CS 452",
+        "t": 3,
+        "alt": [
+          "real time programming",
+          "trains course"
+        ],
+        "f": "Real-time Programming — the legendary 'trains' course run on a model railway."
+      },
+      {
+        "a": "STAT 231",
+        "t": 3,
+        "alt": [],
+        "f": "Statistics — STAT 230's second-year companion."
+      },
+      {
+        "a": "ECON 102",
+        "t": 3,
+        "alt": [
+          "introduction to macroeconomics"
+        ],
+        "f": "Introduction to Macroeconomics."
+      },
+      {
+        "a": "PSYCH 101",
+        "t": 3,
+        "alt": [
+          "introductory psychology"
+        ],
+        "f": "Introductory Psychology — a popular elective."
+      },
+      {
+        "a": "MATH 117",
+        "t": 3,
+        "alt": [
+          "calculus 1 for engineering"
+        ],
+        "f": "Calculus 1 for Engineering."
+      },
+      {
+        "a": "MATH 115",
+        "t": 3,
+        "alt": [
+          "linear algebra for engineering"
+        ],
+        "f": "Linear Algebra for Engineering."
+      },
+      {
+        "a": "ECE 150",
+        "t": 3,
+        "alt": [
+          "fundamentals of programming"
+        ],
+        "f": "Fundamentals of Programming — first-year programming for ECE students."
+      },
+      {
+        "a": "CO 250",
+        "t": 3,
+        "alt": [
+          "introduction to optimization"
+        ],
+        "f": "Introduction to Optimization — linear programming and friends."
+      },
+      {
+        "a": "CS 444",
+        "t": 4,
+        "alt": [
+          "compiler construction"
+        ],
+        "f": "Compiler Construction — teams build a compiler for Joos, a Java subset."
+      },
+      {
+        "a": "CS 488",
+        "t": 4,
+        "alt": [
+          "introduction to computer graphics"
+        ],
+        "f": "Introduction to Computer Graphics — students write their own ray tracer."
+      },
+      {
+        "a": "CS 349",
+        "t": 4,
+        "alt": [],
+        "f": "User Interfaces."
+      },
+      {
+        "a": "CS 370",
+        "t": 4,
+        "alt": [
+          "numerical computation"
+        ],
+        "f": "Numerical Computation."
+      },
+      {
+        "a": "CS 486",
+        "t": 4,
+        "alt": [],
+        "f": "Introduction to Artificial Intelligence."
+      },
+      {
+        "a": "CS 456",
+        "t": 4,
+        "alt": [],
+        "f": "Computer Networks."
+      },
+      {
+        "a": "CS 116",
+        "t": 4,
+        "alt": [],
+        "f": "Introduction to Computer Science 2, the follow-up to CS 115."
+      },
+      {
+        "a": "MATH 145",
+        "t": 4,
+        "alt": [],
+        "f": "Algebra (Advanced Level) — the enriched MATH 135."
+      },
+      {
+        "a": "MATH 147",
+        "t": 4,
+        "alt": [],
+        "f": "Calculus 1 (Advanced Level) — the enriched MATH 137."
+      },
+      {
+        "a": "MATH 235",
+        "t": 4,
+        "alt": [],
+        "f": "Linear Algebra 2 for Honours Mathematics."
+      },
+      {
+        "a": "MATH 237",
+        "t": 4,
+        "alt": [],
+        "f": "Calculus 3 for Honours Mathematics."
+      },
+      {
+        "a": "ENGL 109",
+        "t": 4,
+        "alt": [
+          "introduction to academic writing"
+        ],
+        "f": "Introduction to Academic Writing."
+      },
+      {
+        "a": "SCI 238",
+        "t": 4,
+        "alt": [
+          "introductory astronomy"
+        ],
+        "f": "Introductory Astronomy — a well-known elective for non-science students."
+      },
+      {
+        "a": "AFM 101",
+        "t": 4,
+        "alt": [
+          "introduction to financial accounting"
+        ],
+        "f": "Introduction to Financial Accounting."
+      },
+      {
+        "a": "ECE 105",
+        "t": 4,
+        "alt": [
+          "classical mechanics"
+        ],
+        "f": "Classical Mechanics — first-year physics for ECE students."
+      },
+      {
+        "a": "WKRPT 200",
+        "t": 5,
+        "alt": [],
+        "f": "The work-term report course that turns a co-op term into a written report."
+      },
+      {
+        "a": "SE 101",
+        "t": 5,
+        "alt": [],
+        "f": "Introduction to Methods of Software Engineering — software engineering students' first SE course."
+      },
+      {
+        "a": "PD 11",
+        "t": 5,
+        "alt": [],
+        "f": "Processes for Technical Report Writing."
+      }
+    ]
+  },
+  {
+    "id": "people-eng-programs",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name an undergraduate engineering program at UW.",
+    "note": "Architecture counts — it's in the Faculty of Engineering.",
+    "answers": [
+      {
+        "a": "Software Engineering",
+        "t": 1,
+        "alt": [
+          "software",
+          "se",
+          "soft eng"
+        ],
+        "f": "Run jointly by Engineering and Math; graduates earn a Bachelor of Software Engineering."
+      },
+      {
+        "a": "Mechanical Engineering",
+        "t": 1,
+        "alt": [
+          "mechanical",
+          "mech",
+          "mech eng"
+        ],
+        "f": "Taught by the Department of Mechanical & Mechatronics Engineering."
+      },
+      {
+        "a": "Computer Engineering",
+        "t": 1,
+        "alt": [
+          "computer",
+          "ce",
+          "comp eng"
+        ],
+        "f": "Computer hardware and software, run by Electrical & Computer Engineering."
+      },
+      {
+        "a": "Mechatronics Engineering",
+        "t": 2,
+        "alt": [
+          "mechatronics",
+          "tron",
+          "tronnies"
+        ],
+        "f": "Mechanical, electrical and software engineering rolled into one."
+      },
+      {
+        "a": "Electrical Engineering",
+        "t": 2,
+        "alt": [
+          "electrical",
+          "ee",
+          "elec"
+        ],
+        "f": "Run by Electrical & Computer Engineering, alongside computer engineering."
+      },
+      {
+        "a": "Systems Design Engineering",
+        "t": 2,
+        "alt": [
+          "systems design",
+          "syde"
+        ],
+        "f": "Known as SYDE: an interdisciplinary, design-first program."
+      },
+      {
+        "a": "Civil Engineering",
+        "t": 2,
+        "alt": [
+          "civil",
+          "civ"
+        ],
+        "f": "Structures, transportation and water — and home of the concrete toboggan."
+      },
+      {
+        "a": "Chemical Engineering",
+        "t": 2,
+        "alt": [
+          "chemical",
+          "chem eng",
+          "chem"
+        ],
+        "f": "Process, materials and energy engineering."
+      },
+      {
+        "a": "Biomedical Engineering",
+        "t": 3,
+        "alt": [
+          "biomedical",
+          "bme",
+          "biomed"
+        ],
+        "f": "Engineering applied to medicine and the human body."
+      },
+      {
+        "a": "Nanotechnology Engineering",
+        "t": 3,
+        "alt": [
+          "nanotechnology",
+          "nano",
+          "nano eng"
+        ],
+        "f": "Engineering at the nanoscale, from new materials to tiny devices."
+      },
+      {
+        "a": "Management Engineering",
+        "t": 3,
+        "alt": [
+          "management",
+          "msci",
+          "mgmt eng"
+        ],
+        "f": "Engineering combined with operations research and management science."
+      },
+      {
+        "a": "Environmental Engineering",
+        "t": 3,
+        "alt": [
+          "environmental",
+          "env eng"
+        ],
+        "f": "Water, air and soil — engineering for the environment."
+      },
+      {
+        "a": "Architecture",
+        "t": 4,
+        "alt": [
+          "arch",
+          "school of architecture"
+        ],
+        "f": "Taught at UW's School of Architecture in Cambridge, Ontario, on the Grand River."
+      },
+      {
+        "a": "Architectural Engineering",
+        "t": 4,
+        "alt": [
+          "architectural",
+          "arch eng",
+          "ae"
+        ],
+        "f": "Focuses on the design and systems of buildings."
+      },
+      {
+        "a": "Geological Engineering",
+        "t": 5,
+        "alt": [
+          "geological",
+          "geo eng",
+          "geoe"
+        ],
+        "f": "Combines engineering with earth sciences."
+      }
+    ]
+  },
+  {
+    "id": "people-math-programs",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name a major or program in UW's Faculty of Mathematics.",
+    "note": "Majors, double degrees and specializations count.",
+    "answers": [
+      {
+        "a": "Computer Science",
+        "t": 1,
+        "alt": [
+          "cs",
+          "comp sci",
+          "bcs"
+        ],
+        "f": "The Cheriton School's flagship program; students can earn a BCS or a BMath."
+      },
+      {
+        "a": "Actuarial Science",
+        "t": 1,
+        "alt": [
+          "actsci",
+          "act sci",
+          "actuarial"
+        ],
+        "f": "Risk and insurance mathematics — and a famously demanding exam path."
+      },
+      {
+        "a": "Statistics",
+        "t": 2,
+        "alt": [
+          "stats",
+          "stat"
+        ],
+        "f": "A major in its own right, with biostatistics and data science close cousins."
+      },
+      {
+        "a": "Pure Mathematics",
+        "t": 2,
+        "alt": [
+          "pure math",
+          "pmath"
+        ],
+        "f": "Algebra, analysis and number theory — the PMATH courses."
+      },
+      {
+        "a": "Applied Mathematics",
+        "t": 2,
+        "alt": [
+          "applied math",
+          "amath"
+        ],
+        "f": "Modelling, differential equations and scientific computing."
+      },
+      {
+        "a": "Combinatorics and Optimization",
+        "t": 2,
+        "alt": [
+          "c and o",
+          "co",
+          "combinatorics",
+          "cando"
+        ],
+        "f": "Taught by UW's own C&O department, which W. T. Tutte helped found."
+      },
+      {
+        "a": "Data Science",
+        "t": 2,
+        "alt": [
+          "datasci"
+        ],
+        "f": "Offered as both a BCS and a BMath with Statistics."
+      },
+      {
+        "a": "Math/Business Administration",
+        "t": 2,
+        "alt": [
+          "math bba",
+          "mathbba",
+          "business administration and mathematics"
+        ],
+        "f": "Double degree: a BBA from Laurier plus a BMath from Waterloo."
+      },
+      {
+        "a": "CS/Business Administration",
+        "t": 2,
+        "alt": [
+          "cs bba",
+          "csbba",
+          "business administration and computer science"
+        ],
+        "f": "Double degree: a BBA from Laurier plus a BCS from Waterloo."
+      },
+      {
+        "a": "Computing & Financial Management",
+        "t": 2,
+        "alt": [
+          "cfm"
+        ],
+        "f": "Co-op-only program that earns its own degree, the BCFM."
+      },
+      {
+        "a": "Software Engineering",
+        "t": 3,
+        "alt": [
+          "se",
+          "software"
+        ],
+        "f": "Run jointly with Engineering, leading to a Bachelor of Software Engineering."
+      },
+      {
+        "a": "Mathematical Finance",
+        "t": 3,
+        "alt": [
+          "math finance",
+          "mathfin"
+        ],
+        "f": "Math-heavy finance: derivatives, stochastic models and risk."
+      },
+      {
+        "a": "Mathematical Physics",
+        "t": 3,
+        "alt": [
+          "math physics",
+          "math phys"
+        ],
+        "f": "Applied Math's bridge to physics."
+      },
+      {
+        "a": "Mathematical Economics",
+        "t": 3,
+        "alt": [
+          "math econ"
+        ],
+        "f": "Economics with a heavy dose of math."
+      },
+      {
+        "a": "Computational Mathematics",
+        "t": 3,
+        "alt": [
+          "comp math",
+          "computational math"
+        ],
+        "f": "Blends math and computing across several departments."
+      },
+      {
+        "a": "Math/CPA",
+        "t": 3,
+        "alt": [
+          "math cpa",
+          "chartered professional accountancy"
+        ],
+        "f": "Co-op-only Mathematics/Chartered Professional Accountancy program."
+      },
+      {
+        "a": "Math/FARM",
+        "t": 3,
+        "alt": [
+          "farm",
+          "math farm",
+          "financial analysis and risk management"
+        ],
+        "f": "Mathematics/Financial Analysis and Risk Management."
+      },
+      {
+        "a": "Biostatistics",
+        "t": 4,
+        "alt": [
+          "biostats"
+        ],
+        "f": "Statistics applied to health and life sciences."
+      },
+      {
+        "a": "Information Technology Management",
+        "t": 4,
+        "alt": [
+          "itm"
+        ],
+        "f": "Mixes math, computing and business management."
+      },
+      {
+        "a": "Mathematical Optimization",
+        "t": 4,
+        "alt": [
+          "optimization"
+        ],
+        "f": "A major from the Combinatorics & Optimization department."
+      },
+      {
+        "a": "Mathematical Studies",
+        "t": 4,
+        "alt": [
+          "math studies"
+        ],
+        "f": "A flexible math degree, with an optional business specialization."
+      },
+      {
+        "a": "Mathematics/Teaching",
+        "t": 4,
+        "alt": [
+          "math teaching"
+        ],
+        "f": "Co-op-only program for future math teachers."
+      },
+      {
+        "a": "Applied Math w/ Scientific Computing",
+        "t": 4,
+        "alt": [
+          "scientific computing",
+          "applied mathematics with scientific computing"
+        ],
+        "f": "Applied Math with a focus on numerical computing."
+      },
+      {
+        "a": "Bioinformatics",
+        "t": 5,
+        "alt": [],
+        "f": "A Computer Science specialization at the intersection of CS and biology."
+      },
+      {
+        "a": "Computational Fine Art",
+        "t": 5,
+        "alt": [],
+        "f": "Yes, it's real: a Computer Science specialization blending code and art."
+      }
+    ]
+  },
+  {
+    "id": "people-rivals",
+    "cat": "people",
+    "kind": "vibe",
+    "prompt": "Name a university UW students compare theirs to.",
+    "answers": [
+      {
+        "a": "University of Toronto",
+        "t": 1,
+        "alt": [
+          "uoft",
+          "u of t",
+          "toronto",
+          "uoft engineering"
+        ],
+        "f": "U of T students stole Waterloo Engineering's TOOL in 1982."
+      },
+      {
+        "a": "Wilfrid Laurier",
+        "t": 1,
+        "alt": [
+          "laurier",
+          "wlu",
+          "wilfrid laurier university"
+        ],
+        "f": "UW's next-door neighbour, just down University Avenue."
+      },
+      {
+        "a": "Western University",
+        "t": 2,
+        "alt": [
+          "western",
+          "uwo",
+          "western ontario"
+        ],
+        "f": "London, Ontario's university, known for purple and a huge Homecoming."
+      },
+      {
+        "a": "McMaster University",
+        "t": 2,
+        "alt": [
+          "mcmaster",
+          "mac"
+        ],
+        "f": "Hamilton's university, home of the Marauders."
+      },
+      {
+        "a": "Queen's University",
+        "t": 2,
+        "alt": [
+          "queens"
+        ],
+        "f": "Kingston's university, whose engineers also dye themselves purple."
+      },
+      {
+        "a": "MIT",
+        "t": 2,
+        "alt": [
+          "massachusetts institute of technology"
+        ],
+        "f": "UW often gets called 'the MIT of the North'."
+      },
+      {
+        "a": "Stanford",
+        "t": 3,
+        "alt": [
+          "stanford university"
+        ],
+        "f": "The Palo Alto university at the heart of Silicon Valley."
+      },
+      {
+        "a": "UBC",
+        "t": 3,
+        "alt": [
+          "university of british columbia"
+        ],
+        "f": "Vancouver's big research university."
+      },
+      {
+        "a": "McGill",
+        "t": 3,
+        "alt": [
+          "mcgill university"
+        ],
+        "f": "Montreal university founded in 1821."
+      },
+      {
+        "a": "Carnegie Mellon",
+        "t": 3,
+        "alt": [
+          "cmu",
+          "carnegie mellon university"
+        ],
+        "f": "Pittsburgh university with a top-ranked computer science school."
+      },
+      {
+        "a": "UC Berkeley",
+        "t": 3,
+        "alt": [
+          "berkeley",
+          "cal"
+        ],
+        "f": "Where UW alum Matei Zaharia created Apache Spark."
+      },
+      {
+        "a": "University of Guelph",
+        "t": 3,
+        "alt": [
+          "guelph",
+          "uoguelph"
+        ],
+        "f": "A short drive east of Waterloo."
+      },
+      {
+        "a": "Conestoga College",
+        "t": 3,
+        "alt": [
+          "conestoga"
+        ],
+        "f": "The college with campuses across Waterloo Region."
+      },
+      {
+        "a": "Harvard",
+        "t": 4,
+        "alt": [
+          "harvard university"
+        ],
+        "f": "America's oldest university, founded in 1636."
+      },
+      {
+        "a": "Toronto Metropolitan University",
+        "t": 4,
+        "alt": [
+          "tmu",
+          "ryerson"
+        ],
+        "f": "Toronto university known as Ryerson until 2022."
+      },
+      {
+        "a": "York University",
+        "t": 4,
+        "alt": [
+          "york"
+        ],
+        "f": "Toronto's York University, home of the Lions."
+      },
+      {
+        "a": "University of Ottawa",
+        "t": 4,
+        "alt": [
+          "uottawa",
+          "ottawa"
+        ],
+        "f": "Bills itself as the world's largest bilingual English–French university."
+      },
+      {
+        "a": "Carleton University",
+        "t": 4,
+        "alt": [
+          "carleton"
+        ],
+        "f": "Ottawa university beside the Rideau Canal."
+      },
+      {
+        "a": "Georgia Tech",
+        "t": 4,
+        "alt": [
+          "georgia institute of technology"
+        ],
+        "f": "Atlanta's big engineering school."
+      },
+      {
+        "a": "Oxford",
+        "t": 4,
+        "alt": [
+          "university of oxford"
+        ],
+        "f": "UW once helped computerize its namesake dictionary, the Oxford English Dictionary."
+      },
+      {
+        "a": "Caltech",
+        "t": 5,
+        "alt": [
+          "california institute of technology"
+        ],
+        "f": "Pasadena's tiny science and engineering powerhouse."
+      },
+      {
+        "a": "University of Cambridge",
+        "t": 5,
+        "alt": [
+          "cambridge"
+        ],
+        "f": "Not to be confused with Cambridge, Ontario, home of UW's School of Architecture."
+      }
+    ]
+  },
+  {
+    "id": "people-inventions",
+    "cat": "people",
+    "kind": "fact",
+    "prompt": "Name something invented or developed at UW or by UW people.",
+    "note": "Alumni and faculty count, even if they built it elsewhere.",
+    "answers": [
+      {
+        "a": "BlackBerry",
+        "t": 1,
+        "alt": [
+          "blackberry phone",
+          "rim"
+        ],
+        "f": "Built by Research In Motion, founded in Waterloo by UW EE student Mike Lazaridis."
+      },
+      {
+        "a": "Ethereum",
+        "t": 1,
+        "alt": [
+          "eth"
+        ],
+        "f": "Vitalik Buterin left UW computer science in 2014 to build it."
+      },
+      {
+        "a": "Maple",
+        "t": 2,
+        "alt": [
+          "maplesoft",
+          "waterloo maple"
+        ],
+        "f": "Computer algebra system created at UW in 1980 by Keith Geddes and Gaston Gonnet."
+      },
+      {
+        "a": "WATFOR",
+        "t": 2,
+        "alt": [
+          "waterloo fortran"
+        ],
+        "f": "Fast Fortran compiler written in 1965 by four UW students."
+      },
+      {
+        "a": "PHP",
+        "t": 2,
+        "alt": [],
+        "f": "Created by Rasmus Lerdorf, a UW systems design engineering grad."
+      },
+      {
+        "a": "Pebble smartwatch",
+        "t": 2,
+        "alt": [
+          "pebble",
+          "pebble watch"
+        ],
+        "f": "From UW grad Eric Migicovsky's company; it set Kickstarter funding records."
+      },
+      {
+        "a": "Kik Messenger",
+        "t": 2,
+        "alt": [
+          "kik"
+        ],
+        "f": "Messaging app created by UW students in 2009."
+      },
+      {
+        "a": "QNX",
+        "t": 2,
+        "alt": [
+          "qnx os"
+        ],
+        "f": "Real-time operating system created by UW students Dan Dodge and Gordon Bell."
+      },
+      {
+        "a": "Co-op program",
+        "t": 2,
+        "alt": [
+          "co op",
+          "coop",
+          "co operative education"
+        ],
+        "f": "UW opened in 1957 with co-operative education at its core."
+      },
+      {
+        "a": "WATFIV",
+        "t": 3,
+        "alt": [
+          "watfor 5"
+        ],
+        "f": "WATFOR's successor; its authors won the 1972 Grace Murray Hopper Award."
+      },
+      {
+        "a": "Watcom C/C++",
+        "t": 3,
+        "alt": [
+          "watcom",
+          "watcom compiler",
+          "open watcom"
+        ],
+        "f": "Compilers from UW spin-off Watcom; id Software built DOOM with Watcom C."
+      },
+      {
+        "a": "Digital Oxford English Dictionary",
+        "t": 3,
+        "alt": [
+          "oed",
+          "new oed",
+          "oxford english dictionary"
+        ],
+        "f": "UW's 1980s project computerized the OED and spawned OpenText."
+      },
+      {
+        "a": "Apache Spark",
+        "t": 3,
+        "alt": [
+          "spark"
+        ],
+        "f": "Created at Berkeley by UW CS grad Matei Zaharia."
+      },
+      {
+        "a": "Myo armband",
+        "t": 3,
+        "alt": [
+          "myo"
+        ],
+        "f": "Gesture-control armband from Thalmic Labs, founded by UW mechatronics grads."
+      },
+      {
+        "a": "Euclid contest",
+        "t": 3,
+        "alt": [
+          "euclid",
+          "euclid math contest"
+        ],
+        "f": "Senior high-school math contest run by UW's CEMC."
+      },
+      {
+        "a": "Brightspace",
+        "t": 3,
+        "alt": [
+          "d2l",
+          "learn"
+        ],
+        "f": "D2L's learning platform, founded by a UW student; it powers UW's LEARN."
+      },
+      {
+        "a": "Prodigy math game",
+        "t": 3,
+        "alt": [
+          "prodigy"
+        ],
+        "f": "Kids' math game created by UW engineering grads Rohan Mahimker and Alex Peters."
+      },
+      {
+        "a": "Focals smart glasses",
+        "t": 4,
+        "alt": [
+          "focals"
+        ],
+        "f": "Smart glasses from North, the company formerly called Thalmic Labs."
+      },
+      {
+        "a": "WATBOL",
+        "t": 4,
+        "alt": [],
+        "f": "UW's COBOL compiler, built for co-op data-processing courses."
+      },
+      {
+        "a": "Waterloo Pascal",
+        "t": 4,
+        "alt": [],
+        "f": "A 1973 Pascal teaching compiler from UW's Computer Systems Group."
+      },
+      {
+        "a": "Canadian Computing Competition",
+        "t": 4,
+        "alt": [
+          "ccc"
+        ],
+        "f": "Canada's high-school programming contest, run by UW's CEMC."
+      },
+      {
+        "a": "MQV key agreement",
+        "t": 4,
+        "alt": [
+          "mqv",
+          "menezes qu vanstone"
+        ],
+        "f": "Cryptographic protocol co-designed by UW's Alfred Menezes and Scott Vanstone."
+      },
+      {
+        "a": "RAID",
+        "t": 4,
+        "alt": [
+          "redundant array of inexpensive disks"
+        ],
+        "f": "Defined in a 1988 Berkeley paper co-written by UW alum Garth Gibson."
+      },
+      {
+        "a": "The lasso",
+        "t": 4,
+        "alt": [
+          "lasso",
+          "lasso regression"
+        ],
+        "f": "Statistical method introduced in 1996 by UW math grad Robert Tibshirani."
+      },
+      {
+        "a": "Off-the-Record Messaging",
+        "t": 4,
+        "alt": [
+          "otr",
+          "off the record"
+        ],
+        "f": "Encrypted chat protocol co-created by UW professor Ian Goldberg."
+      },
+      {
+        "a": "BufferBox lockers",
+        "t": 4,
+        "alt": [
+          "bufferbox"
+        ],
+        "f": "Parcel-pickup lockers from UW grads; Google bought the startup in 2012."
+      },
+      {
+        "a": "Duff's device",
+        "t": 5,
+        "alt": [
+          "duffs device"
+        ],
+        "f": "A famously odd C loop-unrolling trick by UW alum Tom Duff."
+      },
+      {
+        "a": "Particle systems",
+        "t": 5,
+        "alt": [
+          "particle system"
+        ],
+        "f": "Graphics technique pioneered by UW alum William Reeves for 'Star Trek II'."
+      },
+      {
+        "a": "Dynamic Markov compression",
+        "t": 5,
+        "alt": [
+          "dmc"
+        ],
+        "f": "Data-compression algorithm co-invented by UW's Gordon Cormack."
+      }
+    ]
+  }
+]

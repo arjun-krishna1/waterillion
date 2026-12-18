@@ -1,0 +1,50 @@
+// Food expansion pack guess test. Run: node critique/guess-x-food.mjs
+// "guess|expect": expect = substring of the accepted answer's `a` ("/" = alternatives),
+// "X" = must be rejected, "N" = must be rejected AND hit this prompt's nope.
+import { readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { matchAnswer, normalize } from '../js/engine.js';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const prompts = JSON.parse(readFileSync(join(ROOT, 'data/packs/x-food.json'), 'utf8'));
+
+const G = {
+  'food-cnd-menu': ['coffee|Coffee', 'cheap coffee|Coffee', 'cofee|Coffee', 'donuts|Donuts', 'donut|Donuts', 'doughnuts|Donuts', 'samosa|Samosas', 'samosas|Samosas', 'samosaa|Samosas', 'patty|Jamaican', 'patties|Jamaican', 'jamaican patties|Jamaican', 'beef patty|Jamaican', 'chili|Chili', 'chilli|Chili', 'chili friday|Chili', 'soup|Soup', 'soup of the day|Soup', 'mac and cheese|Mac', 'mac n cheese|Mac', 'macaroni|Mac', 'sandwich|Sandwiches', 'sandwiches|Sandwiches', 'sushi|Sushi', 'muffin|Muffins', 'chips|Chips', 'chocolate bar|Chips', 'snacks|Chips', 'pop|Pop', 'coke|Pop', 'water|Pop', 'tea|Tea', 'hot chocolate|Hot chocolate', 'bagel|Baked', 'cookies|Baked', 'pastries|Baked', 'garlic bread|Garlic', 'garlic knots|Garlic', 'garlic bread stix|Garlic', 'hot food|Hot entrees', 'potato bacon soup|Potato', 'creamy potato with bacon|Potato', 'ice cream|Ice cream', 'clam chowder|Clam', 'chowder|Clam', 'chicken stew|Chicken stew', 'stew|Chicken stew', 'c&d|N', 'cnd|N', 'double double|N', 'shawarma|N', 'cake shake|N', 'exam bank|N', 'beer|N', 'lazeez|X', 'pizza|X', 'steak|X', 'pho|X'],
+  'food-st-jacobs': ['apple fritters|Fritter', 'fritters|Fritter', 'fritter|Fritter', 'summer sausage|Summer', 'sausage|Summer', 'maple syrup|Maple', 'syrup|Maple', 'horse and buggy|Horse', 'buggies|Horse', 'horses|Horse', 'produce|produce', 'vegetables|produce', 'apples|produce', 'strawberries|produce', 'mennonites|Mennonite', 'amish|Mennonite', 'old order mennonites|Mennonite', 'farmers|Vendors', 'vendors|Vendors', 'tourists|Crowds', 'crowds|Crowds', 'cheese|Cheese', 'cheese curds|Cheese', 'pretzels|Pretzel', 'bread|Baked', 'baked goods|Baked', 'pie|Pies', 'shoofly pie|Pies', 'jam|Jams', 'honey|Honey', 'meat|Meat', 'eggs|Eggs', 'flowers|Flowers', 'outlet mall|Outlet', 'outlets|Outlet', 'steam train|Waterloo Central', 'the train|Waterloo Central', 'cows|Livestock', 'petting zoo|Livestock', 'corn|Sweet corn', 'antiques|Antique', 'quilts|Quilt', 'crafts|Quilt', 'butter tarts|Butter tart', 'apple butter|Apple butter', 'pickles|Pickles', 'sauerkraut|Pickles', 'food court|Food stalls', 'tacos|Food stalls', 'coffee|Coffee', 'apple cider|Coffee', 'tomatoes|Heirloom', 'wagon ride|Wagon', 'dog treats|Dog', 'portuguese tart|Pastel', 'egg tarts|Pastel', 'alpaca socks|Alpaca', 'bifana|Bifana', 'fire|N', 'costco|N', 'oktoberfest|N', 'bubble tea|N', 'ion|N', 'iphone|X', 'sushi|X', 'textbooks|X'],
+  'food-local-brands': ['schneiders|Schneiders', 'schneider|Schneiders', 'schnieders|Schneiders', 'red hots|Schneiders', 'seagram|Seagram', 'seagrams|Seagram', 'seagram distillery|Seagram', 'seagrams ginger ale|Seagram', 'dare|Dare', 'dare cookies|Dare', 'bear paws|Dare', 'whippets|Dare', 'brick brewing|Waterloo Brewing', 'laker|Waterloo Brewing', 'waterloo brewing|Waterloo Brewing', 'zehrs|N', 'pillers|Piller', 'piller\'s|Piller', 'shawarma plus|Shawerma', 'sweet dreams|Sweet Dreams', 'martins|Martin', 'martins apple chips|Martin', 'conestoga meats|Conestoga', 'jantzi|Jantzi', 'wellesley cider|Jantzi', 'kitchen kuttings|X', 'lazeez|N', 'labatt|N', 'sleeman|N', 'canada dry|N', 'kraft|X', 'oktoberfest|X', 'seagram stadium|X', 'tim hortons|X', 'coca cola|X', 'blackberry|X', 'mcdonalds|X'],
+  'food-coop-snacks': ['ketchup chips|Ketchup', 'ketchup|Ketchup', 'lays ketchup|Ketchup', 'all dressed|All Dressed', 'all dressed chips|All Dressed', 'chips|All Dressed', 'coffee crisp|Coffee Crisp', 'coffe crisp|Coffee Crisp', 'maple syrup|Maple syrup', 'maple|Maple syrup', 'smarties|Smarties', 'kinder egg|Kinder', 'kinder surprise|Kinder', 'kd|Kraft', 'kraft dinner|Kraft', 'caramilk|Caramilk', 'aero|Aero', 'tims coffee|Tim Hortons', 'butter tarts|Butter', 'nanaimo bars|Nanaimo', 'cheezies|Cheezies', 'mr big|Mr. Big', 'crispy crunch|Crispy', 'wunderbar|Wunderbar', 'big turk|Big Turk', 'swedish berries|Swedish', 'fuzzy peaches|Fuzzy', 'maple cookies|Maple cookies', 'maple leaf cookies|Maple cookies', 'miss vickies|Vickie', 'hickory sticks|Hickory', 'old dutch|Old Dutch', 'poutine|Poutine', 'montreal bagels|Montreal', 'shreddies|Shreddies', 'pc chips|President', 'bear paws|Dare', 'laura secord|Laura', 'rockets|Rockets', 'maple taffy|taffy', 'swiss chalet sauce|Swiss', 'jos louis|Jos', 'joe louis|Jos', 'eat more|Eat-More', 'timbits|N', 'bagged milk|N', 'oreos|N', 'beer|N', 'leafs|N', 'garlic sauce|N', 'lazeez|N', 'hamburger|X', 'pizza|X', 'sushi|X'],
+  'food-groceries': ['zehrs|Zehrs', 'zehr\'s|Zehrs', 'zehrz|Zehrs', 't&t|T&T', 't and t|T&T', 'tnt|T&T', 'asian supermarket|T&T', 'walmart|Walmart', 'sobeys|Sobeys', 'costco|Costco', 'farah|Farah', 'farah foods|Farah', 'food basics|Food Basics', 'no frills|No Frills', 'nofrills|No Frills', 'kitchener market|Kitchener', 'shoppers|Shoppers', 'shoppers drug mart|Shoppers', 'dollarama|Dollarama', 'dollar store|Dollarama', 'bulk barn|Bulk', 'st jacobs|St. Jacobs', 'st jacobs market|St. Jacobs', 'farmers market|St. Jacobs', 'flock stop|Flock', 'instacart|delivery', 'uber eats|delivery', 'new city|X', 'valumart|X', 'valu mart|X', 'uw farmers market|UW Farmers', 'university convenience|University Convenience', 'martins orchard market|X', 'loblaws|N', 'trader joes|N', 'parents|N', 'c&d|N', 'lazeez|N', 'whole foods|X', 'ikea|X', 'best buy|X'],
+};
+
+
+// Round-3 editor xA: adversarial guesses added in the final edit.
+const EXTRA_XA = {
+  'food-cnd-menu': ['cofee|Coffee', 'doughnut|Donuts', 'beef patty|Jamaican', 'veggie samosa|Samosas', 'chilli friday|Chili', 'soup of the day|Soup', 'kd|Mac', 'sub|Sandwiches', 'california roll|Sushi', 'blueberry muffin|Muffins', 'granola bar|Chips', 'coke|Pop', 'green tea|Tea', 'hot cocoa|Hot chocolate', 'croissant|Baked', 'garlic knots|Garlic', 'hot meal|Hot entrees', 'potato soup|Potato', 'popsicle|Ice cream', 'chowder|Clam', 'stew|Chicken stew', 'double double|N', 'cake shake|N', 'beer|N', 'shawarma|N', 'pizza|X', 'iphone|X'],
+  'food-st-jacobs': ['fritter co|fritters', 'mennonite sausage|sausage', 'maple taffy|Maple', 'buggies|Horse', 'peaches|produce', 'old order mennonites|Mennonites', 'stalls|Vendors', 'tourists|Crowds', 'cheese curds|Cheese', 'soft pretzel|Pretzels', 'sticky buns|Baked', 'shoofly pie|Pies', 'preserves|Jams', 'honeycomb|Honey', 'smoked meat|Meat', 'brown eggs|Eggs', 'hanging baskets|Flowers', 'st jacobs outlets|Outlet', 'steam train|Railway', 'petting zoo|Livestock', 'corn on the cob|corn', 'vintage|Antiques', 'quilt|Quilts', 'buttertart|Butter tarts', 'sauerkraut|Pickles', 'tacos|Food stalls', 'apple cider|Coffee', 'heirloom tomato|tomatoes', 'hayride|Wagon', 'dog treats|Dog', 'portuguese tart|nata', 'bifanas|Bifana', 'alpaca|Alpaca', 'fire|N', 'costco|N', 'oktoberfest|N', 'boba|N', 'grt|N', 'iphone|X'],
+  'food-local-brands': ['schneider|Schneiders', 'juicy jumbos|Schneiders', 'seagrams|Seagram', 'vo|Seagram', 'bear paws|Dare', 'brick brewing|Waterloo Brewing', 'laker|Waterloo Brewing', 'shawarma plus|Shawerma', 'sweet dreams|Sweet Dreams', 'pillers|Piller', 'martins apple chips|Martin', 'twb|Together', 'together were bitter|Together', 'block 3|Block Three', 'willibald gin|Willibald', 'jantzi|Jantzi', 'conestoga meat packers|Conestoga Meats', 'conestoga|X', 'zehrs|N', 'lazeez|N', 'tim hortons|N', 'tims|N', 'blackberry|X', 'sleeman|N', 'labatt|N', 'kraft|X', 'landshark|X'],
+  'food-coop-snacks': ['lays ketchup|Ketchup', 'all dressed ruffles|All Dressed', 'coffeecrisp|Coffee Crisp', 'pure maple syrup|Maple syrup', 'canadian smarties|Smarties', 'kinder egg|Kinder', 'kd|Kraft', 'caramilk bar|Caramilk', 'mint aero|Aero', 'tims coffee|Tim Hortons coffee', 'buttertarts|Butter', 'nanaimo bar|Nanaimo', 'cheezies|Cheezies', 'mr big|Mr. Big', 'crispy crunch|Crispy', 'big turk|Big Turk', 'fuzzy peach|Fuzzy', 'miss vickies|Miss Vickie', 'st viateur|Montreal', 'pc chips|President', 'bear paws|Dare', 'laura secord|Laura', 'rockets|Rockets', 'joe louis|Jos', 'eat more|Eat-More', 'timbits|N', 'milk bags|N', 'oreos|N', 'leafs|N', 'twinkies|X'],
+  'food-groceries': ['tnt|T&T', 'asian supermarket|T&T', 'wal mart|Walmart', 'sobeys columbia|Sobeys', 'kirkland|Costco', 'farah|Farah', 'food basic|Food Basics', 'nofrills|No Frills', 'kitchener farmers market|Kitchener Market', 'shoppers|Shoppers', 'dollar store|Dollarama', 'bulkbarn|Bulk', 'st jacobs|St. Jacobs', 'flockstop|Flock', 'instacart|delivery', 'uni convenience|University Convenience', 'campus farmers market|Farmers', 'vincenzos|Vincenzo', 'loblaws|N', 'trader joes|N', 'moms fridge|N', 'cnd|N', 'lazeez|N', 'valu mart|X', 'whole foods|X', 'international news|X'],
+};
+for (const k of Object.keys(EXTRA_XA)) G[k] = [...(G[k] || []), ...EXTRA_XA[k]];
+let pass = 0, fail = 0;
+const fails = [];
+for (const [id, list] of Object.entries(G)) {
+  const p = prompts.find((x) => x.id === id);
+  if (!p) { console.log('MISSING PROMPT', id); fail++; continue; }
+  const nopeKeys = new Set((p.nope || []).flatMap((n) => n.alt.map(normalize)));
+  let ok = 0;
+  for (const g of list) {
+    const [text, exp] = g.split('|');
+    const m = matchAnswer(p, text);
+    let good;
+    if (exp === 'X') good = !m;
+    else if (exp === 'N') good = !m && nopeKeys.has(normalize(text));
+    else good = !!m && exp.split('/').some((e) => m.a.toLowerCase().includes(e.toLowerCase()));
+    if (good) { pass++; ok++; } else { fail++; fails.push(`${id}: "${text}" expected ${exp}, got ${m ? m.a : 'null'}`); }
+  }
+  console.log(`${id}: ${ok}/${list.length}`);
+}
+console.log(fails.join('\n'));
+console.log(`\nTOTAL ${pass} pass, ${fail} fail`);
+process.exit(fail ? 1 : 0);

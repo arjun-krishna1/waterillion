@@ -1,0 +1,251 @@
+{
+ "id": "lore-visitors",
+ "cat": "lore",
+ "kind": "fact",
+ "prompt": "Name a famous person or band who came to UW.",
+ "answers": [
+  {
+   "a": "Bill Gates",
+   "t": 1,
+   "alt": [
+    "gates",
+    "bill gates",
+    "william gates"
+   ],
+   "f": "Came at least three times. In 2008 he spoke in a Waterloo sweatshirt, and a tree was planted for him by DC."
+  },
+  {
+   "a": "Stephen Hawking",
+   "t": 1,
+   "alt": [
+    "hawking",
+    "stephen hawking",
+    "steven hawking"
+   ],
+   "f": "Came to Waterloo in 2008, 2010 and 2012: rare trips for a man who seldom travelled."
+  },
+  {
+   "a": "Justin Trudeau",
+   "t": 1,
+   "alt": [
+    "trudeau",
+    "justin trudeau",
+    "pm trudeau",
+    "prime minister trudeau"
+   ],
+   "f": "Toured the Sedra Student Design Centre in 2014, as Liberal leader, and sat in the students' race cars."
+  },
+  {
+   "a": "Elton John",
+   "t": 2,
+   "alt": [
+    "elton",
+    "elton john"
+   ],
+   "f": "Played the Campus Centre pub in 1970, for five nights, says Math's alumni newsletter."
+  },
+  {
+   "a": "Margaret Atwood",
+   "t": 2,
+   "alt": [
+    "atwood",
+    "margaret atwood"
+   ],
+   "f": "Gave UW's Hagey Lectures in February 1982."
+  },
+  {
+   "a": "The Clash",
+   "t": 2,
+   "alt": [
+    "clash",
+    "the clash"
+   ],
+   "f": "Imprint's '80s retrospective led with it: the night The Clash came to the PAC."
+  },
+  {
+   "a": "Jim Carrey",
+   "t": 3,
+   "alt": [
+    "carrey",
+    "jim carrey",
+    "jim carey"
+   ],
+   "f": "Did free noon-hour stand-up in the Campus Centre, before Hollywood found him."
+  },
+  {
+   "a": "Bee Gees",
+   "t": 3,
+   "alt": [
+    "bee gees",
+    "beegees",
+    "the bee gees"
+   ],
+   "f": "Played campus in 1975, at their peak: the best-paid act UW's student promoters ever booked."
+  },
+  {
+   "a": "Brian Mulroney",
+   "t": 3,
+   "alt": [
+    "mulroney",
+    "brian mulroney"
+   ],
+   "f": "Landed by helicopter in March 1987 to tour labs and the Oxford dictionary project."
+  },
+  {
+   "a": "Vitalik Buterin",
+   "t": 3,
+   "alt": [
+    "vitalik",
+    "buterin",
+    "vitalik buterin"
+   ],
+   "f": "Back in July 2024 for an AMA with about 200 students, a decade after leaving to build Ethereum."
+  },
+  {
+   "a": "Dillon Francis",
+   "t": 3,
+   "alt": [
+    "dillon francis"
+   ],
+   "f": "Headlined a 2024 campus concert, UW's first in 13 years."
+  },
+  {
+   "a": "Dutch King & Queen",
+   "t": 4,
+   "alt": [
+    "king willem alexander",
+    "willem alexander",
+    "queen maxima",
+    "maxima",
+    "king of the netherlands",
+    "dutch king",
+    "dutch royals",
+    "dutch royal family",
+    "king and queen of the netherlands"
+   ],
+   "f": "King Willem-Alexander and Queen Máxima of the Netherlands toured QNC on May 28, 2015."
+  },
+  {
+   "a": "Chicago",
+   "t": 4,
+   "alt": [
+    "chicago",
+    "chicago transit authority"
+   ],
+   "f": "Played Waterloo as the unknown Chicago Transit Authority. The showcase led to 30 Canadian dates."
+  },
+  {
+   "a": "Joni Mitchell",
+   "t": 4,
+   "alt": [
+    "joni mitchell",
+    "joni"
+   ],
+   "f": "Part of UW's late-'60s and early-'70s run of big concerts, paid for by a student activity fee."
+  },
+  {
+   "a": "Stevie Wonder",
+   "t": 4,
+   "alt": [
+    "stevie wonder"
+   ],
+   "f": "Booked by UW's student concert promoter through New York agencies, back in the '60s and '70s."
+  },
+  {
+   "a": "Frank Zappa",
+   "t": 4,
+   "alt": [
+    "zappa",
+    "frank zappa"
+   ],
+   "f": "From the era when students sat on the PAC floor to watch the show."
+  },
+  {
+   "a": "Robert Munsch",
+   "t": 4,
+   "alt": [
+    "munsch",
+    "robert munsch"
+   ],
+   "f": "Read his books at UW's Canada Day party after student volunteers turned up at his house to ask."
+  },
+  {
+   "a": "Steven Page",
+   "t": 4,
+   "alt": [
+    "steven page",
+    "stephen page"
+   ],
+   "f": "Played Canada Day at Columbia Lake in 2014, the party's 30th year."
+  },
+  {
+   "a": "B.B. King",
+   "t": 5,
+   "alt": [
+    "bb king",
+    "b b king"
+   ],
+   "f": "Played Waterloo back when a concert could cost a student about two dollars."
+  },
+  {
+   "a": "Chuck Berry",
+   "t": 5,
+   "alt": [
+    "chuck berry"
+   ],
+   "f": "One of 13 legends named in Waterloo Magazine's 'That band played here?' story."
+  },
+  {
+   "a": "Tiny Tim",
+   "t": 5,
+   "alt": [
+    "tiny tim"
+   ],
+   "f": "Tiptoed onto a UW stage in 1969, the same year Iron Butterfly played."
+  }
+ ],
+ "nope": [
+  {
+   "alt": [
+    "drake"
+   ],
+   "say": "No campus show on record. The PAC is still waiting."
+  },
+  {
+   "alt": [
+    "justin bieber",
+    "bieber"
+   ],
+   "say": "Stratford's own. UW has a Stratford campus, but no Bieber show on record."
+  },
+  {
+   "alt": [
+    "elon musk",
+    "elon",
+    "musk"
+   ],
+   "say": "No campus visit on record. His undergrad years were at Queen's and Penn."
+  },
+  {
+   "alt": [
+    "donna strickland",
+    "strickland"
+   ],
+   "say": "She doesn't visit. She works here: physics prof since 1997."
+  },
+  {
+   "alt": [
+    "chris hadfield",
+    "hadfield"
+   ],
+   "say": "He's practically staff: an adjunct professor, not a visitor."
+  },
+  {
+   "alt": [
+    "barack obama",
+    "obama"
+   ],
+   "say": "No campus visit on record. Try a Canadian leader."
+  }
+ ]
+}

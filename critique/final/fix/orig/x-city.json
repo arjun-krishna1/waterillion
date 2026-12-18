@@ -1,0 +1,1939 @@
+[
+  {
+    "id": "city-oktoberfest",
+    "cat": "city",
+    "kind": "vibe",
+    "prompt": "Name something you'd see at K-W Oktoberfest.",
+    "answers": [
+      {
+        "a": "Beer",
+        "t": 1,
+        "alt": [
+          "beers",
+          "beer tent",
+          "beer garden",
+          "lager",
+          "pints",
+          "drinking",
+          "alcohol",
+          "booze",
+          "german beer",
+          "drunk",
+          "drunk people",
+          "beer drinking"
+        ],
+        "f": "K-W's Oktoberfest began in 1969 to celebrate the region's German roots. Beer was always invited."
+      },
+      {
+        "a": "Sausages",
+        "t": 1,
+        "alt": [
+          "sausage",
+          "bratwurst",
+          "brats",
+          "wurst",
+          "hot dogs",
+          "hot dog",
+          "german sausage",
+          "sausage on a bun",
+          "weiners",
+          "wieners",
+          "bratwursts"
+        ],
+        "f": "Onkel Hans's logo pose: a beer stein in one hand, a sausage in a roll in the other."
+      },
+      {
+        "a": "Lederhosen",
+        "t": 1,
+        "alt": [
+          "leather shorts",
+          "costumes",
+          "costume",
+          "traditional clothing",
+          "bavarian outfits",
+          "german outfits",
+          "suspenders",
+          "outfits",
+          "dressing up"
+        ],
+        "f": "Standard issue for Onkel Hans, along with the thick moustache and a tasselled felt hat."
+      },
+      {
+        "a": "The parade",
+        "t": 1,
+        "alt": [
+          "parade",
+          "thanksgiving parade",
+          "oktoberfest parade",
+          "floats",
+          "thanksgiving day parade",
+          "king street parade"
+        ],
+        "f": "Thanksgiving Monday, down King St through both cities, and broadcast on TV."
+      },
+      {
+        "a": "Crowds",
+        "t": 1,
+        "alt": [
+          "crowd",
+          "people",
+          "lots of people",
+          "tourists",
+          "lines",
+          "lineups",
+          "line ups",
+          "visitors",
+          "students",
+          "uw students",
+          "laurier students"
+        ],
+        "f": "Students, families, tourists and lederhosen rookies, all on the same ION platform."
+      },
+      {
+        "a": "Pretzels",
+        "t": 2,
+        "alt": [
+          "pretzel",
+          "soft pretzels",
+          "soft pretzel",
+          "bretzel",
+          "giant pretzel",
+          "brezel"
+        ],
+        "f": "The knot-shaped bread you can eat while holding a stein. Bavarian engineering."
+      },
+      {
+        "a": "Onkel Hans",
+        "t": 2,
+        "alt": [
+          "uncle hans",
+          "hans",
+          "oktoberfest mascot",
+          "mascot",
+          "the mascot"
+        ],
+        "f": "The festival's mascot: a stout Bavarian with a thick moustache, lederhosen and a tasselled hat."
+      },
+      {
+        "a": "Dirndls",
+        "t": 2,
+        "alt": [
+          "dirndl",
+          "dirndl dress",
+          "german dress",
+          "dresses",
+          "bavarian dress"
+        ],
+        "f": "Tradition says the side of the apron bow tells you whether the wearer is taken."
+      },
+      {
+        "a": "Schnitzel",
+        "t": 2,
+        "alt": [
+          "schnitzels",
+          "wiener schnitzel",
+          "schnitzel on a bun",
+          "jagerschnitzel",
+          "schnitzel sandwich"
+        ],
+        "f": "Wiener schnitzel means 'Viennese cutlet': Austrian food, at a Bavarian party, in Kitchener."
+      },
+      {
+        "a": "Polka",
+        "t": 2,
+        "alt": [
+          "polka music",
+          "polka dancing",
+          "oompah",
+          "oom pah",
+          "oompah band",
+          "oom pah band",
+          "accordion",
+          "accordions",
+          "brass band",
+          "german music",
+          "tuba",
+          "live music",
+          "bands",
+          "music",
+          "german songs"
+        ],
+        "f": "The festhalle soundtrack. If an accordion is present, a polka is legally required. Probably."
+      },
+      {
+        "a": "Chicken Dance",
+        "t": 2,
+        "alt": [
+          "chicken dance",
+          "the chicken dance",
+          "birdie dance"
+        ],
+        "f": "Written by Swiss accordionist Werner Thomas in the 1950s. Flapping is compulsory."
+      },
+      {
+        "a": "Beer steins",
+        "t": 2,
+        "alt": [
+          "stein",
+          "steins",
+          "beer stein",
+          "beer mug",
+          "beer mugs",
+          "mugs",
+          "big mugs"
+        ],
+        "f": "Hoisted in unison every time the band plays the toast song. Heavier than they look."
+      },
+      {
+        "a": "Bavarian hats",
+        "t": 2,
+        "alt": [
+          "feather hat",
+          "feather hats",
+          "alpine hat",
+          "tyrolean hat",
+          "felt hat",
+          "german hat",
+          "funny hats",
+          "hats",
+          "hat",
+          "bavarian hat"
+        ],
+        "f": "Felt, tasselled or feathered: the finishing touch on any Onkel Hans cosplay."
+      },
+      {
+        "a": "Thanksgiving",
+        "t": 2,
+        "alt": [
+          "thanksgiving weekend",
+          "thanksgiving week",
+          "turkey",
+          "long weekend"
+        ],
+        "f": "It runs Thanksgiving week, and its parade is billed as the only major one on Canadian Thanksgiving."
+      },
+      {
+        "a": "Festhallen",
+        "t": 2,
+        "alt": [
+          "festhalle",
+          "festhalls",
+          "festhall",
+          "beer halls",
+          "beer hall",
+          "german clubs",
+          "german club",
+          "tents",
+          "fest hall"
+        ],
+        "f": "Mostly run by Kitchener's German clubs, each with its own festhalle and its own loyalists."
+      },
+      {
+        "a": "Sauerkraut",
+        "t": 2,
+        "alt": [
+          "kraut",
+          "cabbage",
+          "red cabbage",
+          "sour cabbage"
+        ],
+        "f": "Fermented cabbage: half of every festhalle plate and all of its smell."
+      },
+      {
+        "a": "German food",
+        "t": 2,
+        "alt": [
+          "german food",
+          "pork knuckle",
+          "schweinshaxe",
+          "spaetzle",
+          "spatzle",
+          "black forest cake",
+          "sauerbraten",
+          "cabbage rolls",
+          "pork",
+          "food",
+          "food trucks",
+          "food stands"
+        ],
+        "f": "The festhalle menu leans Bavarian: pork, potatoes and cabbage, in roughly that order."
+      },
+      {
+        "a": "Bavarian flags",
+        "t": 3,
+        "alt": [
+          "flags",
+          "german flags",
+          "bavarian flag",
+          "blue and white",
+          "german flag",
+          "decorations",
+          "blue and white diamonds"
+        ],
+        "f": "Blue-and-white diamonds everywhere: Bavaria's colours, at a party in a city once called Berlin."
+      },
+      {
+        "a": "Keg tapping",
+        "t": 3,
+        "alt": [
+          "keg tap",
+          "tapping the keg",
+          "keg",
+          "opening ceremony",
+          "keg tapping ceremony",
+          "tapping",
+          "first keg"
+        ],
+        "f": "The festival officially opens when the first keg is tapped, mallet in hand, before the cameras."
+      },
+      {
+        "a": "Concordia Club",
+        "t": 3,
+        "alt": [
+          "concordia",
+          "concordia festhalle"
+        ],
+        "f": "Billed as Canada's largest ethnic German club. Its festhalle is the classic Oktoberfest stop."
+      },
+      {
+        "a": "Ein Prosit",
+        "t": 3,
+        "alt": [
+          "prosit",
+          "prost",
+          "toast song",
+          "ein prosit der gemutlichkeit",
+          "eins zwei drei g'suffa",
+          "drinking song"
+        ],
+        "f": "The toast song bands play on loop: 'Ein Prosit der Gemütlichkeit.' Raise your stein."
+      },
+      {
+        "a": "Potato pancakes",
+        "t": 3,
+        "alt": [
+          "potato pancake",
+          "kartoffelpuffer",
+          "reibekuchen",
+          "latkes",
+          "potato latkes"
+        ],
+        "f": "Kartoffelpuffer: grated, fried, and best with applesauce. Your WatCard can't buy these."
+      },
+      {
+        "a": "Apple strudel",
+        "t": 3,
+        "alt": [
+          "strudel",
+          "apfelstrudel",
+          "apple strudels"
+        ],
+        "f": "Paper-thin pastry rolled around apples. The dessert of choice after the third schnitzel."
+      },
+      {
+        "a": "Folk dancers",
+        "t": 3,
+        "alt": [
+          "dancers",
+          "dancing",
+          "folk dancing",
+          "schuhplattler",
+          "german dancers",
+          "traditional dancing"
+        ],
+        "f": "Dancers march the parade route with the bands. Schuhplattler is the slap-your-own-shoes one."
+      },
+      {
+        "a": "Schwaben Club",
+        "t": 3,
+        "alt": [
+          "schwaben",
+          "schwaben club of kitchener"
+        ],
+        "f": "'Schwaben' means Swabians, from southwest Germany. Their Kitchener club runs a festhalle."
+      },
+      {
+        "a": "Transylvania Club",
+        "t": 4,
+        "alt": [
+          "transylvania",
+          "transylvania club of kitchener",
+          "transylvanian club"
+        ],
+        "f": "Yes, Transylvania. It's a Kitchener German club, and one of Oktoberfest's big festhallen."
+      },
+      {
+        "a": "Miss Oktoberfest",
+        "t": 4,
+        "alt": [
+          "miss oktoberfest pageant",
+          "oktoberfest queen",
+          "pageant",
+          "oktoberfest pageant"
+        ],
+        "f": "The festival has crowned a Miss Oktoberfest since its early years. Sash included."
+      },
+      {
+        "a": "Gemütlichkeit",
+        "t": 4,
+        "alt": [
+          "gemutlichkeit",
+          "gemuetlichkeit",
+          "gemütlichkeit sign",
+          "gemutlichkeit bus sign"
+        ],
+        "f": "German for cosy good cheer: the festival's official mood, and its hardest word to spell."
+      },
+      {
+        "a": "Willkommen Platz",
+        "t": 4,
+        "alt": [
+          "wilkommen platz",
+          "willkommen",
+          "wilkommen",
+          "willkommen square"
+        ],
+        "f": "Downtown Kitchener's festival square. The name just means 'welcome square'."
+      },
+      {
+        "a": "Alpine Club",
+        "t": 4,
+        "alt": [
+          "alpine club of kitchener",
+          "alpine",
+          "alpine festhalle"
+        ],
+        "f": "One of the German-club festhallen, alongside Concordia, Schwaben, Transylvania and Hubertushaus."
+      },
+      {
+        "a": "Hubertushaus",
+        "t": 5,
+        "alt": [
+          "hubertus haus",
+          "hubertus",
+          "hunting and fishing club",
+          "german canadian hunting and fishing club"
+        ],
+        "f": "The festhalle of the German-Canadian Hunting & Fishing Club, out in Wilmot Township."
+      },
+      {
+        "a": "Tante Frieda",
+        "t": 5,
+        "alt": [
+          "aunt frieda",
+          "frieda",
+          "tante freida"
+        ],
+        "f": "Onkel Hans's far less famous partner: a stout woman in a dirndl. Mascot equality pending."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "munich",
+          "germany",
+          "bavaria",
+          "real oktoberfest"
+        ],
+        "say": "Munich has the original. K-W bills itself as the biggest Bavarian party outside Germany."
+      },
+      {
+        "alt": [
+          "pumpkins",
+          "halloween",
+          "costume party",
+          "jack o lantern"
+        ],
+        "say": "Right month, wrong festival. Try lederhosen."
+      },
+      {
+        "alt": [
+          "fireworks"
+        ],
+        "say": "Canada Day at Columbia Lake has those. Oktoberfest has a keg."
+      },
+      {
+        "alt": [
+          "snow"
+        ],
+        "say": "Thanksgiving week. Even Waterloo usually waits until November."
+      }
+    ]
+  },
+  {
+    "id": "city-waterloo-park",
+    "cat": "city",
+    "kind": "fact",
+    "prompt": "Name something in Waterloo Park, past or present.",
+    "answers": [
+      {
+        "a": "Silver Lake",
+        "t": 1,
+        "alt": [
+          "lake",
+          "the lake",
+          "pond",
+          "the pond",
+          "mud lake",
+          "silver lake waterloo"
+        ],
+        "f": "By the '90s, locals were calling it 'Mud Lake'. A long clean-up made it Silver again."
+      },
+      {
+        "a": "Trees",
+        "t": 1,
+        "alt": [
+          "tree",
+          "forest",
+          "woods",
+          "grass",
+          "lawn",
+          "lawns",
+          "green space",
+          "nature",
+          "greenery"
+        ],
+        "f": "About 2,000 trees were planted before the park opened on Aug 7, 1893."
+      },
+      {
+        "a": "Geese and ducks",
+        "t": 1,
+        "alt": [
+          "geese",
+          "goose",
+          "ducks",
+          "duck",
+          "waterfowl",
+          "swans",
+          "swan",
+          "birds",
+          "canada geese",
+          "mallards"
+        ],
+        "f": "Same species as UW's geese, same opinion about who owns the path."
+      },
+      {
+        "a": "Laurel Trail",
+        "t": 1,
+        "alt": [
+          "laurel trail",
+          "trail",
+          "trails",
+          "bike path",
+          "path",
+          "paths",
+          "walking trail",
+          "laurel creek trail",
+          "trans canada trail",
+          "tct",
+          "bike trail",
+          "bridge",
+          "bridges",
+          "pedestrian bridge",
+          "footbridge"
+        ],
+        "f": "The walk from campus to Uptown runs straight through the park. Geese have right of way."
+      },
+      {
+        "a": "Animal farm",
+        "t": 1,
+        "alt": [
+          "petting zoo",
+          "zoo",
+          "farm animals",
+          "eby farm",
+          "eby farmstead",
+          "farm",
+          "animals",
+          "llamas",
+          "llama",
+          "alpacas",
+          "alpaca",
+          "goats",
+          "goat",
+          "donkeys",
+          "pigs",
+          "miniature horses",
+          "animal display",
+          "waterloo park zoo",
+          "bears",
+          "bear",
+          "deer",
+          "zoo animals"
+        ],
+        "f": "For decades, a petting-farm stop on every K-W school trip. The llamas were the stars."
+      },
+      {
+        "a": "The ION",
+        "t": 1,
+        "alt": [
+          "ion",
+          "ion station",
+          "laurier waterloo park station",
+          "waterloo park station",
+          "lrt",
+          "train",
+          "the train",
+          "train tracks",
+          "light rail",
+          "tracks",
+          "railway",
+          "ion tracks"
+        ],
+        "f": "The line cuts through the park between Uptown and campus. Its stop serves the park and Laurier."
+      },
+      {
+        "a": "Wonders of Winter",
+        "t": 2,
+        "alt": [
+          "christmas lights",
+          "holiday lights",
+          "lights",
+          "light show",
+          "winter lights",
+          "light festival",
+          "wonders of winter lights"
+        ],
+        "f": "Running since 1993, free, and the reason the whole park glows every December."
+      },
+      {
+        "a": "Picnic tables",
+        "t": 2,
+        "alt": [
+          "picnic",
+          "picnics",
+          "picnic table",
+          "benches",
+          "bench",
+          "picnic area",
+          "picnic spot"
+        ],
+        "f": "Before it was a park, it was Jacob Eby's farm. The city bought it in 1890 for $74 an acre."
+      },
+      {
+        "a": "Playground",
+        "t": 2,
+        "alt": [
+          "playgrounds",
+          "swings",
+          "slide",
+          "slides",
+          "play structure",
+          "jungle gym",
+          "climbing frame"
+        ],
+        "f": "Built for kids. Reliably used by UW students the day after their last exam."
+      },
+      {
+        "a": "Sports fields",
+        "t": 2,
+        "alt": [
+          "soccer field",
+          "soccer fields",
+          "baseball diamonds",
+          "baseball diamond",
+          "baseball",
+          "diamonds",
+          "fields",
+          "athletic fields",
+          "ball diamond",
+          "football field",
+          "sports field",
+          "ball park"
+        ],
+        "f": "The park grew by 30 acres in 1958, and the ball games spread out to match."
+      },
+      {
+        "a": "Cyclists",
+        "t": 2,
+        "alt": [
+          "bikes",
+          "bike",
+          "bikers",
+          "cycling",
+          "bicycles",
+          "biking"
+        ],
+        "f": "In 1895, about 10,000 people passed through the gates for Canada's national cycling races here."
+      },
+      {
+        "a": "Perimeter Institute",
+        "t": 2,
+        "alt": [
+          "perimeter",
+          "pi",
+          "perimeter institute for theoretical physics"
+        ],
+        "f": "It stands on the site of the old Waterloo Memorial Arena, facing Silver Lake."
+      },
+      {
+        "a": "Dog walkers and joggers",
+        "t": 2,
+        "alt": [
+          "dogs",
+          "dog",
+          "dog walkers",
+          "joggers",
+          "runners",
+          "jogging",
+          "running",
+          "people walking",
+          "walkers",
+          "people"
+        ],
+        "f": "Uptown's commuters on foot and paw. The geese tolerate them, mostly."
+      },
+      {
+        "a": "Squirrels",
+        "t": 2,
+        "alt": [
+          "squirrel",
+          "black squirrels",
+          "chipmunks",
+          "chipmunk",
+          "rabbits",
+          "bunnies",
+          "wildlife"
+        ],
+        "f": "Black squirrels with the confidence of a UW goose, and none of the hissing."
+      },
+      {
+        "a": "Clay and Glass Gallery",
+        "t": 3,
+        "alt": [
+          "clay and glass",
+          "canadian clay and glass gallery",
+          "clay & glass",
+          "art gallery",
+          "gallery",
+          "glass gallery"
+        ],
+        "f": "A gallery devoted to clay and glass art, beside Perimeter at the south end of Silver Lake."
+      },
+      {
+        "a": "Bandshell",
+        "t": 3,
+        "alt": [
+          "band shell",
+          "bandstand",
+          "stage",
+          "concert stage",
+          "outdoor stage",
+          "waterloo concert band",
+          "amphitheatre"
+        ],
+        "f": "Built for Canada's 1967 centennial. A 2009 plan suggested removing it; it's still standing."
+      },
+      {
+        "a": "Log schoolhouse",
+        "t": 3,
+        "alt": [
+          "schoolhouse",
+          "school house",
+          "log school",
+          "old schoolhouse",
+          "log cabin",
+          "old school",
+          "1820 schoolhouse",
+          "log school house"
+        ],
+        "f": "Built in 1820 on Church St and later moved here. The oldest log schoolhouse in the region."
+      },
+      {
+        "a": "Laurel Creek",
+        "t": 3,
+        "alt": [
+          "creek",
+          "laurel creek",
+          "beaver creek",
+          "stream",
+          "river"
+        ],
+        "f": "It used to be called Beaver Creek. Abraham Erb dammed it in 1816 to power a grist mill."
+      },
+      {
+        "a": "Boardwalk and gazebos",
+        "t": 3,
+        "alt": [
+          "boardwalk",
+          "gazebo",
+          "gazebos",
+          "dock",
+          "lookout"
+        ],
+        "f": "Added in 2000, the payoff of a seven-year plan to clean up Silver Lake."
+      },
+      {
+        "a": "Skate park",
+        "t": 3,
+        "alt": [
+          "skatepark",
+          "skateboard park",
+          "skateboarding",
+          "skate board park",
+          "skaters"
+        ],
+        "f": "Opened in 2012, a mere 119 years after the park itself."
+      },
+      {
+        "a": "Splash pad",
+        "t": 3,
+        "alt": [
+          "lions lagoon",
+          "lion's lagoon",
+          "water park",
+          "wading pool",
+          "pool",
+          "spray pad",
+          "sprinklers"
+        ],
+        "f": "Lions Lagoon splashed kids for 25 years before closing in fall 2019."
+      },
+      {
+        "a": "Erb's grist mill",
+        "t": 4,
+        "alt": [
+          "grist mill",
+          "mill",
+          "erb mill",
+          "abraham erb mill",
+          "old mill",
+          "erbs mill",
+          "abraham erbs grist mill",
+          "water mill"
+        ],
+        "f": "A 1998 replica. Abraham Erb's real mill came down in 1850, but Waterloo grew up around it."
+      },
+      {
+        "a": "Peacocks",
+        "t": 4,
+        "alt": [
+          "peacock",
+          "peafowl",
+          "peahens"
+        ],
+        "f": "For years the Eby Farmstead kept peacocks. They screamed louder than any goose."
+      },
+      {
+        "a": "Waterloo Tennis Club",
+        "t": 4,
+        "alt": [
+          "tennis courts",
+          "tennis",
+          "tennis club",
+          "tennis court"
+        ],
+        "f": "Playing in the park since 1915, which makes it 42 years older than UW."
+      },
+      {
+        "a": "Eby farmhouse",
+        "t": 5,
+        "alt": [
+          "potters workshop",
+          "waterloo potters workshop",
+          "potters",
+          "pottery",
+          "farmhouse",
+          "pottery studio",
+          "jacob eby farmhouse"
+        ],
+        "f": "Jacob Eby's old farmhouse still stands. Potters have worked in it since 1967."
+      },
+      {
+        "a": "Victoria Jubilee Gateway",
+        "t": 5,
+        "alt": [
+          "jubilee gate",
+          "victoria gate",
+          "gateway",
+          "jubilee gateway",
+          "gate",
+          "entrance gate",
+          "stone gate",
+          "queen victoria gate"
+        ],
+        "f": "A 1901 arch for Queen Victoria. It came down in 1957; a replica went up in 1993."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "laurier",
+          "wlu",
+          "wilfrid laurier"
+        ],
+        "say": "Next door, not inside. They do share an ION stop."
+      },
+      {
+        "alt": [
+          "columbia lake"
+        ],
+        "say": "That's UW's lake, up on north campus. This one's Silver."
+      },
+      {
+        "alt": [
+          "laurel lake"
+        ],
+        "say": "Laurel Lake is the pond below Grebel. The park's lake is Silver Lake."
+      },
+      {
+        "alt": [
+          "waterloo memorial recreation complex",
+          "rec complex",
+          "memorial rec complex"
+        ],
+        "say": "So close: the rec complex is across the road from the park's grand entrance."
+      },
+      {
+        "alt": [
+          "rim park"
+        ],
+        "say": "Different park. RIM Park is across town, out by the Grand River."
+      }
+    ]
+  },
+  {
+    "id": "city-old-factories",
+    "cat": "city",
+    "kind": "fact",
+    "prompt": "Name an old Waterloo Region factory with a second life.",
+    "answers": [
+      {
+        "a": "The Tannery",
+        "t": 1,
+        "alt": [
+          "tannery",
+          "lang tannery",
+          "communitech",
+          "communitech hub",
+          "lang tanning",
+          "tannery building",
+          "lang tanning company",
+          "tannery district"
+        ],
+        "f": "Lang Tanning was once the biggest leather tannery in the British Empire. Now Communitech lives there."
+      },
+      {
+        "a": "Breithaupt Block (Google)",
+        "t": 1,
+        "alt": [
+          "breithaupt",
+          "google office",
+          "google kitchener",
+          "google building",
+          "google canada",
+          "breithaupt block"
+        ],
+        "f": "A century-old factory block, rebuilt as Google's Canadian engineering HQ in 2016."
+      },
+      {
+        "a": "Seagram distillery",
+        "t": 1,
+        "alt": [
+          "seagram",
+          "seagrams",
+          "seagram lofts",
+          "barrel warehouse",
+          "barrel yards",
+          "distillery",
+          "seagram museum",
+          "seagrams distillery",
+          "solé",
+          "cigi",
+          "seagram museum building"
+        ],
+        "f": "The distillery closed in 1992. Its barrel warehouses went condo; its museum became CIGI's first home."
+      },
+      {
+        "a": "Riverside Silk Mill",
+        "t": 2,
+        "alt": [
+          "silk mill",
+          "uw architecture",
+          "architecture school",
+          "school of architecture",
+          "waterloo architecture",
+          "arch school",
+          "architecture building",
+          "cambridge architecture"
+        ],
+        "f": "UW Architecture's home in Galt, a mill town once nicknamed 'the Manchester of Canada'."
+      },
+      {
+        "a": "Kaufman Lofts",
+        "t": 3,
+        "alt": [
+          "kaufman",
+          "kaufman footwear",
+          "kaufman factory",
+          "kaufman rubber",
+          "kaufman shoe factory",
+          "kaufman building"
+        ],
+        "f": "A 1907 shoe factory by Albert Kahn, Detroit's car-plant architect. Now it's lofts."
+      },
+      {
+        "a": "Bauer Lofts",
+        "t": 3,
+        "alt": [
+          "bauer",
+          "bauer factory",
+          "bauer kitchen",
+          "bauer industries",
+          "bauer building"
+        ],
+        "f": "Built in 1917 for Bauer Industries, which made car padding. Now it's lofts and a restaurant."
+      },
+      {
+        "a": "Button Factory",
+        "t": 3,
+        "alt": [
+          "button factory arts",
+          "roschman button factory",
+          "roschman",
+          "the button factory",
+          "button factory arts centre"
+        ],
+        "f": "It made buttons from 1886 until 1946, when it couldn't keep up with plastic. Now it's an arts centre."
+      },
+      {
+        "a": "Catalyst137",
+        "t": 4,
+        "alt": [
+          "catalyst 137",
+          "catalyst",
+          "137 glasgow",
+          "catalyst one three seven"
+        ],
+        "f": "A tire-and-footwear warehouse turned 475,000 sq ft hardware hub, with Miovision as anchor tenant."
+      },
+      {
+        "a": "Lot42",
+        "t": 4,
+        "alt": [
+          "lot 42",
+          "lot fourty two",
+          "lot forty two"
+        ],
+        "f": "An old industrial site turned event campus. It soft-opened during Oktoberfest 2017."
+      },
+      {
+        "a": "Arrow Lofts",
+        "t": 4,
+        "alt": [
+          "arrow",
+          "arrow shirt factory",
+          "arrow shirts",
+          "arrow factory",
+          "arrow building"
+        ],
+        "f": "Downtown Kitchener's old Arrow shirt factory, now condos. Collars not included."
+      },
+      {
+        "a": "Huether Hotel (Lion Brewery)",
+        "t": 4,
+        "alt": [
+          "huether hotel",
+          "huether",
+          "lion brewery",
+          "lion brewery museum",
+          "lions brewery",
+          "the huether"
+        ],
+        "f": "Uptown's Lion Brewery dates to the 1850s. Its old Huether building now pours for a restaurant and a pub."
+      },
+      {
+        "a": "BlackBerry factory (Factory Square)",
+        "t": 5,
+        "alt": [
+          "blackberry factory",
+          "blackberry plant",
+          "451 phillip",
+          "blackberry assembly plant",
+          "rim factory",
+          "blackberry building",
+          "blackberry buildings",
+          "factory square"
+        ],
+        "f": "A former BlackBerry assembly building on Phillip St, reborn as loft-style offices."
+      },
+      {
+        "a": "Southworks",
+        "t": 5,
+        "alt": [
+          "southworks mall",
+          "southworks outlet",
+          "southworks outlet mall",
+          "goldie and mcculloch",
+          "goldie mcculloch",
+          "southworks antiques",
+          "gaslight district",
+          "gaslight"
+        ],
+        "f": "Goldie & McCulloch built engines, boilers and water wheels here in Galt. Now: antiques and the Gaslight District."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "themuseum",
+          "the museum",
+          "goudies"
+        ],
+        "say": "Goudies was a department store, not a factory. Great second life, though."
+      },
+      {
+        "alt": [
+          "electrohome"
+        ],
+        "say": "Electrohome's plant never got a second act. Try a shoe, shirt or button factory."
+      },
+      {
+        "alt": [
+          "kitchener market",
+          "market"
+        ],
+        "say": "Today's Kitchener Market building went up new in 2004. No factory in its past."
+      },
+      {
+        "alt": [
+          "grist mill",
+          "erb mill",
+          "erbs mill"
+        ],
+        "say": "Waterloo Park's mill is a 1998 replica, not a survivor."
+      },
+      {
+        "alt": [
+          "ec1",
+          "east campus",
+          "east campus 1"
+        ],
+        "say": "UW's East Campus came from BlackBerry, but as offices. Think assembly line."
+      }
+    ]
+  },
+  {
+    "id": "city-kitchener-has",
+    "cat": "city",
+    "kind": "fact",
+    "prompt": "Name something Kitchener has that Waterloo doesn't.",
+    "answers": [
+      {
+        "a": "A downtown",
+        "t": 1,
+        "alt": [
+          "downtown",
+          "downtown kitchener",
+          "dtk",
+          "a real downtown"
+        ],
+        "f": "City Hall, the Market and Victoria Park, all a few ION stops apart. Waterloo makes do with Uptown."
+      },
+      {
+        "a": "More people",
+        "t": 1,
+        "alt": [
+          "bigger population",
+          "population",
+          "more residents",
+          "people",
+          "bigger",
+          "size",
+          "more people",
+          "larger population",
+          "its bigger"
+        ],
+        "f": "256,885 people in 2021: more than double Waterloo's 121,436."
+      },
+      {
+        "a": "GO and VIA train station",
+        "t": 1,
+        "alt": [
+          "go station",
+          "go train",
+          "train station",
+          "via",
+          "via rail",
+          "kitchener station",
+          "kitchener go",
+          "train to toronto",
+          "go trains",
+          "trains to toronto",
+          "a train station",
+          "train",
+          "trains",
+          "go"
+        ],
+        "f": "Waterloo has no train to Toronto. Every GO rider from UW ends up on a Kitchener platform."
+      },
+      {
+        "a": "Victoria Park",
+        "t": 1,
+        "alt": [
+          "vic park",
+          "victoria park lake",
+          "victoria park kitchener"
+        ],
+        "f": "Kitchener's oldest park. Its statue of Queen Victoria went up in May 1911."
+      },
+      {
+        "a": "Fairview Park Mall",
+        "t": 2,
+        "alt": [
+          "fairview",
+          "fairview mall",
+          "fairview park",
+          "a mall",
+          "fairway",
+          "fairway station"
+        ],
+        "f": "The mall at the bottom of the ION line. Waterloo's Conestoga holds down the top."
+      },
+      {
+        "a": "Kitchener Market",
+        "t": 2,
+        "alt": [
+          "market",
+          "farmers market",
+          "kitchener farmers market",
+          "the market"
+        ],
+        "f": "Today's building opened in 2004, but it's billed as one of Canada's oldest running markets."
+      },
+      {
+        "a": "Kitchener City Hall",
+        "t": 2,
+        "alt": [
+          "city hall",
+          "carl zehr square",
+          "kitchener city hall rink"
+        ],
+        "f": "Finished in 1993, by Bruce Kuwabara. His firm later designed Uptown Waterloo's CIGI campus."
+      },
+      {
+        "a": "Kitchener Rangers (the Aud)",
+        "t": 2,
+        "alt": [
+          "rangers",
+          "aud",
+          "kitchener rangers",
+          "ohl",
+          "hockey team",
+          "memorial auditorium",
+          "kitchener memorial auditorium",
+          "ohl team",
+          "junior hockey",
+          "hockey",
+          "rangers game"
+        ],
+        "f": "OHL hockey at the Aud. The Rangers won the Memorial Cup in 1982 and 2003."
+      },
+      {
+        "a": "Conestoga College",
+        "t": 2,
+        "alt": [
+          "conestoga",
+          "connie",
+          "conny",
+          "a college",
+          "college"
+        ],
+        "f": "Waterloo has the two universities. Kitchener has the college, which everyone calls Connie."
+      },
+      {
+        "a": "Grand River Hospital",
+        "t": 2,
+        "alt": [
+          "hospital",
+          "grh",
+          "a hospital",
+          "hospitals"
+        ],
+        "f": "Most UW students know it as an ION stop. Keep it that way."
+      },
+      {
+        "a": "Tech HQs: Google, D2L & co.",
+        "t": 2,
+        "alt": [
+          "google",
+          "google office",
+          "google canada",
+          "google hq",
+          "google kitchener",
+          "d2l",
+          "desire2learn",
+          "desire to learn",
+          "brightspace",
+          "vidyard",
+          "applyboard",
+          "apply board",
+          "communitech",
+          "communitech hub",
+          "the tannery",
+          "tannery",
+          "tech hqs",
+          "tech headquarters",
+          "tech companies",
+          "startups",
+          "tech offices"
+        ],
+        "f": "D2L's Brightspace runs UW's LEARN, and it's built in Kitchener. Google's engineering office is here too."
+      },
+      {
+        "a": "A German name (Berlin)",
+        "t": 3,
+        "alt": [
+          "used to be berlin",
+          "old name",
+          "ebytown",
+          "german heritage",
+          "was called berlin",
+          "berlin",
+          "berlin ontario"
+        ],
+        "f": "Renamed in 1916. A second referendum picked 'Kitchener' with just 346 votes."
+      },
+      {
+        "a": "THEMUSEUM",
+        "t": 3,
+        "alt": [
+          "the museum",
+          "museum",
+          "themusem",
+          "kitchener museum"
+        ],
+        "f": "Officially one word, all caps: THEMUSEUM. Kitchener committed to the bit."
+      },
+      {
+        "a": "Centre in the Square",
+        "t": 3,
+        "alt": [
+          "center in the square",
+          "concert hall",
+          "cits",
+          "centre in square"
+        ],
+        "f": "Kitchener's big concert hall. Waterloo's closest equivalent is probably the Bomber."
+      },
+      {
+        "a": "Chicopee",
+        "t": 3,
+        "alt": [
+          "chicopee ski hill",
+          "ski hill",
+          "skiing",
+          "snowboarding",
+          "a ski hill",
+          "tubing hill"
+        ],
+        "f": "Kitchener has a ski club inside its city limits. Waterloo has snow and nowhere to point it."
+      },
+      {
+        "a": "Bingemans",
+        "t": 3,
+        "alt": [
+          "bingemans park",
+          "big splash",
+          "water park",
+          "go karts",
+          "bingeman"
+        ],
+        "f": "A water park, go-karts and a giant event hall by the Grand River. Waterloo has the Bomber."
+      },
+      {
+        "a": "Cheaper rent",
+        "t": 3,
+        "alt": [
+          "lower rent",
+          "cheap rent",
+          "cheaper housing",
+          "affordable housing",
+          "cheaper",
+          "rent"
+        ],
+        "f": "The upper-year trade-off: a cheaper lease, a longer ION ride."
+      },
+      {
+        "a": "Schneider Haus",
+        "t": 4,
+        "alt": [
+          "schneider house",
+          "joseph schneider haus",
+          "schneider haus museum"
+        ],
+        "f": "Built in 1816: Kitchener's oldest building, now a National Historic Site."
+      },
+      {
+        "a": "German clubs",
+        "t": 4,
+        "alt": [
+          "concordia club",
+          "schwaben club",
+          "transylvania club",
+          "alpine club",
+          "festhallen",
+          "concordia",
+          "festhalle"
+        ],
+        "f": "The Concordia, Schwaben, Alpine and Transylvania clubs are all 'of Kitchener'. Oktoberfest leans on them."
+      },
+      {
+        "a": "Christkindl Market",
+        "t": 4,
+        "alt": [
+          "christkindl",
+          "christkindl markt",
+          "christmas market",
+          "german christmas market",
+          "christkindlmarket"
+        ],
+        "f": "Its name means 'Christ child', the gift-bringer in German Christmas tradition."
+      },
+      {
+        "a": "UW School of Pharmacy",
+        "t": 4,
+        "alt": [
+          "pharmacy",
+          "pharmacy school",
+          "uw pharmacy",
+          "school of pharmacy",
+          "health sciences campus",
+          "uw health sciences",
+          "uw downtown kitchener"
+        ],
+        "f": "Even UW owns a piece of downtown Kitchener: its pharmacy school, built on an old industrial site."
+      },
+      {
+        "a": "Regional headquarters",
+        "t": 4,
+        "alt": [
+          "region",
+          "regional hq",
+          "region of waterloo",
+          "regional government",
+          "regional council",
+          "seat of government",
+          "regional seat"
+        ],
+        "f": "The Region of Waterloo is governed from Kitchener. Let that one sink in."
+      },
+      {
+        "a": "Homer Watson House",
+        "t": 5,
+        "alt": [
+          "homer watson",
+          "homer watson gallery",
+          "homer watson house and gallery"
+        ],
+        "f": "The landscape painter's home, now a gallery. Kitchener named a boulevard after him too."
+      },
+      {
+        "a": "Mackenzie King's Woodside",
+        "t": 5,
+        "alt": [
+          "mackenzie king",
+          "mackenzie king birthplace",
+          "birthplace of mackenzie king",
+          "woodside",
+          "mackenzie king manor",
+          "woodside national historic site"
+        ],
+        "f": "A National Historic Site, restored to look as it did in the 1890s, when young Mackenzie King lived there."
+      },
+      {
+        "a": "Laurier's Faculty of Social Work",
+        "t": 5,
+        "alt": [
+          "laurier social work",
+          "social work",
+          "faculty of social work",
+          "lyle s hallman faculty of social work",
+          "laurier kitchener",
+          "msw"
+        ],
+        "f": "It lives in the restored 1907 St. Jerome's College building, from before SJU joined UW."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "uptown",
+          "uptown waterloo"
+        ],
+        "say": "That's Waterloo's. Kitchener insists on 'downtown'."
+      },
+      {
+        "alt": [
+          "conestoga mall"
+        ],
+        "say": "Waterloo's. Kitchener's mall is Fairview, at the other end of the ION."
+      },
+      {
+        "alt": [
+          "perimeter",
+          "perimeter institute",
+          "princess cinemas",
+          "princess"
+        ],
+        "say": "Uptown Waterloo's. The twin-city rivalry continues."
+      },
+      {
+        "alt": [
+          "laurier",
+          "wlu",
+          "wilfrid laurier"
+        ],
+        "say": "Laurier's main campus is in Waterloo. One of its faculties is in Kitchener, though."
+      },
+      {
+        "alt": [
+          "oktoberfest"
+        ],
+        "say": "Shared custody: the parade runs down King St through both cities."
+      },
+      {
+        "alt": [
+          "airport",
+          "region of waterloo international airport",
+          "the airport"
+        ],
+        "say": "The airport's in Breslau, out in Woolwich Township. Neither city gets to claim it."
+      }
+    ]
+  },
+  {
+    "id": "city-older-than-uw",
+    "cat": "city",
+    "kind": "fact",
+    "prompt": "Name a Waterloo Region company older than UW.",
+    "note": "UW opened in 1957.",
+    "answers": [
+      {
+        "a": "Seagram",
+        "t": 1,
+        "alt": [
+          "seagrams",
+          "seagram distillery",
+          "joseph e seagram",
+          "seagram company",
+          "seagram's",
+          "joseph seagram"
+        ],
+        "f": "Its Waterloo distillery opened in 1857, a full century before UW."
+      },
+      {
+        "a": "Sun Life (Mutual Life)",
+        "t": 1,
+        "alt": [
+          "sunlife",
+          "mutual life",
+          "clarica",
+          "mutual life of canada",
+          "mutual life assurance",
+          "sun life financial"
+        ],
+        "f": "Its Waterloo roots: Mutual Life, founded here in the 1860s and folded into Sun Life in 2002."
+      },
+      {
+        "a": "Schneiders",
+        "t": 1,
+        "alt": [
+          "schneider",
+          "schneider foods",
+          "jm schneider",
+          "j m schneider",
+          "schneiders meats",
+          "schneider's"
+        ],
+        "f": "Kitchener-made sausages for over a century before Maple Leaf Foods took over the brand."
+      },
+      {
+        "a": "Manulife (Dominion Life)",
+        "t": 2,
+        "alt": [
+          "manulife",
+          "manulife financial",
+          "dominion life",
+          "dominion life assurance",
+          "manu life"
+        ],
+        "f": "Waterloo's Dominion Life, founded in 1889, became part of Manulife in 1985."
+      },
+      {
+        "a": "Zehrs",
+        "t": 2,
+        "alt": [
+          "zehrs markets",
+          "zehr's",
+          "zehrs grocery",
+          "zehr"
+        ],
+        "f": "Emory Zehr and his sons opened the first store in Kitchener in 1950. UW showed up seven years later."
+      },
+      {
+        "a": "Dare Foods",
+        "t": 3,
+        "alt": [
+          "dare",
+          "dare cookies",
+          "bear paws",
+          "viva puffs",
+          "breton",
+          "breton crackers",
+          "whippets",
+          "wagon wheels",
+          "doerr",
+          "ch doerr"
+        ],
+        "f": "Bear Paws, Viva Puffs and Breton crackers come from a Kitchener firm founded in 1892."
+      },
+      {
+        "a": "Kaufman Rubber (Sorel)",
+        "t": 3,
+        "alt": [
+          "kaufman",
+          "kaufman footwear",
+          "sorel",
+          "sorel boots",
+          "sorels",
+          "kaufman boots"
+        ],
+        "f": "Kitchener's Kaufman created Sorel boots. Columbia Sportswear owns the name now."
+      },
+      {
+        "a": "Lang Tannery",
+        "t": 3,
+        "alt": [
+          "lang tanning",
+          "tannery",
+          "lang tanning company",
+          "the tannery",
+          "reinhold lang"
+        ],
+        "f": "Reinhold Lang founded it in 1848: 109 years before UW's first class."
+      },
+      {
+        "a": "Economical Insurance",
+        "t": 4,
+        "alt": [
+          "economical",
+          "economical mutual",
+          "definity"
+        ],
+        "f": "Founded in Berlin (now Kitchener) in 1871. Today it's part of Definity."
+      },
+      {
+        "a": "Electrohome",
+        "t": 4,
+        "alt": [
+          "pollock manufacturing",
+          "dominion electrohome",
+          "electro home"
+        ],
+        "f": "Arthur Pollock founded it in 1907. His son Carl is the Pollock in UW's Carl Pollock Hall."
+      },
+      {
+        "a": "Lion Brewery",
+        "t": 4,
+        "alt": [
+          "lion brewery waterloo",
+          "huether",
+          "huether hotel",
+          "lions brewery",
+          "barley works"
+        ],
+        "f": "Brewing in Uptown Waterloo since the 1850s, a century before UW, and still pouring next to the Huether."
+      },
+      {
+        "a": "Equitable Life",
+        "t": 5,
+        "alt": [
+          "equitable",
+          "equitable life of canada",
+          "equitable life insurance",
+          "equitable insurance"
+        ],
+        "f": "Founded in Waterloo in 1920, back when the city was still collecting insurers. 37 years before UW."
+      },
+      {
+        "a": "CKCO-TV",
+        "t": 5,
+        "alt": [
+          "ckco",
+          "ckco tv",
+          "ctv kitchener",
+          "channel 13",
+          "ckco television"
+        ],
+        "f": "K-W's first TV station, launched in 1954 by Carl Pollock's Electrohome. Three years before UW."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "blackberry",
+          "rim",
+          "research in motion"
+        ],
+        "say": "Founded 1984. UW had a 27-year head start, and taught its founder."
+      },
+      {
+        "alt": [
+          "home hardware"
+        ],
+        "say": "Founded 1963, six years after UW. Its roots go back to the 1880s, though."
+      },
+      {
+        "alt": [
+          "opentext",
+          "open text"
+        ],
+        "say": "1991, and it grew out of a UW project. UW wins this one."
+      },
+      {
+        "alt": [
+          "sweet dreams",
+          "lazeez",
+          "mels",
+          "mel's diner"
+        ],
+        "say": "Plaza legends, but younger than UW. Sweet Dreams opened in 1999."
+      },
+      {
+        "alt": [
+          "st jeromes",
+          "st jerome's",
+          "laurier",
+          "wilfrid laurier",
+          "conrad grebel"
+        ],
+        "say": "Older than UW, some of them, but schools, not companies."
+      },
+      {
+        "alt": [
+          "google"
+        ],
+        "say": "Google came to K-W decades after UW. Its Kitchener office building is older, though."
+      }
+    ]
+  },
+  {
+    "id": "city-blackberry-money",
+    "cat": "city",
+    "kind": "fact",
+    "prompt": "Name something in Waterloo built with BlackBerry money.",
+    "answers": [
+      {
+        "a": "Perimeter Institute",
+        "t": 1,
+        "alt": [
+          "perimeter",
+          "pi",
+          "perimeter institute for theoretical physics",
+          "perimeter institute of theoretical physics",
+          "physics institute",
+          "theoretical physics institute",
+          "psi",
+          "perimeter scholars international",
+          "perimeter institute physics"
+        ],
+        "f": "Mike Lazaridis put in $100M in 1999, then a third of his fortune. It stands on the old Waterloo Memorial Arena site."
+      },
+      {
+        "a": "Quantum-Nano Centre (QNC)",
+        "t": 1,
+        "alt": [
+          "quantum nano centre",
+          "quantum nano center",
+          "mike and ophelia lazaridis quantum nano centre",
+          "lazaridis quantum nano centre",
+          "lazaridis centre",
+          "lazaridis building",
+          "quantum nano",
+          "nano building",
+          "quantum building"
+        ],
+        "f": "285,000 sq ft of quantum and nano labs, opened Sept 21, 2012, with Mike and Ophelia's names over the door."
+      },
+      {
+        "a": "Inst. for Quantum Computing (IQC)",
+        "t": 1,
+        "alt": [
+          "iqc",
+          "institute for quantum computing",
+          "quantum computing institute",
+          "quantum institute",
+          "quantum computing"
+        ],
+        "f": "Founded at UW in 2002 on Lazaridis's vision and money. He and Ophelia have since given it over $100M."
+      },
+      {
+        "a": "RIM Park",
+        "t": 2,
+        "alt": [
+          "rim park",
+          "research in motion park",
+          "millennium recreation park",
+          "millennium park",
+          "rimpark"
+        ],
+        "f": "It was going to be Millennium Recreation Park, until RIM employees chipped in $2 million in 2001."
+      },
+      {
+        "a": "Lazaridis Hall",
+        "t": 2,
+        "alt": [
+          "lazaridis",
+          "lazaridis hall laurier",
+          "laurier lazaridis hall",
+          "laurier business building"
+        ],
+        "f": "Laurier's building carries the name of a man who left UW early in 1984 and came back as its chancellor."
+      },
+      {
+        "a": "CIGI",
+        "t": 2,
+        "alt": [
+          "centre for international governance innovation",
+          "center for international governance innovation",
+          "cigi campus",
+          "seagram museum",
+          "new economy institute"
+        ],
+        "f": "Jim Balsillie's $20M started it in 2001 as the New Economy Institute. It took the CIGI name a year later."
+      },
+      {
+        "a": "Balsillie School",
+        "t": 3,
+        "alt": [
+          "balsillie",
+          "balsillie school of international affairs",
+          "bsia",
+          "balsillie school of international relations"
+        ],
+        "f": "A $50M Balsillie gift in 2007 launched it as a three-way school: UW, Laurier and CIGI."
+      },
+      {
+        "a": "Stephen Hawking Centre",
+        "t": 3,
+        "alt": [
+          "hawking centre",
+          "hawking center",
+          "stephen hawking center",
+          "stephen hawking building",
+          "hawking building",
+          "perimeter expansion"
+        ],
+        "f": "Perimeter's 2011 expansion. Hawking himself sent a video greeting to open it."
+      },
+      {
+        "a": "East Campus buildings",
+        "t": 3,
+        "alt": [
+          "east campus",
+          "ec1",
+          "ec2",
+          "ec3",
+          "ec4",
+          "ec5",
+          "blackberry buildings",
+          "old blackberry buildings",
+          "blackberry campus",
+          "rim buildings",
+          "blackberry offices",
+          "games institute",
+          "east campus 1"
+        ],
+        "f": "Built for BlackBerry at Columbia and Phillip. UW bought five in 2013; the Games Institute moved into EC1."
+      },
+      {
+        "a": "Lazaridis School of Business",
+        "t": 4,
+        "alt": [
+          "lazaridis school",
+          "lazaridis school of business and economics",
+          "lazaridis business school",
+          "laurier business school",
+          "lazaridis sbe"
+        ],
+        "f": "Laurier renamed its whole business school for Lazaridis in 2015. Yes, Laurier's BBA has a UW-adjacent name."
+      },
+      {
+        "a": "Mike Lazaridis Theatre of Ideas",
+        "t": 5,
+        "alt": [
+          "theatre of ideas",
+          "theater of ideas",
+          "lazaridis theatre",
+          "lazaridis theater",
+          "mike lazaridis theater of ideas"
+        ],
+        "f": "Perimeter's public-lecture hall. Its physics talks can sell out within minutes."
+      },
+      {
+        "a": "Quantum Valley Investments",
+        "t": 5,
+        "alt": [
+          "qvi",
+          "quantum valley",
+          "quantum valley investment"
+        ],
+        "f": "Lazaridis and BlackBerry co-founder Doug Fregin started it in 2013 with a $100M fund."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "tom patterson theatre",
+          "stratford festival",
+          "stratford",
+          "tom patterson"
+        ],
+        "say": "Lazaridis money, wrong city: $10M went to Stratford's Tom Patterson Theatre."
+      },
+      {
+        "alt": [
+          "blackberry",
+          "rim",
+          "research in motion",
+          "blackberry hq"
+        ],
+        "say": "BlackBerry built BlackBerry, sure. Name something its money paid for."
+      },
+      {
+        "alt": [
+          "manulife sportsplex",
+          "manulife",
+          "sportsplex"
+        ],
+        "say": "That's Manulife's name, on the arena inside RIM Park. Right park, wrong sponsor."
+      },
+      {
+        "alt": [
+          "laurier",
+          "wlu",
+          "wilfrid laurier"
+        ],
+        "say": "Close: Laurier got Lazaridis money. Name the building, not the school."
+      },
+      {
+        "alt": [
+          "kik",
+          "velocity",
+          "pebble"
+        ],
+        "say": "UW-born startups, but launched via Velocity and Kickstarter, not BlackBerry money."
+      },
+      {
+        "alt": [
+          "mc",
+          "math building",
+          "dc",
+          "davis centre"
+        ],
+        "say": "Older than the BlackBerry fortune. QNC is the Lazaridis building."
+      }
+    ]
+  }
+]

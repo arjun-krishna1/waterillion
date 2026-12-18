@@ -1,0 +1,996 @@
+[
+  {
+    "id": "life-design-teams",
+    "cat": "life",
+    "kind": "fact",
+    "prompt": "Name a UW student design team.",
+    "answers": [
+      {
+        "a": "Midnight Sun Solar Car",
+        "t": 1,
+        "alt": [
+          "midnight sun",
+          "solar car",
+          "solar car team",
+          "midnight sun solar car team",
+          "solar racing"
+        ],
+        "f": "Midnight Sun designs and races solar-electric cars built to be road-legal."
+      },
+      {
+        "a": "Waterloo Rocketry",
+        "t": 1,
+        "alt": [
+          "rocketry",
+          "rocket team",
+          "rockets",
+          "uw rocketry",
+          "rocket"
+        ],
+        "f": "Not hobby rockets: the team builds liquid-fuelled sounding rockets and the engines that fly them."
+      },
+      {
+        "a": "UW Formula Electric",
+        "t": 1,
+        "alt": [
+          "formula electric",
+          "formula",
+          "formula team",
+          "uwfe",
+          "fsae",
+          "formula sae",
+          "formula motorsports",
+          "race car",
+          "racecar"
+        ],
+        "f": "Designs and races an electric open-wheel car in Formula SAE and the Formula Hybrid + Electric series."
+      },
+      {
+        "a": "WATonomous",
+        "t": 2,
+        "alt": [
+          "watonomous",
+          "wat autonomous",
+          "self driving car team",
+          "autonomous car"
+        ],
+        "f": "Billed as UW's flagship autonomy team: self-driving software, built by undergrads."
+      },
+      {
+        "a": "UW Robotics Team (UWRT)",
+        "t": 2,
+        "alt": [
+          "robotics",
+          "robotics team",
+          "uwrt",
+          "uw robotics",
+          "mars rover",
+          "rover"
+        ],
+        "f": "UWRT builds autonomous vehicles and takes on several robotics competitions every year."
+      },
+      {
+        "a": "UW Concrete Toboggan",
+        "t": 2,
+        "alt": [
+          "concrete toboggan",
+          "toboggan",
+          "gnctr",
+          "great northern concrete toboggan race"
+        ],
+        "f": "A five-person sled with concrete skis, raced in the Great Northern Concrete Toboggan Race. Yes, concrete."
+      },
+      {
+        "a": "UW Concrete Canoe",
+        "t": 2,
+        "alt": [
+          "concrete canoe",
+          "canoe"
+        ],
+        "f": "A reinforced-concrete canoe that has to float, then win a national race. It does float."
+      },
+      {
+        "a": "Baja SAE",
+        "t": 2,
+        "alt": [
+          "baja",
+          "baja team",
+          "uw baja",
+          "off road car"
+        ],
+        "f": "A single-seat off-road buggy, built to survive SAE Baja's mud, jumps and endurance race."
+      },
+      {
+        "a": "WAT.ai",
+        "t": 2,
+        "alt": [
+          "wat ai",
+          "watai",
+          "ai team"
+        ],
+        "f": "An AI design team on a mission to grow Waterloo's AI talent, one project at a time."
+      },
+      {
+        "a": "Waterloo Aerial Robotics Group",
+        "t": 3,
+        "alt": [
+          "warg",
+          "aerial robotics",
+          "drone team",
+          "drones",
+          "uav team"
+        ],
+        "f": "WARG builds unmanned aerial vehicles. Everyone else just calls them drones."
+      },
+      {
+        "a": "UW Orbital",
+        "t": 3,
+        "alt": [
+          "orbital",
+          "cubesat",
+          "satellite team",
+          "satellite"
+        ],
+        "f": "Builds a CubeSat for the Canadian Satellite Design Challenge. A student satellite, from Waterloo."
+      },
+      {
+        "a": "UW Blueprint",
+        "t": 3,
+        "alt": [
+          "blueprint"
+        ],
+        "f": "Students building free software for nonprofits and community groups."
+      },
+      {
+        "a": "Engineers Without Borders",
+        "t": 3,
+        "alt": [
+          "ewb",
+          "engineers without borders canada"
+        ],
+        "f": "EWB Canada was founded by Waterloo grads. Its UW chapter is on the Sedra design centre roster."
+      },
+      {
+        "a": "iGEM",
+        "t": 3,
+        "alt": [
+          "igem",
+          "international genetically engineered machine",
+          "synthetic biology team"
+        ],
+        "f": "Waterloo's synthetic-biology team: it engineers living systems for the international iGEM competition."
+      },
+      {
+        "a": "Steel Bridge Design Team",
+        "t": 3,
+        "alt": [
+          "steel bridge",
+          "bridge team",
+          "bridge building"
+        ],
+        "f": "Builds a modular steel bridge for an international competition, assembled against the clock."
+      },
+      {
+        "a": "UWAFT",
+        "t": 3,
+        "alt": [
+          "automotive future team",
+          "alternative fuels team",
+          "uw alternative fuels team",
+          "uwaft"
+        ],
+        "f": "The University of Waterloo Automotive Future Team works on cleaner, smarter cars."
+      },
+      {
+        "a": "Electrium Mobility",
+        "t": 3,
+        "alt": [
+          "electrium",
+          "electric skateboard",
+          "e-skateboard",
+          "electric scooter"
+        ],
+        "f": "Builds portable electric rides like skateboards and scooters. Ring Road commuting, upgraded."
+      },
+      {
+        "a": "UW VEX U Robotics",
+        "t": 3,
+        "alt": [
+          "vex",
+          "vex u",
+          "vex robotics"
+        ],
+        "f": "Designs and programs robots for the international VEX U competition."
+      },
+      {
+        "a": "WATBOTs",
+        "t": 4,
+        "alt": [
+          "watbots",
+          "wat bots",
+          "combat robots",
+          "battlebots",
+          "robot fighting"
+        ],
+        "f": "Combat robots of one to three pounds, built to fight. Small, but very rude."
+      },
+      {
+        "a": "UW Reality Labs",
+        "t": 4,
+        "alt": [
+          "reality labs",
+          "uwrl",
+          "xr team",
+          "vr team",
+          "ar team"
+        ],
+        "f": "Extended reality and spatial computing, built by students who'd rather not take the headset off."
+      },
+      {
+        "a": "Biotron",
+        "t": 4,
+        "alt": [
+          "biotron",
+          "biomechatronics",
+          "uw biomechatronics design team"
+        ],
+        "f": "The Biomechatronics Design Team builds devices that tackle biomedical problems."
+      },
+      {
+        "a": "UW Nanorobotics Group",
+        "t": 4,
+        "alt": [
+          "nanorobotics",
+          "nanorobots"
+        ],
+        "f": "Applies nanotechnology to modern problems, very small ones included."
+      },
+      {
+        "a": "Wat Street",
+        "t": 4,
+        "alt": [
+          "wat street",
+          "watstreet"
+        ],
+        "f": "The pun works on two levels: investing strategies and trading algorithms, by students."
+      },
+      {
+        "a": "Warrior Home Design Team",
+        "t": 4,
+        "alt": [
+          "warrior home",
+          "net zero house",
+          "solar decathlon"
+        ],
+        "f": "Designs a high-performance, net-zero-energy home for affordable housing."
+      },
+      {
+        "a": "WatArrow",
+        "t": 4,
+        "alt": [
+          "watarrow",
+          "aero design",
+          "sae aero",
+          "airplane team",
+          "rc plane"
+        ],
+        "f": "Designs small aircraft for the SAE Aero Design competition. Paper airplanes, graduated."
+      },
+      {
+        "a": "WATurbine",
+        "t": 4,
+        "alt": [
+          "waturbine",
+          "wind turbine",
+          "wind turbine team"
+        ],
+        "f": "Builds a small, efficient wind turbine for an international competition. Waterloo has the wind."
+      },
+      {
+        "a": "UWASIC",
+        "t": 4,
+        "alt": [
+          "uwasic",
+          "asic",
+          "fpga team",
+          "chip design"
+        ],
+        "f": "Students designing ASIC and FPGA hardware: custom chips, before graduation."
+      },
+      {
+        "a": "Waterloo Hacker Fab",
+        "t": 4,
+        "alt": [
+          "hacker fab",
+          "hackerfab",
+          "chip fab"
+        ],
+        "f": "Setting up an open-source microchip fabrication lab in Canada. A chip fab, by students."
+      },
+      {
+        "a": "MedTechRobotics",
+        "t": 4,
+        "alt": [
+          "medtech robotics",
+          "medtechrobotics",
+          "medical robotics"
+        ],
+        "f": "Builds robots for the medical industry."
+      },
+      {
+        "a": "UW High Performance Computing",
+        "t": 4,
+        "alt": [
+          "uwhpc",
+          "hpc",
+          "high performance computing"
+        ],
+        "f": "Parallel programming and distributed systems: the team that makes your code merely slow."
+      },
+      {
+        "a": "Waterloo Space Research Team",
+        "t": 4,
+        "alt": [
+          "wsrt",
+          "space research team",
+          "space research"
+        ],
+        "f": "Gives undergrads hands-on space research experience. Rocketry and Orbital have company."
+      },
+      {
+        "a": "Waterloo Alternative Protein Project",
+        "t": 4,
+        "alt": [
+          "alternative protein",
+          "alt protein",
+          "waterloo alt protein"
+        ],
+        "f": "Works on sustainable food systems through research and entrepreneurship."
+      },
+      {
+        "a": "UW Repair Club",
+        "t": 4,
+        "alt": [
+          "repair club",
+          "repair cafe"
+        ],
+        "f": "A campus crew fixing broken stuff and teaching others how. Bring your sad laptop."
+      },
+      {
+        "a": "ACI Student Design Team",
+        "t": 4,
+        "alt": [
+          "aci",
+          "american concrete institute"
+        ],
+        "f": "Waterloo's third concrete team, competing at American Concrete Institute conventions worldwide."
+      },
+      {
+        "a": "Formula Nano",
+        "t": 5,
+        "alt": [
+          "formula nano",
+          "nanocar",
+          "nano car",
+          "molecular car"
+        ],
+        "f": "Designs, builds and races molecular machines at the nanoscale. A race car you need a microscope to see."
+      },
+      {
+        "a": "WATOLINK",
+        "t": 5,
+        "alt": [
+          "watolink",
+          "eeg team",
+          "brain computer interface",
+          "bci"
+        ],
+        "f": "Reads EEG brain signals and classifies actions from them. Mind control, student edition."
+      },
+      {
+        "a": "WATreat",
+        "t": 5,
+        "alt": [
+          "watreat",
+          "water treatment team"
+        ],
+        "f": "Builds water treatment systems for the Canadian National Water Treatment Competition."
+      },
+      {
+        "a": "WATFlow",
+        "t": 5,
+        "alt": [
+          "watflow",
+          "wastewater team"
+        ],
+        "f": "Develops water and wastewater solutions for urban water management."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "hack the north",
+          "htn"
+        ],
+        "say": "Canada's biggest hackathon, but a weekend, not a design team."
+      },
+      {
+        "alt": [
+          "velocity"
+        ],
+        "say": "That's the startup incubator. Design teams don't have investors. Usually."
+      },
+      {
+        "alt": [
+          "engsoc",
+          "mathsoc",
+          "wusa",
+          "feds"
+        ],
+        "say": "A society, not a design team. Fewer rockets, more meetings."
+      },
+      {
+        "alt": [
+          "the tool",
+          "tool bearers",
+          "iron warrior"
+        ],
+        "say": "Engineering lore, yes. Not a design team. Nobody designed the Tool."
+      },
+      {
+        "alt": [
+          "waterloop",
+          "hyperloop"
+        ],
+        "say": "Not on today's Sedra Student Design Centre roster. Try a current team."
+      }
+    ]
+  },
+  {
+    "id": "life-winter",
+    "cat": "life",
+    "kind": "vibe",
+    "prompt": "Name a way UW students survive the winter.",
+    "answers": [
+      {
+        "a": "Winter boots",
+        "t": 1,
+        "alt": [
+          "boots",
+          "snow boots",
+          "good boots",
+          "waterproof boots",
+          "sorels",
+          "blundstones",
+          "timberlands",
+          "winter shoes",
+          "proper boots"
+        ],
+        "f": "Sneakers on a Ring Road snowbank: a one-term experiment every first-year runs exactly once."
+      },
+      {
+        "a": "A big parka",
+        "t": 1,
+        "alt": [
+          "parka",
+          "winter coat",
+          "coat",
+          "jacket",
+          "canada goose",
+          "canada goose jacket",
+          "puffer",
+          "puffer jacket",
+          "north face",
+          "down jacket",
+          "winter jacket",
+          "arcteryx",
+          "warm coat"
+        ],
+        "f": "Campus fills with Canada Goose jackets in January: the only geese nobody tries to avoid."
+      },
+      {
+        "a": "Layers",
+        "t": 1,
+        "alt": [
+          "layering",
+          "layer up",
+          "dress warm",
+          "dress warmly",
+          "dress in layers",
+          "thermals",
+          "long johns",
+          "base layer",
+          "sweater",
+          "sweaters",
+          "hoodie",
+          "warm clothes"
+        ],
+        "f": "Layers, because it's -20°C on Ring Road and a sauna in a packed lecture hall ten minutes later."
+      },
+      {
+        "a": "Toque, gloves and scarf",
+        "t": 1,
+        "alt": [
+          "toque",
+          "tuque",
+          "beanie",
+          "hat",
+          "gloves",
+          "mittens",
+          "mitts",
+          "scarf",
+          "neck warmer",
+          "balaclava",
+          "earmuffs",
+          "winter hat"
+        ],
+        "f": "It's a toque. Calling it a beanie is how Ontario spots a student from away."
+      },
+      {
+        "a": "Use the tunnels and bridges",
+        "t": 1,
+        "alt": [
+          "tunnels",
+          "tunnel",
+          "bridges",
+          "take the tunnels",
+          "underground",
+          "indoor routes",
+          "walk through buildings",
+          "stay indoors between buildings",
+          "tunnel system"
+        ],
+        "f": "Campus has 641.96 m of pedestrian tunnels and bridges. By February, students know every metre."
+      },
+      {
+        "a": "Hot drinks",
+        "t": 1,
+        "alt": [
+          "coffee",
+          "hot chocolate",
+          "tea",
+          "tims",
+          "tim hortons",
+          "double double",
+          "timmies",
+          "starbucks",
+          "hot coffee",
+          "hot drink",
+          "steeped tea",
+          "chai"
+        ],
+        "f": "Winter at UW runs on double-doubles. Roll Up the Rim season is practically spring."
+      },
+      {
+        "a": "Hibernate",
+        "t": 1,
+        "alt": [
+          "stay inside",
+          "stay in",
+          "stay home",
+          "never leave res",
+          "stay in bed",
+          "stay indoors",
+          "dont go outside",
+          "never go outside",
+          "stay in my room"
+        ],
+        "f": "Full hibernation mode: res room, recorded lectures, and a strong opinion about the thermostat."
+      },
+      {
+        "a": "Order delivery",
+        "t": 2,
+        "alt": [
+          "uber eats",
+          "doordash",
+          "skip the dishes",
+          "skipthedishes",
+          "delivery",
+          "order food",
+          "food delivery",
+          "takeout",
+          "order in"
+        ],
+        "f": "When walking to the Plaza feels like an expedition, a delivery app does the walking."
+      },
+      {
+        "a": "Take the ION or bus",
+        "t": 2,
+        "alt": [
+          "ion",
+          "bus",
+          "grt",
+          "take the bus",
+          "take the ion",
+          "transit",
+          "u pass",
+          "upass",
+          "lrt",
+          "train",
+          "ride the bus"
+        ],
+        "f": "The UW station's bus terminal, opened in 2022, came with heated shelters. Bless the engineers."
+      },
+      {
+        "a": "Skip class",
+        "t": 2,
+        "alt": [
+          "skip lectures",
+          "skip class",
+          "online lectures",
+          "watch recordings",
+          "lecture recordings",
+          "stay home from class",
+          "watch lectures online",
+          "zoom"
+        ],
+        "f": "On a -25°C morning, attendance at an 8:30 becomes a survey of pure willpower."
+      },
+      {
+        "a": "Pray for a snow day",
+        "t": 2,
+        "alt": [
+          "snow day",
+          "snow days",
+          "hope for a snow day",
+          "campus closure",
+          "closure",
+          "pray for snow day",
+          "check for a closure"
+        ],
+        "f": "UW rarely closes for snow, which is exactly why every closure email starts a celebration thread."
+      },
+      {
+        "a": "Live close to campus",
+        "t": 2,
+        "alt": [
+          "live close",
+          "live on campus",
+          "live in res",
+          "short walk",
+          "live near campus",
+          "live in northdale",
+          "close to campus",
+          "residence"
+        ],
+        "f": "Maclean's put it simply: students live between University and Columbia. In February, you get it."
+      },
+      {
+        "a": "Hand warmers",
+        "t": 3,
+        "alt": [
+          "hand warmer",
+          "hot hands",
+          "heat packs",
+          "heat pack",
+          "pocket warmers"
+        ],
+        "f": "A pair of hand warmers: the cheapest heating upgrade a PAC exam lineup ever got."
+      },
+      {
+        "a": "Walk like a penguin",
+        "t": 3,
+        "alt": [
+          "penguin walk",
+          "walk carefully",
+          "ice cleats",
+          "crampons",
+          "spikes",
+          "yaktrax",
+          "dont slip",
+          "walk slowly",
+          "shuffle",
+          "avoid ice",
+          "watch for ice"
+        ],
+        "f": "The Ring Road penguin shuffle: knees soft, steps short, coffee held high above the ice."
+      },
+      {
+        "a": "Camp in one building all day",
+        "t": 3,
+        "alt": [
+          "stay in one building",
+          "camp in dc",
+          "camp in the slc",
+          "stay in the slc",
+          "study in the slc",
+          "slc",
+          "dc all day",
+          "never leave dc",
+          "stay on campus all day"
+        ],
+        "f": "The SLC is open 24/7, so technically you never have to go back outside. Technically."
+      },
+      {
+        "a": "Hit the gym",
+        "t": 3,
+        "alt": [
+          "gym",
+          "pac",
+          "cif",
+          "work out",
+          "workout",
+          "exercise",
+          "indoor track",
+          "go to the gym"
+        ],
+        "f": "Free PAC and CIF access makes indoor cardio the default plan from November to March."
+      },
+      {
+        "a": "Go skating",
+        "t": 3,
+        "alt": [
+          "skating",
+          "skate",
+          "ice skating",
+          "skate at the public square",
+          "public square rink",
+          "outdoor rink",
+          "rink"
+        ],
+        "f": "Uptown's Public Square turns into a skating rink, one ION ride from campus."
+      },
+      {
+        "a": "Ski or snowboard",
+        "t": 3,
+        "alt": [
+          "ski",
+          "skiing",
+          "snowboard",
+          "snowboarding",
+          "chicopee",
+          "ski hill",
+          "go skiing"
+        ],
+        "f": "Chicopee in Kitchener is the local hill: small, close, and good enough for a pre-midterm run."
+      },
+      {
+        "a": "Play in the snow",
+        "t": 3,
+        "alt": [
+          "snowball fight",
+          "snowball fights",
+          "snowman",
+          "build a snowman",
+          "snow angels",
+          "sledding",
+          "tobogganing",
+          "toboggan",
+          "snow fort"
+        ],
+        "f": "First real snowfall, and the Arts Quad suddenly fills with half-built snowmen."
+      },
+      {
+        "a": "Hearty soup",
+        "t": 3,
+        "alt": [
+          "soup",
+          "chili",
+          "hot food",
+          "cnd soup",
+          "c&d soup",
+          "clam chowder",
+          "ramen",
+          "pho",
+          "stew",
+          "hot pot"
+        ],
+        "f": "Math C&D's soup calendar: potato bacon Tuesday, chicken stew Wednesday, clam chowder Thursday."
+      },
+      {
+        "a": "Cozy blankets",
+        "t": 3,
+        "alt": [
+          "blanket",
+          "blankets",
+          "heated blanket",
+          "electric blanket",
+          "crank the heat",
+          "turn up the heat",
+          "heater",
+          "space heater",
+          "thermostat",
+          "cozy"
+        ],
+        "f": "Some res rooms run tropical, some run arctic. A good blanket settles the argument."
+      },
+      {
+        "a": "Go home for the break",
+        "t": 3,
+        "alt": [
+          "go home",
+          "winter break",
+          "christmas break",
+          "holidays",
+          "fly home",
+          "go home for christmas",
+          "holiday break"
+        ],
+        "f": "The last December exam ends and Ring Road turns into a pickup lane for parents."
+      },
+      {
+        "a": "A winter co-op somewhere warm",
+        "t": 3,
+        "alt": [
+          "winter co-op",
+          "co-op in california",
+          "cali co-op",
+          "cali",
+          "california",
+          "co-op somewhere warm",
+          "escape to cali",
+          "work term in cali",
+          "leave for co-op",
+          "co-op"
+        ],
+        "f": "The right co-op sequence can skip a whole Waterloo winter at a desk in California. Strategic."
+      },
+      {
+        "a": "Take an Uber",
+        "t": 3,
+        "alt": [
+          "uber",
+          "taxi",
+          "lyft",
+          "rideshare",
+          "get a ride",
+          "drive",
+          "car",
+          "drive to class"
+        ],
+        "f": "A two-minute Uber across a snowy campus: the priciest two minutes of any co-op salary."
+      },
+      {
+        "a": "Complain about it",
+        "t": 3,
+        "alt": [
+          "complain",
+          "complaining",
+          "complain on reddit",
+          "post on reddit",
+          "rant",
+          "r/uwaterloo",
+          "whine"
+        ],
+        "f": "Complaining about the cold is a UW team sport. Doing it on r/uwaterloo earns upgeese."
+      },
+      {
+        "a": "Vitamin D",
+        "t": 4,
+        "alt": [
+          "vitamin d",
+          "vitamins",
+          "vitamin d pills",
+          "sunlight",
+          "find the sun",
+          "sun lamp"
+        ],
+        "f": "December sunsets in Waterloo land around 4:45 p.m. The vitamin D bottle comes out."
+      },
+      {
+        "a": "Lip balm and lotion",
+        "t": 4,
+        "alt": [
+          "chapstick",
+          "lip balm",
+          "lotion",
+          "moisturizer",
+          "moisturiser",
+          "humidifier",
+          "hand cream",
+          "vaseline"
+        ],
+        "f": "Dry winter air plus res heating: lip balm becomes as essential as your WatCard."
+      },
+      {
+        "a": "WATisRain",
+        "t": 4,
+        "alt": [
+          "watisrain",
+          "wat is rain",
+          "indoor route app",
+          "watisgrass"
+        ],
+        "f": "A student-built app that routes you through tunnels and bridges for the least time outdoors."
+      },
+      {
+        "a": "Wonders of Winter",
+        "t": 4,
+        "alt": [
+          "wonders of winter",
+          "christmas lights",
+          "light festival",
+          "waterloo park lights",
+          "winter lights",
+          "lights in waterloo park"
+        ],
+        "f": "Waterloo Park's free light festival: 100,000-plus bulbs, every night until New Year's."
+      },
+      {
+        "a": "Bike through it",
+        "t": 4,
+        "alt": [
+          "bike",
+          "biking",
+          "winter biking",
+          "winter cycling",
+          "cycle",
+          "ride a bike",
+          "studded tires",
+          "fat bike"
+        ],
+        "f": "Winter cyclists here are tough. One UW cyclist once shovelled 300 m of the Laurel Trail by hand."
+      },
+      {
+        "a": "Just accept it",
+        "t": 4,
+        "alt": [
+          "embrace it",
+          "accept it",
+          "accept the cold",
+          "toughen up",
+          "get used to it",
+          "suffer",
+          "suffer through it",
+          "just deal with it",
+          "endure"
+        ],
+        "f": "By third year you'll wear a hoodie at -5°C and call it 'not bad out.' Growth."
+      },
+      {
+        "a": "The MC-DC bridge (RIP)",
+        "t": 5,
+        "alt": [
+          "mc dc bridge",
+          "dc mc bridge",
+          "the bridge",
+          "mc-dc bridge",
+          "dc bridge",
+          "mc bridge"
+        ],
+        "f": "Torn down in Dec 2024 for Math 4. Students held it a funeral. The new building brings bridges back."
+      }
+    ],
+    "nope": [
+      {
+        "alt": [
+          "migrate",
+          "fly south",
+          "go south",
+          "move south"
+        ],
+        "say": "That's the geese's plan, and half of them skip it anyway."
+      },
+      {
+        "alt": [
+          "wait for spring",
+          "summer",
+          "spring"
+        ],
+        "say": "Spring term starts in May. Spring weather is negotiable."
+      },
+      {
+        "alt": [
+          "drink",
+          "alcohol",
+          "beer"
+        ],
+        "say": "Let's keep it to hot chocolate. Try something warmer."
+      },
+      {
+        "alt": [
+          "transfer",
+          "transfer schools",
+          "move to toronto"
+        ],
+        "say": "Toronto has the same winter, plus parking. Try again."
+      },
+      {
+        "alt": [
+          "fireplace"
+        ],
+        "say": "Res rooms don't come with one. Name something you can actually do."
+      }
+    ]
+  }
+]

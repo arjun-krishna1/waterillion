@@ -1,0 +1,9 @@
+node_modules
+.vercel
+shots/
+critique/shots/
+critique/shots2/
+critique/art/
+critique/final/shots/
+ref/
+*.log

@@ -1,0 +1,12 @@
+<!DOCTYPE html><title>core</title><body style="margin:0;background:#000"><canvas id="c" style="image-rendering:pixelated;width:100vw;height:100vh"></canvas>
+<script type="module">
+import * as K from '../js/scene/core.js';
+const W=195,H=422,pal=K.palette('winter');const b=K.createBuffer(W,H);
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){const hz=250;let c;
+ if(y<hz){const t=y/hz; c=K.sample(pal.sky,Math.pow(t,1.5)*0.82);
+  const n=K.fbm(x/38+3,y/14,5,7); const cl=Math.max(0,(n-0.52)*5)*Math.max(0,1-Math.abs(y-120)/80); if(cl>0){const lit=K.sample(pal.cloud,Math.min(1,0.2+ (y-90)/70+cl*0.3)); c=K.mix(c,lit,Math.min(1,cl));}
+ } else {const t=(y-hz)/(H-hz); const n=K.fbm(x/30,y/9,4,3); c=K.sample(pal.ground,0.85-t*0.6+ (n-0.5)*0.35);}
+ K.put(b,x,y,c,1);}
+K.glow(b,100,246,70,pal.glow[4],0.9);
+const cv=K.quantize(b,pal,{opaque:true});const c=document.getElementById('c');c.width=W;c.height=H;c.getContext('2d').drawImage(cv,0,0);
+</script>
