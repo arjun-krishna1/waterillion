@@ -1,0 +1,385 @@
+{
+  "2026-12-20": [
+    {
+      "id": "warrior-sports",
+      "cat": "campus",
+      "prompt": "Name a sport on the Waterloo Warriors varsity menu.",
+      "kind": "fact",
+      "answers": [
+        {
+          "a": "Fencing",
+          "t": 4,
+          "f": "Waterloo fields both men’s and women’s teams in fencing."
+        },
+        {
+          "a": "Field Hockey",
+          "t": 4,
+          "f": "Find it on the women’s menu, a separate team from ice hockey."
+        },
+        {
+          "a": "Figure Skating",
+          "t": 4,
+          "f": "Waterloo fields both men’s and women’s teams in figure skating."
+        },
+        {
+          "a": "Squash",
+          "t": 4,
+          "f": "Waterloo fields both men’s and women’s teams in squash."
+        },
+        {
+          "a": "Nordic Skiing",
+          "t": 5,
+          "f": "The Warriors put the skis under Nordic and the running shoes under Cross Country."
+        }
+      ]
+    },
+    {
+      "id": "uw-food-buildings",
+      "cat": "food",
+      "prompt": "Name a building on UW Food Services’ dining list.",
+      "kind": "fact",
+      "answers": [
+        {
+          "a": "Columbia Icefield (CIF)",
+          "t": 4,
+          "f": "Warriors Fuel is on the menu at the Icefield, well away from the SLC food court."
+        },
+        {
+          "a": "Environmental & Info Tech (EIT)",
+          "t": 4,
+          "f": "The building code picks up a C at the front when you order at CEIT Café."
+        },
+        {
+          "a": "East Campus 5 (EC5)",
+          "t": 5,
+          "f": "There’s a Tim Hortons in the fifth East Campus building, too."
+        }
+      ]
+    },
+    {
+      "id": "junior-course-codes",
+      "cat": "life",
+      "prompt": "Name a UW undergrad course code numbered 100 to 299.",
+      "kind": "fact",
+      "answers": [
+        {
+          "a": "CO 255",
+          "t": 4,
+          "f": "UW lists CO255 as Introduction to Optimization (Advanced Level)."
+        },
+        {
+          "a": "CS 251E",
+          "t": 4,
+          "f": "UW lists CS251E as Computer Organization and Design (Enriched)."
+        },
+        {
+          "a": "ENGL 108T",
+          "t": 4,
+          "f": "UW lists ENGL108T as Tolkien: From Book to Film."
+        },
+        {
+          "a": "ENGL 294",
+          "t": 4,
+          "f": "UW lists ENGL294 as Introduction to Critical Game Studies."
+        },
+        {
+          "a": "MATH 199",
+          "t": 4,
+          "f": "UW lists MATH199 as Mathematical Discovery and Invention."
+        },
+        {
+          "a": "MUSIC 240",
+          "t": 4,
+          "f": "UW lists MUSIC240 as Introduction to Jazz."
+        },
+        {
+          "a": "MUSIC 246",
+          "t": 4,
+          "f": "UW lists MUSIC246 as Soundtracks: Music in Film."
+        },
+        {
+          "a": "REC 213",
+          "t": 4,
+          "f": "UW lists REC213 as The Business of Professional Sport."
+        },
+        {
+          "a": "BET 220",
+          "t": 5,
+          "f": "UW lists BET220 as From Taylor Swift to K-Everything: Business, Entrepreneurship, and Pop Culture."
+        },
+        {
+          "a": "ENGL 108P",
+          "t": 5,
+          "f": "UW lists ENGL108P as Popular Potter."
+        }
+      ]
+    },
+    {
+      "id": "grt-bus-map",
+      "cat": "city",
+      "prompt": "Name a bus route on GRT’s December 2026 schedule.",
+      "kind": "fact",
+      "answers": [
+        {
+          "a": "203 iXpress Maple Grove",
+          "t": 4,
+          "f": "Look for iXpress Maple Grove under 203 on the GRT timetable."
+        },
+        {
+          "a": "56 Langs",
+          "t": 4,
+          "f": "Look for Langs under 56 on the GRT timetable."
+        },
+        {
+          "a": "57 Blair",
+          "t": 4,
+          "f": "Look for Blair under 57 on the GRT timetable."
+        },
+        {
+          "a": "58 Elgin North",
+          "t": 4,
+          "f": "Look for Elgin North under 58 on the GRT timetable."
+        },
+        {
+          "a": "60 Burnett",
+          "t": 4,
+          "f": "Look for Burnett under 60 on the GRT timetable."
+        },
+        {
+          "a": "61 Preston",
+          "t": 4,
+          "f": "Look for Preston under 61 on the GRT timetable."
+        },
+        {
+          "a": "62 Speedsville",
+          "t": 4,
+          "f": "Look for Speedsville under 62 on the GRT timetable."
+        },
+        {
+          "a": "63 Champlain",
+          "t": 4,
+          "f": "Look for Champlain under 63 on the GRT timetable."
+        },
+        {
+          "a": "65 Saginaw",
+          "t": 4,
+          "f": "Look for Saginaw under 65 on the GRT timetable."
+        },
+        {
+          "a": "67 Eagle-Pinebush",
+          "t": 4,
+          "f": "Look for Eagle-Pinebush under 67 on the GRT timetable."
+        },
+        {
+          "a": "76 Doon Mills",
+          "t": 4,
+          "f": "Look for Doon Mills under 76 on the GRT timetable."
+        },
+        {
+          "a": "77 Wilmot",
+          "t": 4,
+          "f": "Look for Wilmot under 77 on the GRT timetable."
+        },
+        {
+          "a": "78 Fountain",
+          "t": 4,
+          "f": "Look for Fountain under 78 on the GRT timetable."
+        },
+        {
+          "a": "79 Breslau",
+          "t": 5,
+          "f": "Breslau has a dedicated route page where most other buses link to PDF timetables."
+        },
+        {
+          "a": "91 Late Night Loop",
+          "t": 5,
+          "f": "The Late Night Loop is the highest two-digit route on the schedule."
+        }
+      ]
+    },
+    {
+      "id": "velocity-directory",
+      "cat": "lore",
+      "prompt": "Name a startup in Waterloo’s Velocity directory.",
+      "kind": "fact",
+      "answers": [
+        {
+          "a": "Sortable",
+          "t": 4,
+          "f": "This 2014 team built tools to automate the work of running ads for publishers."
+        },
+        {
+          "a": "Acerta",
+          "t": 4,
+          "f": "The 2016 team used machine learning to spot problems in car manufacturing."
+        },
+        {
+          "a": "BitKey",
+          "t": 4,
+          "f": "BitKey joined Velocity in 2013."
+        },
+        {
+          "a": "Hockey Robotics",
+          "t": 4,
+          "f": "One of the 2012 teams to make both the Robotics and Sports tags in the directory."
+        },
+        {
+          "a": "Kira Talent",
+          "t": 4,
+          "f": "The 2012 team gave university admissions officers a way to add video interviews to applications."
+        },
+        {
+          "a": "Notch",
+          "t": 4,
+          "f": "The 2015 team tackled both sides of an invoice, getting paid and paying suppliers."
+        },
+        {
+          "a": "Reebee",
+          "t": 4,
+          "f": "This 2012 startup moved a stack of grocery flyers onto a phone."
+        },
+        {
+          "a": "Voltera",
+          "t": 4,
+          "f": "The 2013 team made printers for electronics, including flexible circuits."
+        },
+        {
+          "a": "Blue Lion Labs",
+          "t": 5,
+          "f": "The 2018 team used microscopes and machine learning to monitor algae in water."
+        },
+        {
+          "a": "Bookneto",
+          "t": 5,
+          "f": "This 2012 startup built a Q&A tool on top of Waterloo’s own LEARN platform."
+        }
+      ]
+    },
+    {
+      "id": "uw-parking-letters",
+      "cat": "campus",
+      "prompt": "Name a UW parking lot with a single-letter code.",
+      "kind": "fact",
+      "answers": [
+        {
+          "a": "Lot K",
+          "t": 4,
+          "f": "K is on the open employee list alongside B, Q, UWP and X."
+        },
+        {
+          "a": "Lot L",
+          "t": 4,
+          "f": "Employees use a transponder to open the gate at L."
+        },
+        {
+          "a": "Lot O",
+          "t": 4,
+          "f": "This one takes a transponder, and that’s the letter O on the map."
+        },
+        {
+          "a": "Lot R",
+          "t": 4,
+          "f": "One of the gated lots employees open with a transponder."
+        },
+        {
+          "a": "Lot T",
+          "t": 5,
+          "f": "Minota Hagey residents need a trip to the transportation office for this lot."
+        }
+      ]
+    },
+    {
+      "id": "uw-minors",
+      "cat": "life",
+      "prompt": "Name a minor in UW’s 2026–27 undergraduate calendar.",
+      "kind": "fact",
+      "answers": [
+        {
+          "a": "Astrophysics",
+          "t": 4,
+          "f": "Waterloo’s description starts with how planets form and change over time."
+        },
+        {
+          "a": "Aviation",
+          "t": 4,
+          "f": "Flight is a system here, from operations to safety."
+        },
+        {
+          "a": "Biophysics",
+          "t": 4,
+          "f": "Zoom in to the scale of a cell and the laws of physics still apply."
+        },
+        {
+          "a": "Ergonomics and Injury Prevention",
+          "t": 4,
+          "f": "Even workplace boredom and fatigue make Waterloo’s ergonomics checklist."
+        },
+        {
+          "a": "Event Management",
+          "t": 4,
+          "f": "The work starts before the event and ends with figuring out how it went."
+        },
+        {
+          "a": "Gerontology",
+          "t": 4,
+          "f": "The study of aging brings the physical and social sides of getting older together."
+        },
+        {
+          "a": "Human Nutrition",
+          "t": 4,
+          "f": "Waterloo looks at food choices across populations, beyond any one person’s plate."
+        },
+        {
+          "a": "Jewish Studies",
+          "t": 4,
+          "f": "Jewish history and culture share a single minor in the Waterloo calendar."
+        },
+        {
+          "a": "Knowledge Integration",
+          "t": 4,
+          "f": "Waterloo’s own introduction asks if you’re interested in almost everything."
+        },
+        {
+          "a": "Medical Physiology",
+          "t": 4,
+          "f": "UW points to both biology and kinesiology courses for this one."
+        },
+        {
+          "a": "Medieval Studies",
+          "t": 4,
+          "f": "The tour starts around the fall of the Roman Empire and reaches beyond Europe to the Near East."
+        },
+        {
+          "a": "Mennonite Studies",
+          "t": 4,
+          "f": "Waterloo traces the story back to the early 1500s."
+        },
+        {
+          "a": "Peace and Conflict Studies",
+          "t": 4,
+          "f": "PACS is a course prefix here. The PAC next door is for sports."
+        },
+        {
+          "a": "Tourism",
+          "t": 4,
+          "f": "Waterloo lists both Tourism and Parks. You could plan a trip around the minors list."
+        },
+        {
+          "a": "Urban Studies",
+          "t": 4,
+          "f": "The city is the classroom, from environmental problems to social ones."
+        },
+        {
+          "a": "Church Music and Worship",
+          "t": 5,
+          "f": "A separate calendar entry from Music, right down to its own minor."
+        },
+        {
+          "a": "Parks",
+          "t": 5,
+          "f": "Waterloo lists Parks and Tourism as two different minors. You can keep the trail and skip the travel."
+        }
+      ]
+    }
+  ]
+}

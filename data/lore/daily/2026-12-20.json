@@ -1,0 +1,44 @@
+{
+  "warrior-sports": {
+    "urls": ["https://athletics.uwaterloo.ca/"],
+    "scope": "Union of both team navigation menus. Count each sport once, distinguishing field and ice hockey.",
+    "accept": {"women's field hockey":"Field Hockey","xc skiing":"Nordic Skiing","hoops":"Basketball","ice hockey":"Hockey"},
+    "reject": ["table tennis", "rowing machine", "cricket"]
+  },
+  "uw-food-buildings": {
+    "urls": ["https://uwaterloo.ca/food-services/locations-and-hours", "https://uwaterloo.ca/map/"],
+    "scope": "All dining buildings in the December directory. Include DC Bytes even during construction. EC3 is the admin office only. Society C&Ds have their own operators.",
+    "accept": {"dpl":"Dana Porter Library (DP)","health":"Health Expansion (EXP)","EC 5":"East Campus 5 (EC5)","science teaching complex":"Science Teaching Complex (STC)"},
+    "reject": ["EC3", "EC4", "Laurier"]
+  },
+  "junior-course-codes": {
+    "urls": ["https://uwaterloo.ca/academic-calendar/undergraduate-studies/catalog#/courses","https://uwaterloocm.kuali.co/api/v1/catalog/courses/67e557ed6ed2fe2bd3a38956"],
+    "scope": "Filter the 4,343 calendar entries by the printed three-digit number from 100 to 299. Keep suffixes and labs. BUS252W and ECE101D qualify by number even though Kuali assigns higher levels. Accept unique course titles.",
+    "accept": {"ECE250":"ECE 250","cs-136l":"CS 136L","Designing Functional Programs":"CS 135","math 1 3 7":"MATH 137","BUS252W":"BUS 252W","ece101d":"ECE 101D"},
+    "reject": ["CS 135X", "135", "CS 135 or MATH 135", "HIST 357"]
+  },
+  "grt-bus-map": {
+    "urls": ["https://www.grt.ca/schedules-and-maps/bus-and-train-schedules/"],
+    "scope": "One entry per published bus number, including 302 and 79. Deduplicate timetable changes. Exclude the train and other agencies.",
+    "accept": {"grt 19":"19 Hazel","201 ixpress":"201 iXpress Fischer-Hallman","ION bus":"302 ION Bus","fischer-hallman":"201 iXpress Fischer-Hallman","Franklin":"53 Franklin","Franklin North":"28 Franklin North"},
+    "reject": ["999", "route 2", "301 ION"]
+  },
+  "velocity-directory": {
+    "urls": ["https://www.velocityincubator.com/companies","https://www.velocityincubator.com/companies?c17588c1_page=8"],
+    "scope": "All eight pages, parameter c17588c1_page from 1 to 8. Deduplicate 653 cards by name to 633. Year is year joined, not founding year. Use sector only when supplied.",
+    "accept": {"Thalmic Labs":"North","kik messenger":"Kik","blue lion labs":"Blue Lion Labs","Avidbots":"AvidBots"},
+    "reject": ["Tesla", "Microsoft", "BlackBerry"]
+  },
+  "uw-parking-letters": {
+    "urls": ["https://uwaterloo.ca/map/","https://services5.arcgis.com/z87D0RdgTttiUQbV/arcgis/rest/services/ParkingView/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json","https://uwaterloo.ca/sustainable-transportation/lots-and-rates"],
+    "scope": "Distinct LotName values matching Lot followed by a single letter. Generic P icons are not named lots. Rates page cross-checks visitor and employee access.",
+    "accept": {"a":"Lot A","parking lot x":"Lot X","C lot":"Lot C","lotT":"Lot T"},
+    "reject": ["P", "Lot Z", "U"]
+  },
+  "uw-minors": {
+    "urls": ["https://uwaterloo.ca/academic-calendar/undergraduate-studies/catalog#/programs","https://uwaterloocm.kuali.co/api/v1/catalog/programs/67e557ed6ed2fe2bd3a38956","https://uwaterloo.ca/future-students/programs/minors"],
+    "scope": "Select all 84 credentials with undergraduateCredentialType.name equal to Minor, including restricted ones. Use full titles as aliases for shortened labels.",
+    "accept": {"c&o":"Combinatorics and Optimization","psych minor":"Psychology","ki":"Knowledge Integration","comp sci":"Computer Science","computing":"Computing"},
+    "reject": ["Law", "WaterlooWorks", "mechanical engineering"]
+  }
+}

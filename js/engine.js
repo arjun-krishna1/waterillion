@@ -229,6 +229,7 @@ function buildMatchIndex(prompt) {
   const contain = []; // { words (stemmed), raw (unstemmed), answer, explicit }
   const seen = new Set();
   const answers = prompt.answers.filter((x) => x && typeof x.a === 'string');
+  const positions = new Map(answers.map((a, i) => [a, i]));
   const keyed = answers.flatMap((answer) => rawKeysFor(answer).map((k) => ({ ...k, answer, n: normalize(k.raw) })))
     .filter((k) => k.n);
   // `${answer index}|${code}` for each answer's own parenthetical codes.
@@ -252,14 +253,14 @@ function buildMatchIndex(prompt) {
         }
       }
       const words = contentWords(n);
-      const id = `${words.join(' ')}|${answers.indexOf(answer)}|${explicit}`;
+      const id = `${words.join(' ')}|${positions.get(answer)}|${explicit}`;
       if (!words.length || seen.has(id)) continue;
       seen.add(id);
       if (!HAS_DIGIT.test(n)) fuzzy.push({ words, answer, explicit });
       const raw = containWords(n);
       if (containable(raw)) contain.push({ words: raw.map(stem), raw, answer, explicit });
       // A short code ("dp", "dc"): the answer's own "(CODE)" or an explicit key only, first word only.
-      else if (raw.length === 1 && raw[0].length <= 3 && (explicit || codes.has(`${answers.indexOf(answer)}|${n}`))) {
+      else if (raw.length === 1 && raw[0].length <= 3 && (explicit || codes.has(`${positions.get(answer)}|${n}`))) {
         contain.push({ words: raw.map(stem), raw, answer, explicit, short: true });
       }
     }
@@ -354,6 +355,9 @@ function matchDetail(prompt, text, isNope = null) {
 
   const typedHit = index.exact.get(typed);
   if (typedHit && typedHit !== AMBIGUOUS) return { answer: typedHit, rule: 'exact' };
+  // A real catalogue code can be one character off another. Allow formatting, never
+  // guess the intended code or accept a valid code embedded in an unrelated answer.
+  if (prompt.match === 'code') return check(index.bySpaceless.get(spaceless(typed)), 'spaceless') || miss;
   if (typed.length < 2) return miss;   // one character only ever counts as an exact key ("C", "R")
   const n = fixStopTypos(typed);
   const exactHit = n === typed ? typedHit : index.exact.get(n);
@@ -1018,11 +1022,12 @@ function isValidRide(ride, knownIds) {
 /**
  * @param {object} options
  * @param {Array}  options.prompts  every prompt (the merged packs); at least 7 valid ones.
+ * @param {object} [options.daily]  dated prompt headers with rare answers for the Lore Book.
  * @param {Array}  [options.nopes]  global nope entries (data/nopes.json), checked after a prompt's own.
  * @param {{get(key):string|null, set(key,string)}} [options.storage]  e.g. localStorage. Optional.
  * @param {() => number} [options.now]  clock in ms; defaults to Date.now.
  */
-export function createEngine({ prompts, nopes = [], storage = null, now = () => Date.now() } = {}) {
+export function createEngine({ prompts, daily = {}, nopes = [], storage = null, now = () => Date.now() } = {}) {
   // Pool: valid prompts only, first occurrence of an id wins, sorted by id so the daily schedule
   // is the same for every player regardless of pack load order. Old category keys are migrated.
   const byId = new Map();
@@ -1037,14 +1042,38 @@ export function createEngine({ prompts, nopes = [], storage = null, now = () => 
   const pool = [...byId.values()].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   if (pool.length < PER_RIDE) throw new Error(`Waterillion needs at least ${PER_RIDE} prompts (got ${pool.length}).`);
 
-  const scheduleFor = createScheduler(pool);
+  // Keep the original schedule and practice pool independent of dated editions. The
+  // small index preserves archive IDs and rare finds without downloading every quiz.
+  const fallback = createScheduler(pool);
+  const editions = new Map();
+  for (const [date, headers] of Object.entries(daily)) {
+    if (!isDateKey(date) || !Array.isArray(headers) || headers.length !== PER_RIDE
+      || new Set(headers.map(p => p.id)).size !== PER_RIDE || headers.some(p => byId.has(p.id))) {
+      throw new Error('Invalid daily index for ' + date);
+    }
+    editions.set(date, headers);
+    for (const p of headers) byId.set(p.id, p);
+  }
+  const loaded = new Set();
+  function loadEdition(date, list) {
+    const headers = editions.get(date);
+    if (!headers || !Array.isArray(list) || list.length !== PER_RIDE
+      || !list.every((p, i) => p.id === headers[i].id && p.answers?.length)) {
+      throw new Error('Incomplete daily edition for ' + date);
+    }
+    for (const p of list) byId.set(p.id, p);
+    editions.set(date, list);
+    loaded.add(date);
+  }
+  const needsEdition = date => editions.has(date) && !loaded.has(date);
+  const scheduleFor = date => editions.get(date)?.slice() ?? fallback(date);
   const globalNopeList = cleanNopes(nopes);
   const globalNopes = buildNopeIndex(globalNopeList);
   const globalNopeCache = new WeakMap();   // prompt → its context-filtered global nope index
   const listeners = new Set();
 
   // Lore Book keys of every answer in the pool (stored finds outside this set are pruned on load).
-  const answerKeys = new Set(pool.flatMap((p) => p.answers.map((x) => loreKey(p.id, x.a))));
+  const answerKeys = new Set([...byId.values()].flatMap((p) => p.answers.map((x) => loreKey(p.id, x.a))));
 
   // ── storage ──
   function readStore() {
@@ -1338,6 +1367,8 @@ export function createEngine({ prompts, nopes = [], storage = null, now = () => 
       if (key < GAME.epoch || key > last) throw new RangeError(`No ${mode} ride for ${key} (allowed ${GAME.epoch} to ${last}).`);
     }
 
+    if (mode !== 'practice' && needsEdition(key)) throw new Error('Load the quiz for ' + key + ' before boarding.');
+
     // Only one unfinished non-daily ride is kept at a time; stale dailies are dropped.
     for (const [k, r] of Object.entries(store.rides)) {
       const sameRide = r.mode === mode && (mode === 'practice' ? !themed || r.theme === themeKey : r.dateKey === key);
@@ -1620,11 +1651,12 @@ export function createEngine({ prompts, nopes = [], storage = null, now = () => 
   }
 
   /** Every accepted answer of a prompt, rarest first then alphabetical: [{a,t,points,f}]. */
-  function review(promptId) {
+  function review(promptId, withAliases = false) {
     const p = byId.get(promptId);
     if (!p) return [];
     return p.answers
-      .map((x) => ({ a: x.a, t: x.t, points: pointsFor(x.t), f: x.f ?? null }))
+      .map((x) => ({ a: x.a, t: x.t, points: pointsFor(x.t), f: x.f ?? null,
+        ...(withAliases ? { aliases: rawKeysFor(x).map(k => k.raw) } : {}) }))
       .sort((x, y) => y.t - x.t || x.a.localeCompare(y.a, 'en', { sensitivity: 'base' }));
   }
 
@@ -1637,7 +1669,7 @@ export function createEngine({ prompts, nopes = [], storage = null, now = () => 
     const groups = new Map(Object.keys(CATEGORIES).map((cat) => [cat, []]));
     const extra = [...new Set(pool.map((p) => p.cat))].filter((cat) => !groups.has(cat)).sort();
     for (const cat of extra) groups.set(cat, []);
-    for (const p of pool) {
+    for (const p of byId.values()) {
       for (const x of p.answers) {
         if (x.t < RARE_TIER) continue;
         groups.get(p.cat).push({
@@ -1704,7 +1736,7 @@ export function createEngine({ prompts, nopes = [], storage = null, now = () => 
   }
 
   return {
-    today, setFor, startRide, state, guess, poll, remainingMs, next, abandon, inProgress, summary,
+    today, setFor, needsEdition, loadEdition, startRide, state, guess, poll, remainingMs, next, abandon, inProgress, summary,
     review, lorebook, history, stats: computeStats, calendar, msUntilNextRide, on, off, setRelaxed,
     get relaxed() { return store.settings.relaxed === true; },
   };

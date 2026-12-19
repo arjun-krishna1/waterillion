@@ -30,12 +30,14 @@ for (const file of process.argv.slice(2)) {
     if (typeof p.prompt !== 'string' || !/^Name /.test(p.prompt) || !/[.?]$/.test(p.prompt)) E(`${where}: prompt must start with "Name " and end with a period`);
     else if (p.prompt.length > 64) E(`${where}: prompt is ${p.prompt.length} chars (max 64)`);
     if (p.note != null && (typeof p.note !== 'string' || p.note.length > 60)) E(`${where}: note must be a string ≤ 60 chars`);
-    const extra = Object.keys(p).filter(k => !['id', 'cat', 'kind', 'prompt', 'note', 'answers', 'nope'].includes(k));
+    const extra = Object.keys(p).filter(k => !['id', 'cat', 'kind', 'prompt', 'note', 'answers', 'nope', 'match'].includes(k));
+    if (p.match != null && p.match !== 'code') E(`${where}: unknown match mode`);
     if (extra.length) E(`${where}: unknown keys ${extra.join(', ')}`);
     if (!Array.isArray(p.answers)) { E(`${where}: answers must be an array`); continue; }
     const min = p.kind === 'vibe' ? 14 : 12;
     if (p.answers.length < min) E(`${where}: only ${p.answers.length} answers (min ${min})`);
-    if (p.answers.length > 70) W(`${where}: ${p.answers.length} answers is a lot`);
+    const catalog = file.includes('/daily/') && p.answers.length > 70;
+    if (!catalog && p.answers.length > 70) W(`${where}: ${p.answers.length} answers is a lot`);
     const keys = new Map();
     const tierCount = [0, 0, 0, 0, 0, 0];
     for (const a of p.answers) {
@@ -95,7 +97,7 @@ for (const file of process.argv.slice(2)) {
     if (!tierCount[5]) W(`${where}: no tier-5 answer`);
     if (tierCount[5] > Math.max(3, Math.ceil(n * 0.12))) W(`${where}: ${tierCount[5]} tier-5 answers of ${n} — tier 5 should be rare (≤ ~10%)`);
     if (tierCount[1] > Math.ceil(n * 0.25)) W(`${where}: ${tierCount[1]} tier-1 answers of ${n} — tier 1 should be ~10–20%`);
-    if (tierCount[4] + tierCount[5] < n * 0.15) W(`${where}: few rare answers (t4+t5 = ${tierCount[4] + tierCount[5]} of ${n})`);
+    if (!catalog && tierCount[4] + tierCount[5] < n * 0.15) W(`${where}: few rare answers (t4+t5 = ${tierCount[4] + tierCount[5]} of ${n})`);
   }
   console.log(`${file}: ${data.length} prompts, ${answers} answers`);
 }

@@ -35,3 +35,37 @@ Edit a pack, then:
     node tools/test-engine.mjs
 
 `WRITERS.md` is the standard every prompt is held to.
+
+## Dated quizzes
+
+The scheduled author prepares tomorrow's seven questions using the Waterloo date
+(America/Toronto). A dated quiz takes priority at local midnight. A date without
+an edition uses the original seeded rotation. Practice still uses the original
+pool, so publishing new quizzes does not shuffle old rides.
+
+1. Create `data/daily/YYYY-MM-DD.json` as a pack of seven new prompts in play
+   order. Follow `WRITERS.md`. Use globally unique IDs and fresh questions.
+   Include at least four categories and start with a fact question.
+2. Add the matching `data/lore/daily/YYYY-MM-DD.json` keyed by prompt ID.
+   Record the primary source URLs and selection criteria in `urls` and `scope`.
+   Include at least three realistic guesses mapped to display names in `accept`
+   and three clear counterexamples in `reject`, plus the pack’s near-miss replies.
+   Check every page of directories and remove duplicates. Check the actual
+   source content separately from the automated checks.
+3. Aim for complete lists. The publication minimum is 1,900 distinct answers
+   per quiz, ten times the original average of 2,600 answers across 96 prompts
+   scaled to seven questions. Aliases do not count. Choose broader topics if
+   necessary. Never pad a closed list. Large directories may have more than 70
+   answers. Reserve rare tiers for memorable finds. Use `"match": "code"` for
+   closed code lists to allow formatting differences without fuzzy matches.
+4. From the repository root, run all three checks before publishing.
+
+       node tools/daily.mjs
+       node tools/validate.mjs data/packs/*.json
+       node tools/test-engine.mjs
+
+The first command rebuilds `data/daily/index.json` after checking every edition.
+It includes the prompt headers and rare finds needed to keep history and the
+Lore Book intact. Full lists load only for today and any past day a player
+opens. Publish the quiz, source notes and index together. Leave previous
+editions unchanged. The website needs no build step or API credentials.

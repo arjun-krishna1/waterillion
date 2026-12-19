@@ -1747,6 +1747,25 @@ if (packFiles.length) {
     }
   }
   if (real.length >= 7) {
+    if (!process.env.WATERILLION_PACKS) test('map and menu answers survive merging and remain searchable', () => {
+      const bank = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/questions.json'), 'utf8'));
+      const engine = createEngine({ prompts: bank });
+      for (const [id, guess, expected] of [
+        ['campus-buildings', 'UET', 'UW Place (UWP)'],
+        ['campus-buildings', 'VE1', 'Village 1 (V1)'],
+        ['campus-buildings', 'RA2', 'Research Advancement Centre 2 (RA2)'],
+        ['campus-food', 'Williams', 'Williams Fresh Café'],
+        ['campus-food', 'tuck shop', 'ASU Tuck Shop'],
+        ['food-lazeez', 'baba ganoush', 'Baba Ghanoush'],
+        ['food-lazeez', 'lentil soup', 'Lentil Soup'],
+        ['food-lazeez', 'Chicken Shawarma Half / Half', 'Half and Half'],
+        ['food-lazeez', 'mixed shawarma bun', 'Shawarma Bun'],
+      ]) {
+        assert.equal(matchAnswer(bank.find(p => p.id === id), guess)?.a, expected, guess);
+        const row = engine.review(id, true).find(a => a.a === expected);
+        assert.ok(row.aliases.map(normalize).includes(normalize(guess)), guess);
+      }
+    });
     test(`smoke: ${real.length} real prompts — today's ride plays through on first answers`, () => {
       const clock = clockAt(dateKeyFor(Date.now()));
       let nopes = [];

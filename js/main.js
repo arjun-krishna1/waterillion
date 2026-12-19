@@ -148,7 +148,9 @@ function toggleSound() {
 
 const SCENE_VIEW = { home: 'home', play: 'ride', results: 'results', rides: 'results' };
 
+let boarding = 0;
 function go(name, opts = {}) {
+  boarding++;
   if (current) { try { current.dispose(); } catch (e) { setTimeout(() => { throw e; }); } }
   current = null;
   ctx.screen = name;
@@ -161,15 +163,38 @@ function go(name, opts = {}) {
   const mount = { home: mountHome, play: mountPlay, results: mountResults, rides: mountRides }[name] || mountHome;
   const dispose = mount(ctx, els.main, opts) || (() => {});
   current = { name, dispose };
-  if (name !== 'rides' && location.hash === '#rides') setHash('');
+  if (name !== 'rides' && ctx.load.state !== 'loading' && location.hash === '#rides') setHash('');
   renderDate();
 }
 
-/** Starts/resumes a ride. Returns the engine state. */
-function beginRide({ mode, dateKey, theme, silent = false } = {}) {
+let loadedOn;
+async function fetchJSON(path) {
+  const res = await fetch(path, { cache: 'no-cache' });
+  if (!res.ok) throw new Error(path + ' HTTP ' + res.status);
+  return res.json();
+}
+
+async function ensureEdition(engine, date) {
+  if (engine.needsEdition(date)) engine.loadEdition(date, await fetchJSON('data/daily/' + date + '.json'));
+}
+
+/** Load the selected day's answers before starting its timer. */
+async function beginRide({ mode, dateKey, theme, silent = false } = {}) {
   if (!ctx.engine) return null;
   ctx.audio.unlock();
   storage.set(INTRO_KEY, '1'); // any ride boarded counts as having seen the explainer
+  // A tab left open overnight may predate the next edition's deployment.
+  if (loadedOn !== ctx.todayKey() && !(await loadQuestions())) return null;
+  const ticket = ++boarding;
+  if (mode !== 'practice') {
+    try {
+      await ensureEdition(ctx.engine, dateKey ?? ctx.todayKey());
+    } catch (error) {
+      if (ticket === boarding) showLoadError(error);
+      return null;
+    }
+    if (ticket !== boarding) return null;
+  }
   const args = { mode, dateKey };
   if (mode === 'practice' && theme !== undefined) args.theme = theme;
   let st;
@@ -288,23 +313,29 @@ async function loadNopes() {
   } catch { return []; }
 }
 
+function showLoadError(error) {
+  ctx.engine = null;
+  ctx.load = { state: 'error', error };
+  go('home');
+}
+
 async function loadQuestions() {
   ctx.load = { state: 'loading', error: null };
   if (ctx.screen === 'home') go('home');
   try {
-    const nopesP = loadNopes();
-    const res = await fetch('data/questions.json', { cache: 'no-cache' });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
-    const prompts = Array.isArray(data) ? data : (data && Array.isArray(data.prompts) ? data.prompts : []);
-    const nopes = await nopesP;
-    ctx.engine = createEngine({ prompts, nopes, storage, now: () => Date.now() });
+    loadedOn = dateKeyFor(Date.now());
+    const [data, daily, nopes] = await Promise.all([
+      fetchJSON('data/questions.json'), fetchJSON('data/daily/index.json'), loadNopes(),
+    ]);
+    const prompts = Array.isArray(data) ? data : data.prompts;
+    const engine = createEngine({ prompts, daily, nopes, storage });
+    await ensureEdition(engine, loadedOn);
+    ctx.engine = engine;
     window.__wl.engine = ctx.engine;
     ctx.load = { state: 'ready', error: null };
     return true;
   } catch (err) {
-    ctx.load = { state: 'error', error: err };
-    if (ctx.screen === 'home') go('home');
+    showLoadError(err);
     return false;
   }
 }

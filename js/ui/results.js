@@ -251,7 +251,7 @@ function reviewRow(r, i, { sealed = false, engine = null, seed = '' } = {}) {
   details.addEventListener('toggle', () => {
     if (!details.open || built) return;
     built = true;
-    const list = engine.review(r.promptId);
+    const list = engine.review(r.promptId, true);
     const own = hit ? list.find((x) => x.a === r.answer) || null : null;
     const cut = deeperCutOf(list, own, hit ? (own ? own.t : r.tier) : 2, `${seed}|${r.promptId}`);
     buildReview(bodyHost, list, hit ? r.answer : null, cut ? cut.a : null);
@@ -308,7 +308,7 @@ function buildReview(host, list, mine, deeperName = null) {
         isCut ? h('span', { class: 'cut-badge', text: 'Deeper cut' }) : null,
         h('span', { class: 'ans-pts' }, h('span', { class: 'sr-only', text: `${info.name} ` }), `+${x.points} pts`)),
       x.f ? h('p', { class: 'ans-fact', text: x.f }) : null);
-    li._key = normalize(`${x.a} ${x.f || ''}`);
+    li._keys = [...x.aliases, x.f].map(value => normalize(value).replaceAll(' ', ''));
     li._t = x.t;
     if (isMine) mineEl = li;
     return li;
@@ -316,10 +316,10 @@ function buildReview(host, list, mine, deeperName = null) {
   const ul = h('ul', { class: 'ans-list', tabindex: '0', 'aria-label': 'Accepted answers' }, ...rows);
 
   const apply = () => {
-    const q = normalize(query);
+    const q = normalize(query).replaceAll(' ', '');
     let shown = 0;
     rows.forEach((li) => {
-      const ok = (!tierFilter || li._t === tierFilter) && (!q || li._key.includes(q));
+      const ok = (!tierFilter || li._t === tierFilter) && (!q || li._keys.some(key => key.includes(q)));
       li.hidden = !ok;
       if (ok) shown++;
     });

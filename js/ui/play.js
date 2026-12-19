@@ -60,7 +60,7 @@ export function mountPlay(ctx, host, opts = {}) {
     class: 'answer-input', type: 'text', id: 'answer', name: 'answer',
     placeholder: COPY.placeholder, 'aria-label': 'Your answer',
     autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false',
-    enterkeyhint: 'send', maxlength: 60,
+    enterkeyhint: 'send', maxlength: 120,
   });
   const submit = h('button', { class: 'btn btn-gold btn-submit', type: 'submit', text: 'Submit' });
   const form = h('form', { class: 'dock-form', autocomplete: 'off', on: { submit: onSubmit } }, ring, input, submit);
